@@ -1,4 +1,4 @@
-# 🐎 Guide des montures | Cobblemon 1.8.1
+# 🐎 Guide des montures | Cobblemon 1.8.x
 
 **Un seul catalogue pour toutes les montures de Cobblemon Realms.** Retrouvez les Pokémon pris en charge par Cobblemon, **Ride+**, **Mega Showdown** et **Lost Lore** sur Minecraft 1.21.1.
 
@@ -8,14 +8,18 @@
 **Vous cherchez un Pokémon ?** Ouvrez la tranche alphabétique correspondant à son nom, puis utilisez **Ctrl + F** (ou **Cmd + F** sur Mac). Les noms français connus sont accompagnés du nom anglais pour faciliter la recherche.
 {% endhint %}
 
+{% hint style="info" %}
+**Mise à jour des montures : Ride+ 1.4.0 (Cobblemon 1.8.4).** Le catalogue inclut douze espèces ajoutées depuis la v1.2.7b, ainsi que Méga-Ectoplasma, Méga-Rayquaza (4 places) et Sulfura de Galar. Les statistiques des nouvelles espèces sont issues des JSON de la version 1.4.0 ; les trois extensions de forme ajustent les sièges et conservent les statistiques de déplacement héritées. La disponibilité dépend des versions effectivement installées et des addons de formes. Les données natives et des autres addons précédemment documentées restent identifiées par leur version source.
+{% endhint %}
+
 ## 🔎 Catalogue des montures
 
-**264 entrées Pokémon/formes**, regroupées et dédoublonnées. Chaque Pokémon apparaît **une seule fois** dans ce catalogue, même lorsque plusieurs mods lui fournissent une monture.
+**279 entrées Pokémon/formes**, regroupées et dédoublonnées. Chaque Pokémon apparaît **une seule fois** dans ce catalogue, même lorsque plusieurs mods lui fournissent une monture.
 
 | Code | Origine |
 | --- | --- |
 | **C** | Cobblemon 1.8.1 natif |
-| **R+** | Cobblemon Ride+ 1.2.7b |
+| **R+** | Cobblemon Ride+ 1.4.0 |
 | **MS** | Mega Showdown 1.3.0 |
 | **LL** | Lost Lore 3.2.0 |
 
@@ -26,6 +30,7 @@
 
 | Pokémon | 🌍 Terre | 🌊 Eau | ☁️ Air | Places | Sources |
 | --- | --- | --- | --- | :---: | --- |
+| **Blizzaroi (Abomasnow)** | Standard | — | — | 1 | R+ |
 | **Absol** | Standard | — | — | 1 | R+ |
 | **Absol (Mega-Z)** | Standard | — | — | 1 | MS |
 | **Ptéra (Aerodactyl)** | Standard | — | Oiseau | 1 | C |
@@ -38,6 +43,7 @@
 | **Pondralugon (Archaludon)** | Standard | — | — | 1 | C |
 | **Aéroptéryx (Archeops)** | Standard | — | Oiseau | 1 | C |
 | **Migalos (Ariados)** | Standard | — | — | 1 | C |
+| **Armaldo** | Standard | Dauphin | — | 1 | R+ |
 | **Armarouge** | Standard | — | — | 1 | R+ |
 | **Artikodin (Articuno)** | Standard | — | Oiseau | 1 | C |
 | **Aurorus** | Standard | — | — | 1 | R+ |
@@ -66,6 +72,7 @@
 | **Kaorine (Claydol)** | — | — | Stationnaire | 1 | C |
 | **Clodsire** | Standard | — | — | 1 | R+ |
 | **Cloyster** | Standard | Sous-marin | — | 1 | R+ |
+| **Monthracite (Coalossal)** | Standard | — | — | 1 | R+ |
 | **Copperajah** | Standard | — | — | 1 | R+ |
 | **Corvaillus (Corviknight)** | Standard | — | Oiseau | 2 | C |
 | **Nostenfer (Crobat)** | Standard | — | Oiseau | 1 | C |
@@ -77,6 +84,7 @@
 | **Sinistrail (Dhelmise)** | Standard | Sous-marin | — | 1 | C |
 | **Dialga** | Standard | — | — | 1 | R+ |
 | **Dialga (Primal)** | Standard | — | Oiseau | 1 | LL |
+| **Dodrio** | Standard | — | — | 1 | R+ |
 | **Oyacata (Dondozo)** | Standard | Sous-marin / Dauphin | — | C:7 · R+:1 | C · R+ |
 | **Donphan** | Standard | — | — | 1 | R+ |
 | **Dracovish** | Standard | Sous-marin | — | 1 | R+ |
@@ -85,6 +93,7 @@
 | **Dracolosse (Dragonite)** | Standard | Dauphin | Jet | 2 | C |
 | **Draïeul (Drampa)** | Standard | Bateau | Oiseau | 1 | C |
 | **Drapion** | Standard | — | — | 1 | R+ |
+| **Torgamord (Drednaw)** | Standard | Dauphin | — | 1 | R+ |
 | **Grodrive (Drifblim)** | — | — | Stationnaire | 1 | C |
 | **Druddigon** | Standard | — | — | 1 | R+ |
 | **Deusolourdo (Dudunsparce)** | Standard | — | — | 2 | C |
@@ -115,15 +124,19 @@
 
 | Pokémon | 🌍 Terre | 🌊 Eau | ☁️ Air | Places | Sources |
 | --- | --- | --- | --- | :---: | --- |
+| **Mygavolt (Galvantula)** | Standard | — | — | 1 | R+ |
 | **Carchacrok (Garchomp)** | Standard | Bateau | Jet | 1 | C |
 | **Garganacl** | Standard | — | — | 1 | R+ |
 | **Tritosor (Gastrodon)** | Standard | — | — | 1 | C |
 | **Genesect** | Standard | — | Oiseau | 1 | MS |
 | **Gengar** | Standard | — | Stationnaire | 1 | R+ |
+| **Méga-Ectoplasma (Gengar - Mega)** | Standard | — | Stationnaire | 1 | R+ |
 | **Girafarig** | Standard | — | — | 1 | C |
 | **Blizzeval (Glastrier)** | Standard | — | — | 1 | MS |
 | **Gliscor** | Standard | — | Oiseau | 1 | R+ |
 | **Chevroum (Gogoat)** | Standard | — | — | 1 | C |
+| **Akwakwak (Golduck)** | Standard | Dauphin | — | 1 | R+ |
+| **Sarmuraï (Golisopod)** | Standard | Dauphin | — | 1 | R+ |
 | **Golemastoc (Golurk)** | Standard | — | Fusée | 3 | C |
 | **Muplodocus (Goodra)** | Standard | — | — | 1 | C |
 | **Muplodocus (Hisui) (Goodra (Hisui))** | Standard | — | — | 1 | C |
@@ -142,6 +155,7 @@
 | **Hydrapple** | Standard | — | — | 1 | R+ |
 | **Trioxhydre (Hydreigon)** | Standard | — | Oiseau | 2 | C |
 | **Iron Leaves** | Standard | — | — | 1 | R+ |
+| **Garde-de-Fer (Iron Valiant)** | Standard | — | — | 1 | R+ |
 | **Jellicent** | — | Dauphin | — | 1 | R+ |
 | **Keldeo** | Standard | — | — | 1 | MS |
 | **Fulgulairo (Kilowattrel)** | Standard | — | Oiseau | 1 | C |
@@ -167,6 +181,7 @@
 | **Lugia (Shadow)** | Standard | Dauphin | Oiseau | 1 | LL |
 | **Lunala** | — | — | Oiseau | 1 | R+ · MS |
 | **Luxray** | Standard | — | — | 1 | R+ |
+| **Lougaroc (Lycanroc)** | Standard | — | — | 1 | R+ |
 
 </details>
 
@@ -192,12 +207,14 @@
 | **Miltank** | Standard | — | — | 1 | R+ |
 | **Miraidon** | Standard | Bateau | Oiseau | 1 | MS |
 | **Sulfura (Moltres)** | Standard | — | Oiseau | 1 | C |
+| **Sulfura de Galar (Moltres - Galar)** | Standard | — | Oiseau | 1 | C · R+ |
 | **Mr. Mime** | Standard | — | — | 1 | C |
 | **MT** | Standard | — | — | 1 | LL |
 | **MT2** | Standard | — | — | 1 | LL |
 | **Bourrinos (Mudsdale)** | Standard | — | — | 1 | C |
 | **Necrozma** | — | — | Stationnaire | 1 | MS |
 | **Nidoking** | Standard | — | — | 1 | R+ |
+| **Nidoqueen** | Standard | — | — | 1 | R+ |
 | **Nihilego** | — | — | Oiseau | 1 | R+ |
 | **Ninetales** | Standard | — | — | 1 | R+ |
 | **Noctowl** | Standard | — | Oiseau | 1 | R+ |
@@ -218,6 +235,7 @@
 | **Rapidash** | Standard | — | — | 1 | R+ |
 | **Raticate** | Standard | — | — | 1 | R+ |
 | **Rayquaza** | Standard | Bateau | Jet | 4 | R+ · MS |
+| **Méga-Rayquaza (Rayquaza - Mega)** | Standard | Bateau | Jet | 4 | MS · R+ |
 | **Regice** | Standard | — | — | 1 | R+ |
 | **Regidrago** | Standard | — | — | 1 | R+ |
 | **Regieleki** | Standard | Bateau | Jet | 1 | R+ |
@@ -305,6 +323,7 @@
 | **Walrein** | Standard | Dauphin | — | 1 | R+ |
 | **Chongjian (Wo-Chien)** | Standard | — | — | 1 | MS |
 | **Cerbyllin (Wyrdeer)** | Standard | — | — | 1 | C |
+| **Yanmega** | — | — | Oiseau | 1 | R+ |
 | **Yveltal** | Standard | Bateau | Oiseau | 1 | MS |
 | **Zacian** | Standard | — | — | 1 | MS |
 | **Zamazenta** | Standard | — | — | 1 | MS |
@@ -328,10 +347,11 @@ Ces trois sous-tableaux sont **facultatifs** : utilisez-les uniquement pour comp
 Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou **plusieurs milieux** définissent des caractéristiques différentes. **Configuration** combine le code du fournisseur avec son style de monture. Les plages peuvent dépasser 100 dans les addons.
 
 <details>
-<summary><strong>🐾 Montures terrestres · 258 configurations</strong></summary>
+<summary><strong>🐾 Montures terrestres · 272 configurations</strong></summary>
 
 | Pokémon | Configuration | Accél. | Maniab. | Vit. | End. | Saut |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
+| Blizzaroi (Abomasnow) | R+ · Standard | 25-45 | 50-75 | 20-40 | 70-95 | 10-30 |
 | Absol | R+ · Standard | 75-85 | 60-80 | 50-70 | 35-55 | 20-40 |
 | Absol (Mega-Z) | MS · Standard | 75-85 | 60-80 | 50-70 | 35-55 | 30-50 |
 | Ptéra (Aerodactyl) | C · Standard | 55-75 | 15-45 | 10-20 | 20-45 | 25-35 |
@@ -344,6 +364,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Pondralugon (Archaludon) | C · Standard | 45-70 | 5-25 | 5-10 | 50-90 | 25-30 |
 | Aéroptéryx (Archeops) | C · Standard | 55-65 | 10-25 | 25-40 | 20-40 | 25-35 |
 | Migalos (Ariados) | C · Standard | 55-85 | 45-65 | 30-45 | 15-30 | 25-45 |
+| Armaldo | R+ · Standard | 25-45 | 30-55 | 25-45 | 45-70 | 15-35 |
 | Armarouge | R+ · Standard | 40-65 | 50-80 | 35-55 | 35-60 | 20-35 |
 | Artikodin (Articuno) | C · Standard | 70-90 | 30-60 | 10-20 | 40-80 | 25-50 |
 | Aurorus | R+ · Standard | 30-55 | 25-45 | 20-40 | 50-80 | 15-30 |
@@ -370,6 +391,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Chesnaught | R+ · Standard | 30-55 | 35-60 | 25-45 | 55-85 | 20-35 |
 | Clodsire | R+ · Standard | 10-25 | 20-40 | 5-20 | 60-90 | 0-10 |
 | Cloyster | R+ · Standard | 30-50 | 10-35 | 30-65 | 15-35 | 15-30 |
+| Monthracite (Coalossal) | R+ · Standard | 15-35 | 25-45 | 15-35 | 65-90 | 10-25 |
 | Copperajah | R+ · Standard | 20-35 | 25-45 | 15-30 | 70-100 | 5-15 |
 | Corvaillus (Corviknight) | C · Standard | 60-80 | 30-50 | 15-30 | 60-80 | 30-45 |
 | Nostenfer (Crobat) | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
@@ -382,6 +404,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Sinistrail (Dhelmise) | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Dialga | R+ · Standard | 20-45 | 35-65 | 20-45 | 45-80 | 20-40 |
 | Dialga (Primal) | LL · Standard | 55-65 | 20-55 | 40-70 | 55-99 | 20-80 |
+| Dodrio | R+ · Standard | 50-70 | 25-55 | 45-75 | 30-60 | 45-100 |
 | Oyacata (Dondozo) | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Donphan | R+ · Standard | 30-45 | 25-40 | 30-50 | 60-90 | 20-35 |
 | Dracovish | R+ · Standard | 25-45 | 30-55 | 25-45 | 45-75 | 10-25 |
@@ -389,6 +412,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Dracolosse (Dragonite) | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Draïeul (Drampa) | C · Standard | 10-40 | 30-65 | 0-10 | 55-85 | 30-65 |
 | Drapion | R+ · Standard | 20-40 | 35-60 | 20-40 | 40-70 | 15-30 |
+| Torgamord (Drednaw) | R+ · Standard | 45-65 | 30-55 | 30-50 | 60-80 | 20-40 |
 | Druddigon | R+ · Standard | 20-45 | 35-65 | 20-45 | 45-75 | 20-35 |
 | Deusolourdo (Dudunsparce) | C · Standard | 30-50 | 30-40 | 5-25 | 30-75 | 20-45 |
 | Deusolourdo (Forme Triple) (Dudunsparce (Three-Segment)) | C · Standard | 35-60 | 30-40 | 5-25 | 35-85 | 25-55 |
@@ -407,15 +431,19 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Feraligatr | R+ · Standard | 30-55 | 25-45 | 30-50 | 45-70 | 25-40 |
 | Flamigo | R+ · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Libégon (Flygon) | C · Standard | 60-75 | 15-25 | 15-25 | 25-40 | 15-30 |
+| Mygavolt (Galvantula) | R+ · Standard | 45-70 | 50-75 | 40-65 | 35-60 | 25-45 |
 | Carchacrok (Garchomp) | C · Standard | 65-75 | 40-70 | 40-55 | 30-45 | 30-50 |
 | Garganacl | R+ · Standard | 10-25 | 30-55 | 10-30 | 55-85 | 10-20 |
 | Tritosor (Gastrodon) | C · Standard | 70-90 | 0-15 | 5-10 | 10-20 | 0-10 |
 | Genesect | MS · Standard | 21-40 | 21-40 | 21-40 | 41-60 | 41-60 |
 | Gengar | R+ · Standard | 35-55 | 45-65 | 25-40 | 30-55 | 20-35 |
+| Méga-Ectoplasma (Gengar - Mega) | R+ · Standard | 35-55 | 45-65 | 25-40 | 30-55 | 20-35 |
 | Girafarig | C · Standard | 40-65 | 20-35 | 25-45 | 30-50 | 30-45 |
 | Blizzeval (Glastrier) | MS · Standard | 30-60 | 20-50 | 20-40 | 60-120 | 30-65 |
 | Gliscor | R+ · Standard | 55-65 | 10-25 | 25-40 | 20-30 | 15-25 |
 | Chevroum (Gogoat) | C · Standard | 65-75 | 40-60 | 45-65 | 45-65 | 40-60 |
+| Akwakwak (Golduck) | R+ · Standard | 45-65 | 40-65 | 40-60 | 40-65 | 35-55 |
+| Sarmuraï (Golisopod) | R+ · Standard | 25-45 | 35-60 | 20-40 | 45-70 | 15-30 |
 | Golemastoc (Golurk) | C · Standard | 65-80 | 40-65 | 35-50 | 60-85 | 40-60 |
 | Muplodocus (Goodra) | C · Standard | 60-70 | 20-35 | 20-35 | 55-85 | 45-60 |
 | Muplodocus (Hisui) (Goodra (Hisui)) | C · Standard | 50-60 | 10-25 | 10-25 | 70-100 | 20-35 |
@@ -435,6 +463,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Hydrapple | R+ · Standard | 25-45 | 35-60 | 25-50 | 50-80 | 20-35 |
 | Trioxhydre (Hydreigon) | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Iron Leaves | R+ · Standard | 55-80 | 45-70 | 55-85 | 35-60 | 25-45 |
+| Garde-de-Fer (Iron Valiant) | R+ · Standard | 50-70 | 55-75 | 40-60 | 35-55 | 20-35 |
 | Keldeo | MS · Standard | 30-60 | 20-50 | 40-50 | 100-145 | 30-65 |
 | Fulgulairo (Kilowattrel) | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Kingler | R+ · Standard | 25-50 | 20-40 | 20-40 | 30-55 | 10-25 |
@@ -460,6 +489,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Lugia | MS · Standard | 90-100 | 15-30 | 10-20 | 15-30 | 10-20 |
 | Lugia (Shadow) | LL · Standard | 90-100 | 15-30 | 10-20 | 15-30 | 10-20 |
 | Luxray | R+ · Standard | 25-50 | 40-70 | 25-50 | 35-65 | 20-40 |
+| Lougaroc (Lycanroc) | R+ · Standard | 50-75 | 45-70 | 45-70 | 35-60 | 25-50 |
 | Mabosstiff | R+ · Standard | 35-55 | 30-50 | 35-60 | 40-70 | 20-35 |
 | Mammochon (Mamoswine) | C · Standard | 30-40 | 20-30 | 20-35 | 60-90 | 10-20 |
 | Manectric | R+ · Standard | 35-65 | 30-55 | 35-65 | 25-45 | 20-40 |
@@ -477,11 +507,13 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Miltank | R+ · Standard | 30-55 | 25-45 | 35-60 | 50-80 | 20-35 |
 | Miraidon | MS · Standard | 65-85 | 35-60 | 50-85 | 30-60 | 35-45 |
 | Sulfura (Moltres) | C · Standard | 70-90 | 30-60 | 10-20 | 40-80 | 25-50 |
+| Sulfura de Galar (Moltres - Galar) | C · Standard | 70-90 | 30-60 | 10-20 | 40-80 | 25-50 |
 | Mr. Mime | C · Standard | 20-40 | 15-45 | 25-45 | 35-60 | 15-35 |
 | MT | LL · Standard | 50-75 | 35-55 | 20-40 | 125-150 | 10-25 |
 | MT2 | LL · Standard | 50-75 | 35-55 | 20-40 | 125-150 | 10-25 |
 | Bourrinos (Mudsdale) | C · Standard | 50-70 | 30-60 | 30-40 | 70-100 | 30-40 |
 | Nidoking | R+ · Standard | 65-75 | 40-70 | 40-55 | 30-45 | 30-50 |
+| Nidoqueen | R+ · Standard | 20-70 | 15-30 | 25-50 | 30-60 | 5-10 |
 | Ninetales | R+ · Standard | 65-85 | 40-75 | 45-70 | 30-60 | 40-60 |
 | Noctowl | R+ · Standard | 35-55 | 15-30 | 20-35 | 20-35 | 10-25 |
 | Bruyverne (Noivern) | C · Standard | 65-85 | 30-50 | 35-50 | 10-20 | 30-45 |
@@ -500,6 +532,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Raticate | R+ · Standard | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
 | Rayquaza | R+ · Standard | 41-60 | 21-40 | 21-40 | 61-80 | 41-60 |
 | Rayquaza | MS · Standard | 41-60 | 21-40 | 21-40 | 61-80 | 41-60 |
+| Méga-Rayquaza (Rayquaza - Mega) | MS · Standard | 41-60 | 21-40 | 21-40 | 61-80 | 41-60 |
 | Regice | R+ · Standard | 10-30 | 35-60 | 15-30 | 40-80 | 10-25 |
 | Regidrago | R+ · Standard | 25-45 | 35-60 | 35-55 | 45-80 | 25-45 |
 | Regieleki | R+ · Standard | 65-75 | 40-70 | 40-55 | 30-45 | 30-50 |
@@ -594,10 +627,11 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 </details>
 
 <details>
-<summary><strong>🌊 Montures aquatiques · 62 configurations</strong></summary>
+<summary><strong>🌊 Montures aquatiques · 67 configurations</strong></summary>
 
 | Pokémon | Configuration | Accél. | Maniab. | Vit. | End. | Saut |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
+| Armaldo | R+ · Dauphin | 30-55 | 35-60 | 30-55 | 45-70 | 20-40 |
 | Basculegion | R+ · Dauphin | 40-65 | 35-60 | 45-75 | 30-65 | 25-45 |
 | Tortank (Blastoise) | C · Sous-marin | 45-65 | 50-75 | 35-65 | 35-70 | 30-50 |
 | Tortank (Blastoise) | MS · Sous-marin | 45-65 | 50-75 | 35-65 | 35-70 | 30-50 |
@@ -613,11 +647,14 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Lanssorien (Dragapult) | C · Dauphin | 60-85 | 55-70 | 50-65 | 25-35 | 40-55 |
 | Dracolosse (Dragonite) | C · Dauphin | 30-65 | 35-50 | 30-50 | 60-90 | 55-85 |
 | Draïeul (Drampa) | C · Bateau | 10-25 | 50-70 | 10-30 | 50-65 | 20-40 |
+| Torgamord (Drednaw) | R+ · Dauphin | 45-65 | 45-70 | 45-65 | 60-85 | 25-45 |
 | Eelektross | R+ · Dauphin | 35-65 | 45-75 | 30-60 | 45-75 | 20-40 |
 | Empoleon | R+ · Dauphin | 30-60 | 45-75 | 30-60 | 40-80 | 25-45 |
 | Feraligatr | R+ · Dauphin | 40-65 | 40-70 | 35-60 | 45-80 | 30-55 |
 | Floatzel | R+ · Dauphin | 40-70 | 45-75 | 35-65 | 35-65 | 25-45 |
 | Carchacrok (Garchomp) | C · Bateau | 75-85 | 10-25 | 35-60 | 5-10 | 40-80 |
+| Akwakwak (Golduck) | R+ · Dauphin | 60-80 | 50-70 | 55-75 | 50-70 | 40-60 |
+| Sarmuraï (Golisopod) | R+ · Dauphin | 45-70 | 40-65 | 45-70 | 45-75 | 20-40 |
 | Gorebyss | R+ · Dauphin | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
 | Léviator (Gyarados) | C · Dauphin | 40-60 | 35-65 | 30-55 | 45-75 | 40-70 |
 | Huntail | R+ · Dauphin | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
@@ -645,6 +682,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Palafin | R+ · Dauphin | 45-70 | 50-80 | 45-75 | 40-70 | 35-60 |
 | Rayquaza | R+ · Bateau | 0-20 | 21-40 | 41-60 | 0-20 | 41-60 |
 | Rayquaza | MS · Bateau | 0-20 | 21-40 | 41-60 | 0-20 | 41-60 |
+| Méga-Rayquaza (Rayquaza - Mega) | MS · Bateau | 0-20 | 21-40 | 41-60 | 0-20 | 41-60 |
 | Regieleki | R+ · Bateau | 75-85 | 10-25 | 35-60 | 5-10 | 40-80 |
 | Relicanth | C · Sous-marin | 25-40 | 40-80 | 15-35 | 50-90 | 50-75 |
 | Samurott | R+ · Dauphin | 30-55 | 45-75 | 30-55 | 50-85 | 25-45 |
@@ -664,7 +702,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 </details>
 
 <details>
-<summary><strong>🪶 Montures aériennes · 96 configurations</strong></summary>
+<summary><strong>🪶 Montures aériennes · 100 configurations</strong></summary>
 
 | Pokémon | Configuration | Accél. | Maniab. | Vit. | End. | Saut |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
@@ -704,6 +742,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Carchacrok (Garchomp) | C · Jet | 50-70 | 50-60 | 70-80 | 30-50 | 20-70 |
 | Genesect | MS · Oiseau | 41-60 | 41-60 | 80-160 | 80-120 | 41-60 |
 | Gengar | R+ · Stationnaire | 25-45 | 55-80 | 20-35 | 30-60 | 25-45 |
+| Méga-Ectoplasma (Gengar - Mega) | R+ · Stationnaire | 25-45 | 55-80 | 20-35 | 30-60 | 25-45 |
 | Gliscor | R+ · Oiseau | 45-75 | 55-85 | 30-65 | 30-65 | 30-65 |
 | Golemastoc (Golurk) | C · Fusée | 10-35 | 15-30 | 45-75 | 30-50 | 25-40 |
 | Léviator (Gyarados) | C · Jet | 35-60 | 45-65 | 15-50 | 15-55 | 20-45 |
@@ -738,6 +777,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Mewtwo (Shadow) | LL · Jet | 50-70 | 60-80 | 70-95 | 95-105 | 40-60 |
 | Miraidon | MS · Oiseau | 45-75 | 55-85 | 30-65 | 30-65 | 30-65 |
 | Sulfura (Moltres) | C · Oiseau | 70-85 | 65-90 | 70-85 | 80-100 | 65-90 |
+| Sulfura de Galar (Moltres - Galar) | C · Oiseau | 70-85 | 65-90 | 70-85 | 80-100 | 65-90 |
 | Necrozma | MS · Stationnaire | 65-90 | 41-80 | 34-70 | 20-25 | 45-65 |
 | Nihilego | R+ · Oiseau | 30-55 | 50-75 | 35-60 | 55-80 | 20-45 |
 | Noctowl | R+ · Oiseau | 30-55 | 45-75 | 25-55 | 30-60 | 30-55 |
@@ -746,6 +786,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Roucarnage (Pidgeot) | C · Oiseau | 45-70 | 35-65 | 30-65 | 25-40 | 55-80 |
 | Rayquaza | R+ · Jet | 61-68 | 150-180 | 41-75 | 162-220 | 41-60 |
 | Rayquaza | MS · Jet | 61-68 | 150-180 | 41-75 | 162-220 | 41-60 |
+| Méga-Rayquaza (Rayquaza - Mega) | MS · Jet | 61-68 | 150-180 | 41-75 | 162-220 | 41-60 |
 | Regieleki | R+ · Jet | 50-70 | 50-60 | 70-80 | 30-50 | 20-70 |
 | Reshiram | MS · Oiseau | 41-60 | 41-60 | 21-40 | 41-60 | 41-60 |
 | Drattak (Salamence) | C · Oiseau | 60-75 | 40-65 | 60-75 | 65-85 | 60-85 |
@@ -761,6 +802,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Toucannon | R+ · Oiseau | 40-70 | 55-85 | 35-70 | 35-65 | 25-60 |
 | Tropius | C · Oiseau | 20-45 | 20-40 | 20-45 | 55-80 | 70-90 |
 | Pyrax (Volcarona) | C · Oiseau | 45-65 | 55-75 | 30-50 | 65-90 | 25-35 |
+| Yanmega | R+ · Oiseau | 65-85 | 45-70 | 60-80 | 45-70 | 30-55 |
 | Yveltal | MS · Oiseau | 61-68 | 150-180 | 41-75 | 162-220 | 41-60 |
 | Électhor (Zapdos) | C · Oiseau | 65-90 | 70-85 | 80-100 | 65-85 | 70-85 |
 | Zekrom | MS · Oiseau | 41-60 | 41-60 | 21-40 | 41-60 | 41-60 |
@@ -792,14 +834,14 @@ Les préférences de caméra et de pilotage figurent dans `config/cobblemon/main
 ## 📚 Sources et compatibilité
 
 - [Wiki officiel du système de montures Cobblemon](https://wiki.cobblemon.com/index.php/Pok%C3%A9mon/Riding) et [notes de version 1.8.1](https://wiki.cobblemon.com/index.php/1.8.1) pour les données natives.
-- [Cobblemon Ride+](https://github.com/LevelsFR/Cobblemon-Ride-Plus), version source **1.2.7b** (118 définitions d'espèces).
+- [Cobblemon Ride+](https://modrinth.com/mod/cobblemon-ride) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride)), version source **1.4.0** (130 définitions d'espèces et 3 extensions de forme).
 - [Cobblemon Mega Showdown](https://github.com/yajatkaul/CobblemonMegaShowdown), version source **1.3.0**.
 - [Lost Lore](https://github.com/Lvnatic-T/Lost-Lore), version source **3.2.0**.
 
 **Navas ZA Mega** : le JAR `zamega-neoforge-1.8.1+1.8.jar` précédemment étudié n'apportait aucune déclaration `riding` supplémentaire. Les formes sans siège explicite ne figurent pas dans le catalogue principal.
 
 {% hint style="info" %}
-Ce tableau compile les données documentées sur cette page. Le JAR brut complet de Cobblemon natif 1.8.1 n'a pas été audité ici et la compatibilité réelle de tous les overrides entre addons n'a pas été testée en jeu.
+Les ajouts et calibrations concernés de Ride+ ont été vérifiés dans la version 1.4.0. Les statistiques des formes sont celles des comportements hérités dans les configurations testées avec Cobblemon 1.8.4. Les autres données proviennent du relevé antérieur indiqué ci-dessus : il ne s'agit pas d'un audit exhaustif des JAR natifs ou des addons dans leurs dernières versions. Les priorités de datapacks et les versions installées peuvent modifier le résultat en jeu.
 {% endhint %}
 
 ---

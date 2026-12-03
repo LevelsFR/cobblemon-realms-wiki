@@ -1,4 +1,4 @@
-# 🐎 Riding Guide | Cobblemon 1.8.1
+# 🐎 Riding Guide | Cobblemon 1.8.x
 
 **One clear catalog for every Cobblemon Realms mount.** Find Pokémon supported by native Cobblemon, **Ride+**, **Mega Showdown** and **Lost Lore**, on Minecraft 1.21.1.
 
@@ -8,24 +8,29 @@
 **Looking for a Pokémon?** Open its alphabetical group, then use **Ctrl + F** (or **Cmd + F** on Mac) to find it quickly. Each Pokémon or form is listed only once.
 {% endhint %}
 
+{% hint style="info" %}
+**Mount update: Ride+ 1.4.0 (Cobblemon 1.8.4).** The catalog includes twelve species added since v1.2.7b, Mega Gengar, Mega Rayquaza (4 seats) and Galarian Moltres. New species statistics come from the v1.4.0 JSON files; the three form extensions adjust seats and retain inherited movement statistics. Availability depends on installed versions and form add-ons. Previously documented native and other add-on data retain their source version labels.
+{% endhint %}
+
 ## 🔎 All mounts
 
-**264 unique Pokémon/form entries** after consolidating and deduplicating the documented native and add-on lists.
+**279 unique Pokémon/form entries** after consolidating and deduplicating the documented native and add-on lists.
 
 | Code | Source |
 | --- | --- |
 | **C** | Native Cobblemon 1.8.1 |
-| **R+** | Cobblemon Ride+ 1.2.7b |
+| **R+** | Cobblemon Ride+ 1.4.0 |
 | **MS** | Mega Showdown 1.3.0 |
 | **LL** | Lost Lore 3.2.0 |
 
 **How to read:** Land, Water and Air show the **styles available across the listed sources**. **Seats** is the declared seat count. If sources disagree, their separate values are shown (e.g. `C:7 · R+:1`), **not added together**.
 
 <details>
-<summary><strong>📖 A-F · 81 entries</strong></summary>
+<summary><strong>📖 A-F · 86 entries</strong></summary>
 
 | Pokémon | 🌍 Land | 🌊 Water | ☁️ Air | Seats | Sources |
 | --- | --- | --- | --- | :---: | --- |
+| **Abomasnow** | Standard | — | — | 1 | R+ |
 | **Absol** | Standard | — | — | 1 | R+ |
 | **Absol (Mega-Z)** | Standard | — | — | 1 | MS |
 | **Aerodactyl** | Standard | — | Bird | 1 | C |
@@ -38,6 +43,7 @@
 | **Archaludon** | Standard | — | — | 1 | C |
 | **Archeops** | Standard | — | Bird | 1 | C |
 | **Ariados** | Standard | — | — | 1 | C |
+| **Armaldo** | Standard | Dolphin | — | 1 | R+ |
 | **Armarouge** | Standard | — | — | 1 | R+ |
 | **Articuno** | Standard | — | Bird | 1 | C |
 | **Aurorus** | Standard | — | — | 1 | R+ |
@@ -66,6 +72,7 @@
 | **Claydol** | — | — | Hover | 1 | C |
 | **Clodsire** | Standard | — | — | 1 | R+ |
 | **Cloyster** | Standard | Submarine | — | 1 | R+ |
+| **Coalossal** | Standard | — | — | 1 | R+ |
 | **Copperajah** | Standard | — | — | 1 | R+ |
 | **Corviknight** | Standard | — | Bird | 2 | C |
 | **Crobat** | Standard | — | Bird | 1 | C |
@@ -77,6 +84,7 @@
 | **Dhelmise** | Standard | Submarine | — | 1 | C |
 | **Dialga** | Standard | — | — | 1 | R+ |
 | **Dialga (Primal)** | Standard | — | Bird | 1 | LL |
+| **Dodrio** | Standard | — | — | 1 | R+ |
 | **Dondozo** | Standard | Submarine / Dolphin | — | C:7 · R+:1 | C · R+ |
 | **Donphan** | Standard | — | — | 1 | R+ |
 | **Dracovish** | Standard | Submarine | — | 1 | R+ |
@@ -85,6 +93,7 @@
 | **Dragonite** | Standard | Dolphin | Jet | 2 | C |
 | **Drampa** | Standard | Boat | Bird | 1 | C |
 | **Drapion** | Standard | — | — | 1 | R+ |
+| **Drednaw** | Standard | Dolphin | — | 1 | R+ |
 | **Drifblim** | — | — | Hover | 1 | C |
 | **Druddigon** | Standard | — | — | 1 | R+ |
 | **Dudunsparce** | Standard | — | — | 2 | C |
@@ -111,19 +120,23 @@
 </details>
 
 <details>
-<summary><strong>📖 G-L · 52 entries</strong></summary>
+<summary><strong>📖 G-L · 58 entries</strong></summary>
 
 | Pokémon | 🌍 Land | 🌊 Water | ☁️ Air | Seats | Sources |
 | --- | --- | --- | --- | :---: | --- |
+| **Galvantula** | Standard | — | — | 1 | R+ |
 | **Garchomp** | Standard | Boat | Jet | 1 | C |
 | **Garganacl** | Standard | — | — | 1 | R+ |
 | **Gastrodon** | Standard | — | — | 1 | C |
 | **Genesect** | Standard | — | Bird | 1 | MS |
 | **Gengar** | Standard | — | Hover | 1 | R+ |
+| **Gengar (Mega)** | Standard | — | Hover | 1 | R+ |
 | **Girafarig** | Standard | — | — | 1 | C |
 | **Glastrier** | Standard | — | — | 1 | MS |
 | **Gliscor** | Standard | — | Bird | 1 | R+ |
 | **Gogoat** | Standard | — | — | 1 | C |
+| **Golduck** | Standard | Dolphin | — | 1 | R+ |
+| **Golisopod** | Standard | Dolphin | — | 1 | R+ |
 | **Golurk** | Standard | — | Rocket | 3 | C |
 | **Goodra** | Standard | — | — | 1 | C |
 | **Goodra (Hisui)** | Standard | — | — | 1 | C |
@@ -142,6 +155,7 @@
 | **Hydrapple** | Standard | — | — | 1 | R+ |
 | **Hydreigon** | Standard | — | Bird | 2 | C |
 | **Iron Leaves** | Standard | — | — | 1 | R+ |
+| **Iron Valiant** | Standard | — | — | 1 | R+ |
 | **Jellicent** | — | Dolphin | — | 1 | R+ |
 | **Keldeo** | Standard | — | — | 1 | MS |
 | **Kilowattrel** | Standard | — | Bird | 1 | C |
@@ -167,11 +181,12 @@
 | **Lugia (Shadow)** | Standard | Dolphin | Bird | 1 | LL |
 | **Lunala** | — | — | Bird | 1 | R+ · MS |
 | **Luxray** | Standard | — | — | 1 | R+ |
+| **Lycanroc** | Standard | — | — | 1 | R+ |
 
 </details>
 
 <details>
-<summary><strong>📖 M-R · 61 entries</strong></summary>
+<summary><strong>📖 M-R · 64 entries</strong></summary>
 
 | Pokémon | 🌍 Land | 🌊 Water | ☁️ Air | Seats | Sources |
 | --- | --- | --- | --- | :---: | --- |
@@ -192,12 +207,14 @@
 | **Miltank** | Standard | — | — | 1 | R+ |
 | **Miraidon** | Standard | Boat | Bird | 1 | MS |
 | **Moltres** | Standard | — | Bird | 1 | C |
+| **Moltres (Galar)** | Standard | — | Bird | 1 | C · R+ |
 | **Mr. Mime** | Standard | — | — | 1 | C |
 | **MT** | Standard | — | — | 1 | LL |
 | **MT2** | Standard | — | — | 1 | LL |
 | **Mudsdale** | Standard | — | — | 1 | C |
 | **Necrozma** | — | — | Hover | 1 | MS |
 | **Nidoking** | Standard | — | — | 1 | R+ |
+| **Nidoqueen** | Standard | — | — | 1 | R+ |
 | **Nihilego** | — | — | Bird | 1 | R+ |
 | **Ninetales** | Standard | — | — | 1 | R+ |
 | **Noctowl** | Standard | — | Bird | 1 | R+ |
@@ -218,6 +235,7 @@
 | **Rapidash** | Standard | — | — | 1 | R+ |
 | **Raticate** | Standard | — | — | 1 | R+ |
 | **Rayquaza** | Standard | Boat | Jet | 4 | R+ · MS |
+| **Rayquaza (Mega)** | Standard | Boat | Jet | 4 | MS · R+ |
 | **Regice** | Standard | — | — | 1 | R+ |
 | **Regidrago** | Standard | — | — | 1 | R+ |
 | **Regieleki** | Standard | Boat | Jet | 1 | R+ |
@@ -240,7 +258,7 @@
 </details>
 
 <details>
-<summary><strong>📖 S-Z · 70 entries</strong></summary>
+<summary><strong>📖 S-Z · 71 entries</strong></summary>
 
 | Pokémon | 🌍 Land | 🌊 Water | ☁️ Air | Seats | Sources |
 | --- | --- | --- | --- | :---: | --- |
@@ -305,6 +323,7 @@
 | **Walrein** | Standard | Dolphin | — | 1 | R+ |
 | **Wo-Chien** | Standard | — | — | 1 | MS |
 | **Wyrdeer** | Standard | — | — | 1 | C |
+| **Yanmega** | — | — | Bird | 1 | R+ |
 | **Yveltal** | Standard | Boat | Bird | 1 | MS |
 | **Zacian** | Standard | — | — | 1 | MS |
 | **Zamazenta** | Standard | — | — | 1 | MS |
@@ -328,10 +347,11 @@ These three optional tables are **for comparing stats**, not for browsing the en
 A Pokémon can appear more than once when **different mods** or **different environments** define different stats. The **Configuration** column combines the provider code and riding style. Add-on ranges can exceed 100.
 
 <details>
-<summary><strong>🐾 Land mounts · 258 configurations</strong></summary>
+<summary><strong>🐾 Land mounts · 272 configurations</strong></summary>
 
 | Pokémon | Configuration | Accel. | Skill | Speed | Stamina | Jump |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
+| Abomasnow | R+ · Standard | 25-45 | 50-75 | 20-40 | 70-95 | 10-30 |
 | Absol | R+ · Standard | 75-85 | 60-80 | 50-70 | 35-55 | 20-40 |
 | Absol (Mega-Z) | MS · Standard | 75-85 | 60-80 | 50-70 | 35-55 | 30-50 |
 | Aerodactyl | C · Standard | 55-75 | 15-45 | 10-20 | 20-45 | 25-35 |
@@ -344,6 +364,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Archaludon | C · Standard | 45-70 | 5-25 | 5-10 | 50-90 | 25-30 |
 | Archeops | C · Standard | 55-65 | 10-25 | 25-40 | 20-40 | 25-35 |
 | Ariados | C · Standard | 55-85 | 45-65 | 30-45 | 15-30 | 25-45 |
+| Armaldo | R+ · Standard | 25-45 | 30-55 | 25-45 | 45-70 | 15-35 |
 | Armarouge | R+ · Standard | 40-65 | 50-80 | 35-55 | 35-60 | 20-35 |
 | Articuno | C · Standard | 70-90 | 30-60 | 10-20 | 40-80 | 25-50 |
 | Aurorus | R+ · Standard | 30-55 | 25-45 | 20-40 | 50-80 | 15-30 |
@@ -370,6 +391,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Chesnaught | R+ · Standard | 30-55 | 35-60 | 25-45 | 55-85 | 20-35 |
 | Clodsire | R+ · Standard | 10-25 | 20-40 | 5-20 | 60-90 | 0-10 |
 | Cloyster | R+ · Standard | 30-50 | 10-35 | 30-65 | 15-35 | 15-30 |
+| Coalossal | R+ · Standard | 15-35 | 25-45 | 15-35 | 65-90 | 10-25 |
 | Copperajah | R+ · Standard | 20-35 | 25-45 | 15-30 | 70-100 | 5-15 |
 | Corviknight | C · Standard | 60-80 | 30-50 | 15-30 | 60-80 | 30-45 |
 | Crobat | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
@@ -382,6 +404,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Dhelmise | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Dialga | R+ · Standard | 20-45 | 35-65 | 20-45 | 45-80 | 20-40 |
 | Dialga (Primal) | LL · Standard | 55-65 | 20-55 | 40-70 | 55-99 | 20-80 |
+| Dodrio | R+ · Standard | 50-70 | 25-55 | 45-75 | 30-60 | 45-100 |
 | Dondozo | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Donphan | R+ · Standard | 30-45 | 25-40 | 30-50 | 60-90 | 20-35 |
 | Dracovish | R+ · Standard | 25-45 | 30-55 | 25-45 | 45-75 | 10-25 |
@@ -389,6 +412,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Dragonite | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Drampa | C · Standard | 10-40 | 30-65 | 0-10 | 55-85 | 30-65 |
 | Drapion | R+ · Standard | 20-40 | 35-60 | 20-40 | 40-70 | 15-30 |
+| Drednaw | R+ · Standard | 45-65 | 30-55 | 30-50 | 60-80 | 20-40 |
 | Druddigon | R+ · Standard | 20-45 | 35-65 | 20-45 | 45-75 | 20-35 |
 | Dudunsparce | C · Standard | 30-50 | 30-40 | 5-25 | 30-75 | 20-45 |
 | Dudunsparce (Three-Segment) | C · Standard | 35-60 | 30-40 | 5-25 | 35-85 | 25-55 |
@@ -407,15 +431,19 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Feraligatr | R+ · Standard | 30-55 | 25-45 | 30-50 | 45-70 | 25-40 |
 | Flamigo | R+ · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Flygon | C · Standard | 60-75 | 15-25 | 15-25 | 25-40 | 15-30 |
+| Galvantula | R+ · Standard | 45-70 | 50-75 | 40-65 | 35-60 | 25-45 |
 | Garchomp | C · Standard | 65-75 | 40-70 | 40-55 | 30-45 | 30-50 |
 | Garganacl | R+ · Standard | 10-25 | 30-55 | 10-30 | 55-85 | 10-20 |
 | Gastrodon | C · Standard | 70-90 | 0-15 | 5-10 | 10-20 | 0-10 |
 | Genesect | MS · Standard | 21-40 | 21-40 | 21-40 | 41-60 | 41-60 |
 | Gengar | R+ · Standard | 35-55 | 45-65 | 25-40 | 30-55 | 20-35 |
+| Gengar (Mega) | R+ · Standard | 35-55 | 45-65 | 25-40 | 30-55 | 20-35 |
 | Girafarig | C · Standard | 40-65 | 20-35 | 25-45 | 30-50 | 30-45 |
 | Glastrier | MS · Standard | 30-60 | 20-50 | 20-40 | 60-120 | 30-65 |
 | Gliscor | R+ · Standard | 55-65 | 10-25 | 25-40 | 20-30 | 15-25 |
 | Gogoat | C · Standard | 65-75 | 40-60 | 45-65 | 45-65 | 40-60 |
+| Golduck | R+ · Standard | 45-65 | 40-65 | 40-60 | 40-65 | 35-55 |
+| Golisopod | R+ · Standard | 25-45 | 35-60 | 20-40 | 45-70 | 15-30 |
 | Golurk | C · Standard | 65-80 | 40-65 | 35-50 | 60-85 | 40-60 |
 | Goodra | C · Standard | 60-70 | 20-35 | 20-35 | 55-85 | 45-60 |
 | Goodra (Hisui) | C · Standard | 50-60 | 10-25 | 10-25 | 70-100 | 20-35 |
@@ -435,6 +463,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Hydrapple | R+ · Standard | 25-45 | 35-60 | 25-50 | 50-80 | 20-35 |
 | Hydreigon | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Iron Leaves | R+ · Standard | 55-80 | 45-70 | 55-85 | 35-60 | 25-45 |
+| Iron Valiant | R+ · Standard | 50-70 | 55-75 | 40-60 | 35-55 | 20-35 |
 | Keldeo | MS · Standard | 30-60 | 20-50 | 40-50 | 100-145 | 30-65 |
 | Kilowattrel | C · Standard | 10-40 | 80-100 | 10-40 | 10-40 | 10-40 |
 | Kingler | R+ · Standard | 25-50 | 20-40 | 20-40 | 30-55 | 10-25 |
@@ -460,6 +489,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Lugia | MS · Standard | 90-100 | 15-30 | 10-20 | 15-30 | 10-20 |
 | Lugia (Shadow) | LL · Standard | 90-100 | 15-30 | 10-20 | 15-30 | 10-20 |
 | Luxray | R+ · Standard | 25-50 | 40-70 | 25-50 | 35-65 | 20-40 |
+| Lycanroc | R+ · Standard | 50-75 | 45-70 | 45-70 | 35-60 | 25-50 |
 | Mabosstiff | R+ · Standard | 35-55 | 30-50 | 35-60 | 40-70 | 20-35 |
 | Mamoswine | C · Standard | 30-40 | 20-30 | 20-35 | 60-90 | 10-20 |
 | Manectric | R+ · Standard | 35-65 | 30-55 | 35-65 | 25-45 | 20-40 |
@@ -477,11 +507,13 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Miltank | R+ · Standard | 30-55 | 25-45 | 35-60 | 50-80 | 20-35 |
 | Miraidon | MS · Standard | 65-85 | 35-60 | 50-85 | 30-60 | 35-45 |
 | Moltres | C · Standard | 70-90 | 30-60 | 10-20 | 40-80 | 25-50 |
+| Moltres (Galar) | C · Standard | 70-90 | 30-60 | 10-20 | 40-80 | 25-50 |
 | Mr. Mime | C · Standard | 20-40 | 15-45 | 25-45 | 35-60 | 15-35 |
 | MT | LL · Standard | 50-75 | 35-55 | 20-40 | 125-150 | 10-25 |
 | MT2 | LL · Standard | 50-75 | 35-55 | 20-40 | 125-150 | 10-25 |
 | Mudsdale | C · Standard | 50-70 | 30-60 | 30-40 | 70-100 | 30-40 |
 | Nidoking | R+ · Standard | 65-75 | 40-70 | 40-55 | 30-45 | 30-50 |
+| Nidoqueen | R+ · Standard | 20-70 | 15-30 | 25-50 | 30-60 | 5-10 |
 | Ninetales | R+ · Standard | 65-85 | 40-75 | 45-70 | 30-60 | 40-60 |
 | Noctowl | R+ · Standard | 35-55 | 15-30 | 20-35 | 20-35 | 10-25 |
 | Noivern | C · Standard | 65-85 | 30-50 | 35-50 | 10-20 | 30-45 |
@@ -500,6 +532,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Raticate | R+ · Standard | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
 | Rayquaza | R+ · Standard | 41-60 | 21-40 | 21-40 | 61-80 | 41-60 |
 | Rayquaza | MS · Standard | 41-60 | 21-40 | 21-40 | 61-80 | 41-60 |
+| Rayquaza (Mega) | MS · Standard | 41-60 | 21-40 | 21-40 | 61-80 | 41-60 |
 | Regice | R+ · Standard | 10-30 | 35-60 | 15-30 | 40-80 | 10-25 |
 | Regidrago | R+ · Standard | 25-45 | 35-60 | 35-55 | 45-80 | 25-45 |
 | Regieleki | R+ · Standard | 65-75 | 40-70 | 40-55 | 30-45 | 30-50 |
@@ -594,10 +627,11 @@ A Pokémon can appear more than once when **different mods** or **different envi
 </details>
 
 <details>
-<summary><strong>🌊 Water mounts · 62 configurations</strong></summary>
+<summary><strong>🌊 Water mounts · 67 configurations</strong></summary>
 
 | Pokémon | Configuration | Accel. | Skill | Speed | Stamina | Jump |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
+| Armaldo | R+ · Dolphin | 30-55 | 35-60 | 30-55 | 45-70 | 20-40 |
 | Basculegion | R+ · Dolphin | 40-65 | 35-60 | 45-75 | 30-65 | 25-45 |
 | Blastoise | C · Submarine | 45-65 | 50-75 | 35-65 | 35-70 | 30-50 |
 | Blastoise | MS · Submarine | 45-65 | 50-75 | 35-65 | 35-70 | 30-50 |
@@ -613,11 +647,14 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Dragapult | C · Dolphin | 60-85 | 55-70 | 50-65 | 25-35 | 40-55 |
 | Dragonite | C · Dolphin | 30-65 | 35-50 | 30-50 | 60-90 | 55-85 |
 | Drampa | C · Boat | 10-25 | 50-70 | 10-30 | 50-65 | 20-40 |
+| Drednaw | R+ · Dolphin | 45-65 | 45-70 | 45-65 | 60-85 | 25-45 |
 | Eelektross | R+ · Dolphin | 35-65 | 45-75 | 30-60 | 45-75 | 20-40 |
 | Empoleon | R+ · Dolphin | 30-60 | 45-75 | 30-60 | 40-80 | 25-45 |
 | Feraligatr | R+ · Dolphin | 40-65 | 40-70 | 35-60 | 45-80 | 30-55 |
 | Floatzel | R+ · Dolphin | 40-70 | 45-75 | 35-65 | 35-65 | 25-45 |
 | Garchomp | C · Boat | 75-85 | 10-25 | 35-60 | 5-10 | 40-80 |
+| Golduck | R+ · Dolphin | 60-80 | 50-70 | 55-75 | 50-70 | 40-60 |
+| Golisopod | R+ · Dolphin | 45-70 | 40-65 | 45-70 | 45-75 | 20-40 |
 | Gorebyss | R+ · Dolphin | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
 | Gyarados | C · Dolphin | 40-60 | 35-65 | 30-55 | 45-75 | 40-70 |
 | Huntail | R+ · Dolphin | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
@@ -645,6 +682,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Palafin | R+ · Dolphin | 45-70 | 50-80 | 45-75 | 40-70 | 35-60 |
 | Rayquaza | R+ · Boat | 0-20 | 21-40 | 41-60 | 0-20 | 41-60 |
 | Rayquaza | MS · Boat | 0-20 | 21-40 | 41-60 | 0-20 | 41-60 |
+| Rayquaza (Mega) | MS · Boat | 0-20 | 21-40 | 41-60 | 0-20 | 41-60 |
 | Regieleki | R+ · Boat | 75-85 | 10-25 | 35-60 | 5-10 | 40-80 |
 | Relicanth | C · Submarine | 25-40 | 40-80 | 15-35 | 50-90 | 50-75 |
 | Samurott | R+ · Dolphin | 30-55 | 45-75 | 30-55 | 50-85 | 25-45 |
@@ -664,7 +702,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 </details>
 
 <details>
-<summary><strong>🪶 Flying mounts · 96 configurations</strong></summary>
+<summary><strong>🪶 Flying mounts · 100 configurations</strong></summary>
 
 | Pokémon | Configuration | Accel. | Skill | Speed | Stamina | Jump |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
@@ -704,6 +742,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Garchomp | C · Jet | 50-70 | 50-60 | 70-80 | 30-50 | 20-70 |
 | Genesect | MS · Bird | 41-60 | 41-60 | 80-160 | 80-120 | 41-60 |
 | Gengar | R+ · Hover | 25-45 | 55-80 | 20-35 | 30-60 | 25-45 |
+| Gengar (Mega) | R+ · Hover | 25-45 | 55-80 | 20-35 | 30-60 | 25-45 |
 | Gliscor | R+ · Bird | 45-75 | 55-85 | 30-65 | 30-65 | 30-65 |
 | Golurk | C · Rocket | 10-35 | 15-30 | 45-75 | 30-50 | 25-40 |
 | Gyarados | C · Jet | 35-60 | 45-65 | 15-50 | 15-55 | 20-45 |
@@ -738,6 +777,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Mewtwo (Shadow) | LL · Jet | 50-70 | 60-80 | 70-95 | 95-105 | 40-60 |
 | Miraidon | MS · Bird | 45-75 | 55-85 | 30-65 | 30-65 | 30-65 |
 | Moltres | C · Bird | 70-85 | 65-90 | 70-85 | 80-100 | 65-90 |
+| Moltres (Galar) | C · Bird | 70-85 | 65-90 | 70-85 | 80-100 | 65-90 |
 | Necrozma | MS · Hover | 65-90 | 41-80 | 34-70 | 20-25 | 45-65 |
 | Nihilego | R+ · Bird | 30-55 | 50-75 | 35-60 | 55-80 | 20-45 |
 | Noctowl | R+ · Bird | 30-55 | 45-75 | 25-55 | 30-60 | 30-55 |
@@ -746,6 +786,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Pidgeot | C · Bird | 45-70 | 35-65 | 30-65 | 25-40 | 55-80 |
 | Rayquaza | R+ · Jet | 61-68 | 150-180 | 41-75 | 162-220 | 41-60 |
 | Rayquaza | MS · Jet | 61-68 | 150-180 | 41-75 | 162-220 | 41-60 |
+| Rayquaza (Mega) | MS · Jet | 61-68 | 150-180 | 41-75 | 162-220 | 41-60 |
 | Regieleki | R+ · Jet | 50-70 | 50-60 | 70-80 | 30-50 | 20-70 |
 | Reshiram | MS · Bird | 41-60 | 41-60 | 21-40 | 41-60 | 41-60 |
 | Salamence | C · Bird | 60-75 | 40-65 | 60-75 | 65-85 | 60-85 |
@@ -761,6 +802,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Toucannon | R+ · Bird | 40-70 | 55-85 | 35-70 | 35-65 | 25-60 |
 | Tropius | C · Bird | 20-45 | 20-40 | 20-45 | 55-80 | 70-90 |
 | Volcarona | C · Bird | 45-65 | 55-75 | 30-50 | 65-90 | 25-35 |
+| Yanmega | R+ · Bird | 65-85 | 45-70 | 60-80 | 45-70 | 30-55 |
 | Yveltal | MS · Bird | 61-68 | 150-180 | 41-75 | 162-220 | 41-60 |
 | Zapdos | C · Bird | 65-90 | 70-85 | 80-100 | 65-85 | 70-85 |
 | Zekrom | MS · Bird | 41-60 | 41-60 | 21-40 | 41-60 | 41-60 |
@@ -792,14 +834,14 @@ Camera and riding options are in `config/cobblemon/main.json`. To reduce camera 
 ## 📚 Sources and compatibility
 
 - [Official Cobblemon riding guide](https://wiki.cobblemon.com/index.php/Pok%C3%A9mon/Riding) and [1.8.1 release notes](https://wiki.cobblemon.com/index.php/1.8.1) for native riding data.
-- [Cobblemon Ride+](https://github.com/LevelsFR/Cobblemon-Ride-Plus), **1.2.7b** source version (118 species definitions).
+- [Cobblemon Ride+](https://modrinth.com/mod/cobblemon-ride) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride)), **1.4.0** source version (130 species definitions and 3 form-specific overlays).
 - [Cobblemon Mega Showdown](https://github.com/yajatkaul/CobblemonMegaShowdown), **1.3.0** source version.
 - [Lost Lore](https://github.com/Lvnatic-T/Lost-Lore), **3.2.0** source version.
 
 **Navas ZA Mega:** the previously inspected `zamega-neoforge-1.8.1+1.8.jar` contained no additional `riding` definitions. Forms without explicit seats are excluded from the main catalog.
 
 {% hint style="info" %}
-This page consolidates previously documented source data. The complete native Cobblemon 1.8.1 raw JAR has not been audited here, and the effective interaction of all add-on overrides has not been tested in game.
+The affected Ride+ additions and calibrations were checked against v1.4.0. Form statistics reflect inherited riding behaviours in configurations tested with Cobblemon 1.8.4. Other data retain the earlier documented source baseline above; this is not a full audit of the latest native or add-on JARs. Datapack priority and installed versions can change the in-game result.
 {% endhint %}
 
 ---
