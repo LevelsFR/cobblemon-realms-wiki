@@ -5,28 +5,28 @@
 **Accès rapide :** [Catalogue des montures](#catalogue-des-montures) · [Statistiques](#statistiques-detaillees) · [Comment monter](#comment-monter-un-pokemon) · [Sources](#sources-et-compatibilite)
 
 {% hint style="info" %}
-**Vous cherchez un Pokémon ?** Ouvrez la tranche alphabétique correspondant à son nom, puis utilisez **Ctrl + F** (ou **Cmd + F** sur Mac). Les noms français connus sont accompagnés du nom anglais pour faciliter la recherche.
+**Vous cherchez un Pokémon ?** Ouvrez la tranche alphabétique correspondant à son nom anglais, puis utilisez **Ctrl + F** (ou **Cmd + F** sur Mac). Les noms français connus sont accompagnés du nom anglais pour faciliter la recherche.
 {% endhint %}
 
 {% hint style="info" %}
-**Mise à jour des montures : Ride+ 1.4.0 (Cobblemon 1.8.4).** Le catalogue inclut douze espèces ajoutées depuis la v1.2.7b, ainsi que Méga-Ectoplasma, Méga-Rayquaza (4 places) et Sulfura de Galar. Les statistiques des nouvelles espèces sont issues des JSON de la version 1.4.0 ; les trois extensions de forme ajustent les sièges et conservent les statistiques de déplacement héritées. La disponibilité dépend des versions effectivement installées et des addons de formes. Les données natives et des autres addons précédemment documentées restent identifiées par leur version source.
+**Mise à jour des montures : Ride+ 1.4.1 (Cobblemon 1.8.4).** Bamboiselle (Celesteela) rejoint les montures aériennes avec une place ; cette version corrige aussi un crash au démarrage sur Fabric. Galopa de Galar, déjà pris en charge depuis la v1.2.7, est désormais référencé séparément. Méga-Ectoplasma, Méga-Rayquaza (4 places) et Sulfura de Galar conservent leurs extensions de forme et statistiques héritées. Les données natives et des autres addons conservent leurs versions sources indiquées.
 {% endhint %}
 
 ## 🔎 Catalogue des montures
 
-**279 entrées Pokémon/formes**, regroupées et dédoublonnées. Chaque Pokémon apparaît **une seule fois** dans ce catalogue, même lorsque plusieurs mods lui fournissent une monture.
+**281 entrées Pokémon/formes**, regroupées et dédoublonnées. Chaque Pokémon apparaît **une seule fois** dans ce catalogue, même lorsque plusieurs mods lui fournissent une monture.
 
 | Code | Origine |
 | --- | --- |
 | **C** | Cobblemon 1.8.1 natif |
-| **R+** | Cobblemon Ride+ 1.4.0 |
+| **R+** | Cobblemon Ride+ 1.4.1 |
 | **MS** | Mega Showdown 1.3.0 |
 | **LL** | Lost Lore 3.2.0 |
 
 **Lecture :** Terre, Eau et Air affichent les **styles disponibles selon les sources**. **Places** indique le nombre de sièges déclaré. Quand deux mods ne sont pas d'accord, les valeurs sont précisées par source (ex. `C:7 · R+:1`). Ce n'est **pas** un nombre de sièges cumulatif.
 
 <details>
-<summary><strong>📖 A-F · 81 entrées</strong></summary>
+<summary><strong>📖 A-F · 87 entrées</strong></summary>
 
 | Pokémon | 🌍 Terre | 🌊 Eau | ☁️ Air | Places | Sources |
 | --- | --- | --- | --- | :---: | --- |
@@ -62,6 +62,7 @@
 | **Butterfree** | — | — | Oiseau | 1 | R+ |
 | **Camerupt** | Standard | — | — | 6 | C |
 | **Carracosta** | Standard | Dauphin | — | 1 | R+ |
+| **Bamboiselle (Celesteela)** | — | — | Oiseau | 1 | R+ |
 | **Centiskorch** | Standard | — | — | 1 | R+ |
 | **Ceruledge** | Standard | — | — | 1 | R+ |
 | **Cetitan** | Standard | — | — | 1 | R+ |
@@ -120,7 +121,7 @@
 </details>
 
 <details>
-<summary><strong>📖 G-L · 52 entrées</strong></summary>
+<summary><strong>📖 G-L · 58 entrées</strong></summary>
 
 | Pokémon | 🌍 Terre | 🌊 Eau | ☁️ Air | Places | Sources |
 | --- | --- | --- | --- | :---: | --- |
@@ -186,7 +187,7 @@
 </details>
 
 <details>
-<summary><strong>📖 M-R · 61 entrées</strong></summary>
+<summary><strong>📖 M-R · 65 entrées</strong></summary>
 
 | Pokémon | 🌍 Terre | 🌊 Eau | ☁️ Air | Places | Sources |
 | --- | --- | --- | --- | :---: | --- |
@@ -232,7 +233,8 @@
 | **Raging Bolt** | Standard | — | — | 1 | R+ |
 | **Raichu** | Standard | — | — | 1 | R+ |
 | **Rampardos** | Standard | — | — | 1 | R+ |
-| **Rapidash** | Standard | — | — | 1 | R+ |
+| **Galopa (Rapidash)** | Standard | — | — | 1 | R+ |
+| **Galopa de Galar (Rapidash - Galar)** | Standard | — | — | 1 | R+ |
 | **Raticate** | Standard | — | — | 1 | R+ |
 | **Rayquaza** | Standard | Bateau | Jet | 4 | R+ · MS |
 | **Méga-Rayquaza (Rayquaza - Mega)** | Standard | Bateau | Jet | 4 | MS · R+ |
@@ -258,7 +260,7 @@
 </details>
 
 <details>
-<summary><strong>📖 S-Z · 70 entrées</strong></summary>
+<summary><strong>📖 S-Z · 71 entrées</strong></summary>
 
 | Pokémon | 🌍 Terre | 🌊 Eau | ☁️ Air | Places | Sources |
 | --- | --- | --- | --- | :---: | --- |
@@ -340,6 +342,10 @@
 **Attention aux chevauchements :** plusieurs addons peuvent modifier le même Pokémon. Les styles et places ci-dessus regroupent **ce que déclarent les fichiers**, sans garantir que toutes les options seront actives simultanément. En particulier, les sièges déclarés diffèrent pour **Tortank, Oyacata, Ho-Oh, Vrombotor et Rexillius** selon le fournisseur. La priorité des données chargées détermine le comportement en jeu.
 {% endhint %}
 
+{% hint style="info" %}
+**Bamboiselle (Celesteela) :** Cobblemon 1.8.4 contient sa définition d'espèce, mais pas son modèle. Un fournisseur de modèle compatible est nécessaire, par exemple [Complete Cobblemon Collection (CCC) 1.8.4](https://www.curseforge.com/minecraft/texture-packs/complete-cobblemon-collection/files/9503778), utilisé comme référence pour la calibration. Ride+ fournit uniquement les données de monture. Cela ne garantit pas sa disponibilité à l'état sauvage sur le serveur. **Galopa de Galar** hérite de la configuration de Galopa lorsque sa surcharge de monture est vide.
+{% endhint %}
+
 ## 📊 Statistiques détaillées
 
 Ces trois sous-tableaux sont **facultatifs** : utilisez-les uniquement pour comparer les statistiques. Les statistiques de monture sont indépendantes des statistiques de combat. Les colonnes indiquent les plages **Accél.**, **Maniab.** (maniabilité), **Vit.**, **End.** et **Saut**.
@@ -347,7 +353,7 @@ Ces trois sous-tableaux sont **facultatifs** : utilisez-les uniquement pour comp
 Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou **plusieurs milieux** définissent des caractéristiques différentes. **Configuration** combine le code du fournisseur avec son style de monture. Les plages peuvent dépasser 100 dans les addons.
 
 <details>
-<summary><strong>🐾 Montures terrestres · 272 configurations</strong></summary>
+<summary><strong>🐾 Montures terrestres · 273 configurations</strong></summary>
 
 | Pokémon | Configuration | Accél. | Maniab. | Vit. | End. | Saut |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
@@ -528,7 +534,8 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Raging Bolt | R+ · Standard | 20-45 | 35-65 | 20-45 | 45-80 | 20-40 |
 | Raichu | R+ · Standard | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
 | Rampardos | R+ · Standard | 20-45 | 35-60 | 15-35 | 40-75 | 20-35 |
-| Rapidash | R+ · Standard | 55-80 | 35-55 | 60-85 | 35-55 | 30-50 |
+| Galopa (Rapidash) | R+ · Standard | 55-80 | 35-55 | 60-85 | 35-55 | 30-50 |
+| Galopa de Galar (Rapidash - Galar) | R+ · Standard | 55-80 | 35-55 | 60-85 | 35-55 | 30-50 |
 | Raticate | R+ · Standard | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
 | Rayquaza | R+ · Standard | 41-60 | 21-40 | 21-40 | 61-80 | 41-60 |
 | Rayquaza | MS · Standard | 41-60 | 21-40 | 21-40 | 61-80 | 41-60 |
@@ -702,7 +709,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 </details>
 
 <details>
-<summary><strong>🪶 Montures aériennes · 100 configurations</strong></summary>
+<summary><strong>🪶 Montures aériennes · 101 configurations</strong></summary>
 
 | Pokémon | Configuration | Accél. | Maniab. | Vit. | End. | Saut |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
@@ -719,6 +726,7 @@ Une même espèce peut figurer plusieurs fois lorsque **plusieurs sources** ou *
 | Gueriaigle (Hisui) (Braviary (Hisui)) | C · Oiseau | 30-50 | 30-50 | 40-65 | 60-90 | 40-60 |
 | Archéodong (Bronzong) | C · Stationnaire | 40-65 | 25-40 | 15-30 | 10-20 | 30-50 |
 | Butterfree | R+ · Oiseau | 45-65 | 60-85 | 25-45 | 40-65 | 25-40 |
+| Bamboiselle (Celesteela) | R+ · Oiseau | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
 | Dracaufeu (Charizard) | C · Oiseau | 45-75 | 55-85 | 30-65 | 45-75 | 30-65 |
 | Dracaufeu (Charizard) | MS · Oiseau | 45-75 | 55-85 | 30-65 | 45-75 | 30-65 |
 | Dracaufeu (Mega-X) (Charizard (Mega-X)) | MS · Oiseau | 45-75 | 55-85 | 30-65 | 45-75 | 30-65 |
@@ -834,14 +842,14 @@ Les préférences de caméra et de pilotage figurent dans `config/cobblemon/main
 ## 📚 Sources et compatibilité
 
 - [Wiki officiel du système de montures Cobblemon](https://wiki.cobblemon.com/index.php/Pok%C3%A9mon/Riding) et [notes de version 1.8.1](https://wiki.cobblemon.com/index.php/1.8.1) pour les données natives.
-- [Cobblemon Ride+](https://modrinth.com/mod/cobblemon-ride) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride)), version source **1.4.0** (130 définitions d'espèces et 3 extensions de forme).
+- [Cobblemon Ride+](https://modrinth.com/mod/cobblemon-ride) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride)), version source **1.4.1** (131 définitions d'espèces et 3 extensions de forme), [sources du tag v1.4.1](https://github.com/LevelsFR/Cobblemon-Ride-Plus/tree/v1.4.1).
 - [Cobblemon Mega Showdown](https://github.com/yajatkaul/CobblemonMegaShowdown), version source **1.3.0**.
 - [Lost Lore](https://github.com/Lvnatic-T/Lost-Lore), version source **3.2.0**.
 
 **Navas ZA Mega** : le JAR `zamega-neoforge-1.8.1+1.8.jar` précédemment étudié n'apportait aucune déclaration `riding` supplémentaire. Les formes sans siège explicite ne figurent pas dans le catalogue principal.
 
 {% hint style="info" %}
-Les ajouts et calibrations concernés de Ride+ ont été vérifiés dans la version 1.4.0. Les statistiques des formes sont celles des comportements hérités dans les configurations testées avec Cobblemon 1.8.4. Les autres données proviennent du relevé antérieur indiqué ci-dessus : il ne s'agit pas d'un audit exhaustif des JAR natifs ou des addons dans leurs dernières versions. Les priorités de datapacks et les versions installées peuvent modifier le résultat en jeu.
+Les ajouts et calibrations concernés de Ride+ ont été vérifiés dans les versions 1.4.0 et 1.4.1. La calibration de Bamboiselle est issue du JSON définitif de la v1.4.1. Les statistiques des formes sont celles des comportements hérités dans les configurations testées avec Cobblemon 1.8.4. Les autres données proviennent du relevé antérieur indiqué ci-dessus : il ne s'agit pas d'un audit exhaustif des JAR natifs ou des addons dans leurs dernières versions. Les priorités de datapacks et les versions installées peuvent modifier le résultat en jeu.
 {% endhint %}
 
 ---
