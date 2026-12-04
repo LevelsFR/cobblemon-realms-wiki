@@ -9,24 +9,24 @@
 {% endhint %}
 
 {% hint style="info" %}
-**Mount update: Ride+ 1.4.0 (Cobblemon 1.8.4).** The catalog includes twelve species added since v1.2.7b, Mega Gengar, Mega Rayquaza (4 seats) and Galarian Moltres. New species statistics come from the v1.4.0 JSON files; the three form extensions adjust seats and retain inherited movement statistics. Availability depends on installed versions and form add-ons. Previously documented native and other add-on data retain their source version labels.
+**Mount update: Ride+ 1.4.1 (Cobblemon 1.8.4).** Celesteela joins the flying mounts with one seat; this release also fixes a Fabric startup crash. Galarian Rapidash, already supported since v1.2.7, is now listed separately. Mega Gengar, Mega Rayquaza (4 seats) and Galarian Moltres retain their form overlays and inherited riding stats. Previously documented native and other add-on data retain their source version labels.
 {% endhint %}
 
 ## 🔎 All mounts
 
-**279 unique Pokémon/form entries** after consolidating and deduplicating the documented native and add-on lists.
+**281 unique Pokémon/form entries** after consolidating and deduplicating the documented native and add-on lists.
 
 | Code | Source |
 | --- | --- |
 | **C** | Native Cobblemon 1.8.1 |
-| **R+** | Cobblemon Ride+ 1.4.0 |
+| **R+** | Cobblemon Ride+ 1.4.1 |
 | **MS** | Mega Showdown 1.3.0 |
 | **LL** | Lost Lore 3.2.0 |
 
 **How to read:** Land, Water and Air show the **styles available across the listed sources**. **Seats** is the declared seat count. If sources disagree, their separate values are shown (e.g. `C:7 · R+:1`), **not added together**.
 
 <details>
-<summary><strong>📖 A-F · 86 entries</strong></summary>
+<summary><strong>📖 A-F · 87 entries</strong></summary>
 
 | Pokémon | 🌍 Land | 🌊 Water | ☁️ Air | Seats | Sources |
 | --- | --- | --- | --- | :---: | --- |
@@ -62,6 +62,7 @@
 | **Butterfree** | — | — | Bird | 1 | R+ |
 | **Camerupt** | Standard | — | — | 6 | C |
 | **Carracosta** | Standard | Dolphin | — | 1 | R+ |
+| **Celesteela** | — | — | Bird | 1 | R+ |
 | **Centiskorch** | Standard | — | — | 1 | R+ |
 | **Ceruledge** | Standard | — | — | 1 | R+ |
 | **Cetitan** | Standard | — | — | 1 | R+ |
@@ -186,7 +187,7 @@
 </details>
 
 <details>
-<summary><strong>📖 M-R · 64 entries</strong></summary>
+<summary><strong>📖 M-R · 65 entries</strong></summary>
 
 | Pokémon | 🌍 Land | 🌊 Water | ☁️ Air | Seats | Sources |
 | --- | --- | --- | --- | :---: | --- |
@@ -233,6 +234,7 @@
 | **Raichu** | Standard | — | — | 1 | R+ |
 | **Rampardos** | Standard | — | — | 1 | R+ |
 | **Rapidash** | Standard | — | — | 1 | R+ |
+| **Rapidash (Galar)** | Standard | — | — | 1 | R+ |
 | **Raticate** | Standard | — | — | 1 | R+ |
 | **Rayquaza** | Standard | Boat | Jet | 4 | R+ · MS |
 | **Rayquaza (Mega)** | Standard | Boat | Jet | 4 | MS · R+ |
@@ -340,6 +342,10 @@
 **Overlapping add-ons:** multiple sources can redefine the same Pokémon. The styles and seats above summarize **what the files declare**, not a guarantee that all options will be active simultaneously. Seat definitions differ between providers for **Blastoise, Dondozo, Ho-Oh, Revavroom and Tyrantrum**. Loaded data priority determines the in-game result.
 {% endhint %}
 
+{% hint style="info" %}
+**Celesteela:** Cobblemon 1.8.4 includes its species definition but not its model. A compatible model provider is needed, such as [Complete Cobblemon Collection (CCC) 1.8.4](https://www.curseforge.com/minecraft/texture-packs/complete-cobblemon-collection/files/9503778), the reference model for calibration. Ride+ supplies riding data only. This does not guarantee wild availability on the server. **Galarian Rapidash** inherits Rapidash's riding configuration when its form riding override is empty.
+{% endhint %}
+
 ## 📊 Detailed riding stats
 
 These three optional tables are **for comparing stats**, not for browsing the entire mount roster. Riding stats are separate from battle stats. Columns show configured ranges for **Acceleration**, **Skill** (handling), **Speed**, **Stamina** and **Jump**.
@@ -347,7 +353,7 @@ These three optional tables are **for comparing stats**, not for browsing the en
 A Pokémon can appear more than once when **different mods** or **different environments** define different stats. The **Configuration** column combines the provider code and riding style. Add-on ranges can exceed 100.
 
 <details>
-<summary><strong>🐾 Land mounts · 272 configurations</strong></summary>
+<summary><strong>🐾 Land mounts · 273 configurations</strong></summary>
 
 | Pokémon | Configuration | Accel. | Skill | Speed | Stamina | Jump |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
@@ -529,6 +535,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Raichu | R+ · Standard | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
 | Rampardos | R+ · Standard | 20-45 | 35-60 | 15-35 | 40-75 | 20-35 |
 | Rapidash | R+ · Standard | 55-80 | 35-55 | 60-85 | 35-55 | 30-50 |
+| Rapidash (Galar) | R+ · Standard | 55-80 | 35-55 | 60-85 | 35-55 | 30-50 |
 | Raticate | R+ · Standard | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
 | Rayquaza | R+ · Standard | 41-60 | 21-40 | 21-40 | 61-80 | 41-60 |
 | Rayquaza | MS · Standard | 41-60 | 21-40 | 21-40 | 61-80 | 41-60 |
@@ -702,7 +709,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 </details>
 
 <details>
-<summary><strong>🪶 Flying mounts · 100 configurations</strong></summary>
+<summary><strong>🪶 Flying mounts · 101 configurations</strong></summary>
 
 | Pokémon | Configuration | Accel. | Skill | Speed | Stamina | Jump |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
@@ -719,6 +726,7 @@ A Pokémon can appear more than once when **different mods** or **different envi
 | Braviary (Hisui) | C · Bird | 30-50 | 30-50 | 40-65 | 60-90 | 40-60 |
 | Bronzong | C · Hover | 40-65 | 25-40 | 15-30 | 10-20 | 30-50 |
 | Butterfree | R+ · Bird | 45-65 | 60-85 | 25-45 | 40-65 | 25-40 |
+| Celesteela | R+ · Bird | 45-65 | 45-65 | 45-65 | 45-65 | 45-65 |
 | Charizard | C · Bird | 45-75 | 55-85 | 30-65 | 45-75 | 30-65 |
 | Charizard | MS · Bird | 45-75 | 55-85 | 30-65 | 45-75 | 30-65 |
 | Charizard (Mega-X) | MS · Bird | 45-75 | 55-85 | 30-65 | 45-75 | 30-65 |
@@ -834,14 +842,14 @@ Camera and riding options are in `config/cobblemon/main.json`. To reduce camera 
 ## 📚 Sources and compatibility
 
 - [Official Cobblemon riding guide](https://wiki.cobblemon.com/index.php/Pok%C3%A9mon/Riding) and [1.8.1 release notes](https://wiki.cobblemon.com/index.php/1.8.1) for native riding data.
-- [Cobblemon Ride+](https://modrinth.com/mod/cobblemon-ride) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride)), **1.4.0** source version (130 species definitions and 3 form-specific overlays).
+- [Cobblemon Ride+](https://modrinth.com/mod/cobblemon-ride) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride)), **1.4.1** source version (131 species definitions and 3 form-specific overlays), [v1.4.1 tagged source](https://github.com/LevelsFR/Cobblemon-Ride-Plus/tree/v1.4.1).
 - [Cobblemon Mega Showdown](https://github.com/yajatkaul/CobblemonMegaShowdown), **1.3.0** source version.
 - [Lost Lore](https://github.com/Lvnatic-T/Lost-Lore), **3.2.0** source version.
 
 **Navas ZA Mega:** the previously inspected `zamega-neoforge-1.8.1+1.8.jar` contained no additional `riding` definitions. Forms without explicit seats are excluded from the main catalog.
 
 {% hint style="info" %}
-The affected Ride+ additions and calibrations were checked against v1.4.0. Form statistics reflect inherited riding behaviours in configurations tested with Cobblemon 1.8.4. Other data retain the earlier documented source baseline above; this is not a full audit of the latest native or add-on JARs. Datapack priority and installed versions can change the in-game result.
+The affected Ride+ additions and calibrations were checked against v1.4.0 and v1.4.1. Celesteela's statistics come from the final v1.4.1 JSON. Form statistics reflect inherited riding behaviours in configurations tested with Cobblemon 1.8.4. Other data retain the earlier documented source baseline above; this is not a full audit of the latest native or add-on JARs. Datapack priority and installed versions can change the in-game result.
 {% endhint %}
 
 ---
