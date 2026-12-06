@@ -9,7 +9,7 @@
 {% endhint %}
 
 {% hint style="info" %}
-**Mise à jour des montures : Ride+ 1.4.2 (Cobblemon 1.8.4).** Amélioration du positionnement et du suivi des animations pour Absol, Pharamp, Arbok, Armaldo, Dragmara, Chapignon et Papilusion. Douze montures existantes ont été vérifiées et validées ; les statistiques, les modes de déplacement et le nombre de places restent inchangés.
+**Mise à jour des montures : Ride+ 1.4.2 (Cobblemon 1.8.4).** Amélioration du positionnement des cavaliers pour Absol, Aggron, Ampharos, Arbok, Armaldo, Armarouge, Aurorus, Basculegion, Beartic, Bewear, Breloom et Butterfree. Les 12 montures existaient déjà ; seule leur calibration visuelle a changé. Les statistiques, les modes de déplacement et le nombre de places restent inchangés.
 
 **Mise à jour précédente (1.4.1).** Bamboiselle (Celesteela) rejoint les montures aériennes avec une place ; cette version corrigeait aussi un crash au démarrage sur Fabric. Galopa de Galar, déjà pris en charge depuis la v1.2.7, est désormais référencé séparément. Méga-Ectoplasma, Méga-Rayquaza (4 places) et Sulfura de Galar conservent leurs extensions de forme et statistiques héritées. Les données natives et des autres addons conservent leurs versions sources indiquées.
 {% endhint %}
