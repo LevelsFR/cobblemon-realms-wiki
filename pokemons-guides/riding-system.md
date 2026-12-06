@@ -9,7 +9,7 @@
 {% endhint %}
 
 {% hint style="info" %}
-**Mount update: Ride+ 1.4.2 (Cobblemon 1.8.4).** Improved rider positioning and animation tracking for Absol, Ampharos, Arbok, Armaldo, Aurorus, Breloom and Butterfree. Twelve existing mounts were reviewed and validated; riding stats, movement styles and seat counts remain unchanged.
+**Mount update: Ride+ 1.4.2 (Cobblemon 1.8.4).** Improved rider positioning for Absol, Aggron, Ampharos, Arbok, Armaldo, Armarouge, Aurorus, Basculegion, Beartic, Bewear, Breloom and Butterfree. All twelve rides already existed; only their visual seat calibrations changed. Riding stats, movement styles and seat counts remain unchanged.
 
 **Previous update (1.4.1).** Celesteela joins the flying mounts with one seat; that release also fixed a Fabric startup crash. Galarian Rapidash, already supported since v1.2.7, is now listed separately. Mega Gengar, Mega Rayquaza (4 seats) and Galarian Moltres retain their form overlays and inherited riding stats. Previously documented native and other add-on data retain their source version labels.
 {% endhint %}
