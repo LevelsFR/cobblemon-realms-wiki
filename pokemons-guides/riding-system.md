@@ -9,7 +9,9 @@
 {% endhint %}
 
 {% hint style="info" %}
-**Mount update: Ride+ 1.4.1 (Cobblemon 1.8.4).** Celesteela joins the flying mounts with one seat; this release also fixes a Fabric startup crash. Galarian Rapidash, already supported since v1.2.7, is now listed separately. Mega Gengar, Mega Rayquaza (4 seats) and Galarian Moltres retain their form overlays and inherited riding stats. Previously documented native and other add-on data retain their source version labels.
+**Mount update: Ride+ 1.4.2 (Cobblemon 1.8.4).** Improved rider positioning and animation tracking for Absol, Ampharos, Arbok, Armaldo, Aurorus, Breloom and Butterfree. Twelve existing mounts were reviewed and validated; riding stats, movement styles and seat counts remain unchanged.
+
+**Previous update (1.4.1).** Celesteela joins the flying mounts with one seat; that release also fixed a Fabric startup crash. Galarian Rapidash, already supported since v1.2.7, is now listed separately. Mega Gengar, Mega Rayquaza (4 seats) and Galarian Moltres retain their form overlays and inherited riding stats. Previously documented native and other add-on data retain their source version labels.
 {% endhint %}
 
 ## 🔎 All mounts
@@ -19,7 +21,7 @@
 | Code | Source |
 | --- | --- |
 | **C** | Native Cobblemon 1.8.1 |
-| **R+** | Cobblemon Ride+ 1.4.1 |
+| **R+** | Cobblemon Ride+ 1.4.2 |
 | **MS** | Mega Showdown 1.3.0 |
 | **LL** | Lost Lore 3.2.0 |
 
@@ -842,14 +844,14 @@ Camera and riding options are in `config/cobblemon/main.json`. To reduce camera 
 ## 📚 Sources and compatibility
 
 - [Official Cobblemon riding guide](https://wiki.cobblemon.com/index.php/Pok%C3%A9mon/Riding) and [1.8.1 release notes](https://wiki.cobblemon.com/index.php/1.8.1) for native riding data.
-- [Cobblemon Ride+](https://modrinth.com/mod/cobblemon-ride) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride)), **1.4.1** source version (131 species definitions and 3 form-specific overlays), [v1.4.1 tagged source](https://github.com/LevelsFR/Cobblemon-Ride-Plus/tree/v1.4.1).
+- [Cobblemon Ride+](https://modrinth.com/mod/cobblemon-ride) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride)), **1.4.2** source version (131 species definitions and 3 form-specific overlays), [v1.4.2 tagged source](https://github.com/LevelsFR/Cobblemon-Ride-Plus/tree/v1.4.2).
 - [Cobblemon Mega Showdown](https://github.com/yajatkaul/CobblemonMegaShowdown), **1.3.0** source version.
 - [Lost Lore](https://github.com/Lvnatic-T/Lost-Lore), **3.2.0** source version.
 
 **Navas ZA Mega:** the previously inspected `zamega-neoforge-1.8.1+1.8.jar` contained no additional `riding` definitions. Forms without explicit seats are excluded from the main catalog.
 
 {% hint style="info" %}
-The affected Ride+ additions and calibrations were checked against v1.4.0 and v1.4.1. Celesteela's statistics come from the final v1.4.1 JSON. Form statistics reflect inherited riding behaviours in configurations tested with Cobblemon 1.8.4. Other data retain the earlier documented source baseline above; this is not a full audit of the latest native or add-on JARs. Datapack priority and installed versions can change the in-game result.
+The affected Ride+ additions and calibrations were checked against v1.4.0, v1.4.1 and v1.4.2. The v1.4.2 changes affect visual seat calibration only; no mount or riding statistic was added or changed. Celesteela's statistics come from the final v1.4.1 JSON. Form statistics reflect inherited riding behaviours in configurations tested with Cobblemon 1.8.4. Other data retain the earlier documented source baseline above; this is not a full audit of the latest native or add-on JARs. Datapack priority and installed versions can change the in-game result.
 {% endhint %}
 
 ---

@@ -9,7 +9,9 @@
 {% endhint %}
 
 {% hint style="info" %}
-**Mise à jour des montures : Ride+ 1.4.1 (Cobblemon 1.8.4).** Bamboiselle (Celesteela) rejoint les montures aériennes avec une place ; cette version corrige aussi un crash au démarrage sur Fabric. Galopa de Galar, déjà pris en charge depuis la v1.2.7, est désormais référencé séparément. Méga-Ectoplasma, Méga-Rayquaza (4 places) et Sulfura de Galar conservent leurs extensions de forme et statistiques héritées. Les données natives et des autres addons conservent leurs versions sources indiquées.
+**Mise à jour des montures : Ride+ 1.4.2 (Cobblemon 1.8.4).** Amélioration du positionnement et du suivi des animations pour Absol, Pharamp, Arbok, Armaldo, Dragmara, Chapignon et Papilusion. Douze montures existantes ont été vérifiées et validées ; les statistiques, les modes de déplacement et le nombre de places restent inchangés.
+
+**Mise à jour précédente (1.4.1).** Bamboiselle (Celesteela) rejoint les montures aériennes avec une place ; cette version corrigeait aussi un crash au démarrage sur Fabric. Galopa de Galar, déjà pris en charge depuis la v1.2.7, est désormais référencé séparément. Méga-Ectoplasma, Méga-Rayquaza (4 places) et Sulfura de Galar conservent leurs extensions de forme et statistiques héritées. Les données natives et des autres addons conservent leurs versions sources indiquées.
 {% endhint %}
 
 ## 🔎 Catalogue des montures
@@ -19,7 +21,7 @@
 | Code | Origine |
 | --- | --- |
 | **C** | Cobblemon 1.8.1 natif |
-| **R+** | Cobblemon Ride+ 1.4.1 |
+| **R+** | Cobblemon Ride+ 1.4.2 |
 | **MS** | Mega Showdown 1.3.0 |
 | **LL** | Lost Lore 3.2.0 |
 
@@ -842,14 +844,14 @@ Les préférences de caméra et de pilotage figurent dans `config/cobblemon/main
 ## 📚 Sources et compatibilité
 
 - [Wiki officiel du système de montures Cobblemon](https://wiki.cobblemon.com/index.php/Pok%C3%A9mon/Riding) et [notes de version 1.8.1](https://wiki.cobblemon.com/index.php/1.8.1) pour les données natives.
-- [Cobblemon Ride+](https://modrinth.com/mod/cobblemon-ride) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride)), version source **1.4.1** (131 définitions d'espèces et 3 extensions de forme), [sources du tag v1.4.1](https://github.com/LevelsFR/Cobblemon-Ride-Plus/tree/v1.4.1).
+- [Cobblemon Ride+](https://modrinth.com/mod/cobblemon-ride) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride)), version source **1.4.2** (131 définitions d'espèces et 3 extensions de forme), [sources du tag v1.4.2](https://github.com/LevelsFR/Cobblemon-Ride-Plus/tree/v1.4.2).
 - [Cobblemon Mega Showdown](https://github.com/yajatkaul/CobblemonMegaShowdown), version source **1.3.0**.
 - [Lost Lore](https://github.com/Lvnatic-T/Lost-Lore), version source **3.2.0**.
 
 **Navas ZA Mega** : le JAR `zamega-neoforge-1.8.1+1.8.jar` précédemment étudié n'apportait aucune déclaration `riding` supplémentaire. Les formes sans siège explicite ne figurent pas dans le catalogue principal.
 
 {% hint style="info" %}
-Les ajouts et calibrations concernés de Ride+ ont été vérifiés dans les versions 1.4.0 et 1.4.1. La calibration de Bamboiselle est issue du JSON définitif de la v1.4.1. Les statistiques des formes sont celles des comportements hérités dans les configurations testées avec Cobblemon 1.8.4. Les autres données proviennent du relevé antérieur indiqué ci-dessus : il ne s'agit pas d'un audit exhaustif des JAR natifs ou des addons dans leurs dernières versions. Les priorités de datapacks et les versions installées peuvent modifier le résultat en jeu.
+Les ajouts et calibrations concernés de Ride+ ont été vérifiés dans les versions 1.4.0, 1.4.1 et 1.4.2. Les changements de la v1.4.2 concernent uniquement la calibration visuelle des sièges ; aucune monture ni statistique de déplacement n'a été ajoutée ou modifiée. La calibration de Bamboiselle est issue du JSON définitif de la v1.4.1. Les statistiques des formes sont celles des comportements hérités dans les configurations testées avec Cobblemon 1.8.4. Les autres données proviennent du relevé antérieur indiqué ci-dessus : il ne s'agit pas d'un audit exhaustif des JAR natifs ou des addons dans leurs dernières versions. Les priorités de datapacks et les versions installées peuvent modifier le résultat en jeu.
 {% endhint %}
 
 ---
