@@ -35,7 +35,7 @@ Once the portal disappears, all players still inside are automatically expelled.
 
 ---
 
-# ⛏️ Excavation Mini-Game
+## ⛏️ Excavation Mini-Game
 
 {% hint style="warning" %}
 <p align="center">
@@ -120,7 +120,7 @@ The complete list of available rewards can be found on the following page:
 
 ---
 
-# 🥾 Hikers
+## 🥾 Hikers
 
 Even underground, you are never completely alone...
 
@@ -137,7 +137,7 @@ They are worth much more than they seem.
 
 ---
 
-# 🌿 Pokémon Hideaways
+## 🌿 Pokémon Hideaways
 
 **Pokémon Hideaways** are special areas that use the spawners from **Cobblemon Trial Edition**.
 <br>
@@ -154,7 +154,7 @@ However, the cave will remain fully explorable.
 
 ---
 
-# 🏠 Abandoned Secret Bases
+## 🏠 Abandoned Secret Bases
 
 Some old bases seem to have been deserted for nearly twenty years.
 

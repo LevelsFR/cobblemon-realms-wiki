@@ -1,5 +1,7 @@
 
 
+# Optimize Solo Performance
+
 {% hint style="info" %}
 <p align="center">
 If you experience freezes, rollbacks, memory slowdowns, or performance issues while playing Cobblemon Realms in singleplayer, adjusting your JVM arguments can significantly improve game stability.
@@ -8,7 +10,7 @@ If you experience freezes, rollbacks, memory slowdowns, or performance issues wh
 
 ---
 
-# 📋 Recommended Configuration
+## 📋 Recommended Configuration
 
 | Element | Recommendation |
 |---|---|
@@ -19,7 +21,7 @@ If you experience freezes, rollbacks, memory slowdowns, or performance issues wh
 
 ---
 
-# ⚙️ Recommended JVM Arguments
+## ⚙️ Recommended JVM Arguments
 
 Copy the following JVM tuning arguments into your additional Java settings. Set the RAM allocation separately using the CurseForge slider:
 
@@ -32,7 +34,7 @@ Copy the following JVM tuning arguments into your additional Java settings. Set 
 
 ---
 
-# 🛠️ Configuration in CurseForge
+## 🛠️ Configuration in CurseForge
 
 ## ☝🏼 Steps
 
@@ -53,7 +55,7 @@ CurseForge manages Minecraft's Java memory allocation through its RAM slider. Do
 
 ---
 
-# 📈 What These Settings Improve
+## 📈 What These Settings Improve
 
 - ✅ Reduced freezes and micro-stutters
 - ✅ Better memory management (GC)

@@ -1,0 +1,105 @@
+export const nonIndexableMarkdown = new Set([
+  'docs/admin-v8-editorial-workspace.md',
+  'docs/admin-v8-migration.md',
+  'mods-guides/legendary_monuments/distortion_world.md',
+  'mods-guides/legendary_monuments/distortion_world_portal.md',
+  'fr-FR/mods-guides/legendary_monuments/distortion_world.md',
+  'fr-FR/mods-guides/legendary_monuments/distortion_world_portal.md'
+]);
+
+export function isNonIndexableMarkdown(sourcePath) {
+  return nonIndexableMarkdown.has(sourcePath);
+}
+
+export function seoMetadataOverride(sourcePath, heading, language) {
+  if (!sourcePath) return null;
+
+  const isFrench = language === 'fr';
+  const relative = sourcePath.replace(/^fr-FR\//, '');
+  const cleanHeading = String(heading || '').replace(/^[^\p{L}\p{N}]+/u, '').trim();
+  const generation = relative.match(/^pokemons-guides\/gen-list(2?)\/gen_(\d+)\.md$/);
+  if (generation) {
+    const type = generation[1] === '2' ? 'obtain' : 'spawn';
+    const title = isFrench
+      ? `${type === 'spawn' ? 'Lieux d’apparition des' : 'Comment obtenir les'} Pokémon légendaires : ${cleanHeading}`
+      : `${type === 'spawn' ? 'Legendary Pokémon Spawns' : 'How to Obtain Legendary Pokémon'}: ${cleanHeading}`;
+    const description = isFrench
+      ? (type === 'spawn'
+        ? `Découvrez les lieux et biomes d’apparition des Pokémon légendaires de ${cleanHeading} dans Cobblemon Realms.`
+        : `Découvrez comment obtenir ou invoquer les Pokémon légendaires de ${cleanHeading} dans Cobblemon Realms, avec les objets et étapes requis.`)
+      : (type === 'spawn'
+        ? `Find the spawn locations and biomes for ${cleanHeading} Legendary Pokémon in Cobblemon Realms.`
+        : `Learn how to obtain or summon ${cleanHeading} Legendary Pokémon in Cobblemon Realms, including the required items and steps.`);
+    return { title, description };
+  }
+
+  if (relative === 'pokemons-guides/legendary_monuments.md') {
+    return isFrench
+      ? {
+          title: 'Guide d’invocation des Pokémon légendaires',
+          description: 'Parcourez les guides d’invocation des Pokémon légendaires de Cobblemon Realms, classés par génération.'
+        }
+      : {
+          title: 'Legendary Pokémon Summoning Guide',
+          description: 'Browse Cobblemon Realms guides for summoning and obtaining legendary Pokémon, organized by generation.'
+        };
+  }
+
+  if (relative === 'pokemons-guides/myths-and-legends-legendaries.md') {
+    return isFrench
+      ? {
+          title: 'Lieux d’apparition des Pokémon légendaires',
+          description: 'Trouvez les biomes et lieux d’apparition des Pokémon légendaires dans les guides Cobblemon Realms classés par génération.'
+        }
+      : {
+          title: 'Legendary Pokémon Locations and Biomes',
+          description: 'Find legendary Pokémon spawn locations and biomes in the Cobblemon Realms guides, organized by generation.'
+        };
+  }
+
+  const ultraDimension = relative.match(/^mods-guides\/CobbleSafari\/ultra-dimensions\/(ultra_[a-z]+)\.md$/);
+  if (ultraDimension) {
+    const name = ultraDimension[1].replace(/^ultra_/, '').replace(/(^|_)([a-z])/g, (_, space, letter) => `${space ? ' ' : ''}${letter.toUpperCase()}`);
+    return isFrench
+      ? {
+          title: `Ultra ${name} : rencontres de Pokémon`,
+          description: `Consultez les rencontres de l’Ultra-Dimension Ultra ${name} dans Cobblemon Realms; elles varient selon le rang de la brèche et les réglages du serveur.`
+        }
+      : {
+          title: `Ultra ${name}: Pokémon Encounters`,
+          description: `Explore the Ultra ${name} encounter pool in Cobblemon Realms; Pokémon can vary with wormhole rank and server settings.`
+        };
+  }
+
+  const starterTwo = relative.match(/^pokemons-exclusives\/(char2|bulb2|squi2)\.md$/);
+  if (starterTwo) {
+    const name = isFrench
+      ? cleanHeading
+      : { char2: 'Charmander Two', bulb2: 'Bulbasaur Two', squi2: 'Squirtle Two' }[starterTwo[1]];
+    return isFrench
+      ? {
+          description: `Découvrez ${name}, ses statistiques, ses talents et sa méthode d’obtention par résurrection de fossiles dans Cobblemon Realms.`
+        }
+      : {
+          description: `Explore ${name}'s stats, abilities, and fossil restoration method in Cobblemon Realms.`
+        };
+  }
+
+  if (relative === 'pokemons-guides/levelcap-and-trainers.md') {
+    return isFrench
+      ? {
+          title: 'Niveau maximum et progression des arènes',
+          description: 'Comprenez le niveau maximum de votre équipe, l’ordre des arènes et la progression des badges dans Cobblemon Realms.'
+        }
+      : {
+          title: 'Cobblemon Level Cap and Gym Progression',
+          description: 'Learn the Cobblemon Realms level cap, Gym World Tour order, badge progression, and how the team level limit increases.'
+        };
+  }
+
+  if (relative === 'cobblemon-craft/aprijuice-guide.md' && isFrench) {
+    return { title: 'Guide de l’Aprijuice' };
+  }
+
+  return null;
+}

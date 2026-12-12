@@ -89,7 +89,7 @@
 
     const existingLinks = [...tocNav.querySelectorAll(':scope > a')];
     const pageTitle = article.querySelector(':scope > h1');
-    const fakemonHeadings = [...article.querySelectorAll('h1')]
+    const fakemonHeadings = [...article.querySelectorAll('h2')]
       .filter((heading) => heading !== pageTitle && !heading.closest('.hint'));
 
     if (!existingLinks.length || !fakemonHeadings.length) return false;
@@ -104,8 +104,8 @@
       let cursor = parentHeading.nextElementSibling;
 
       while (cursor) {
-        if (cursor.matches?.('h1')) break;
-        if (cursor.matches?.('h2') && !cursor.closest('.hint')) childHeadings.push(cursor);
+        if (cursor.matches?.('h2')) break;
+        if (cursor.matches?.('h3') && !cursor.closest('.hint')) childHeadings.push(cursor);
         cursor = cursor.nextElementSibling;
       }
 
@@ -121,10 +121,11 @@
         link.classList.add('toc-depth-3');
       });
 
-      const parentLink = document.createElement('a');
+      const parentLink = linkById.get(parentId) || document.createElement('a');
       parentLink.href = `#${parentId}`;
       parentLink.textContent = parentHeading.textContent.trim();
       parentLink.className = 'toc-depth-2';
+      if (linkById.has(parentId)) claimedLinks.add(parentLink);
 
       groups.push({ firstChild: childLinks[0], wrapper: createGroup(parentLink, childLinks) });
     });

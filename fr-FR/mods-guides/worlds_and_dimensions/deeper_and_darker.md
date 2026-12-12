@@ -10,7 +10,7 @@
 
 ---
 
-# 📚 Ce que couvre ce guide
+## 📚 Ce que couvre ce guide
 
 | 📌 Sujet | 📋 Contenu |
 |---|---|
@@ -24,7 +24,7 @@
 
 ---
 
-# 🚪 Comment accéder à The Otherside
+## 🚪 Comment accéder à The Otherside
 
 {% hint style="warning" %}
 L’accès à The Otherside nécessite de vaincre ou d’affronter le Warden afin d’obtenir un <strong>Heart of the Deep</strong>.
@@ -40,7 +40,7 @@ L’accès à The Otherside nécessite de vaincre ou d’affronter le Warden afi
 
 ---
 
-# ⚠️ Avant de partir
+## ⚠️ Avant de partir
 
 ## 🎒 Équipement recommandé
 
@@ -66,7 +66,7 @@ Le danger ne vient pas uniquement des créatures :
 
 ---
 
-# 🐾 Apparitions Cobblemon dans The Otherside
+## 🐾 Apparitions Cobblemon dans The Otherside
 
 {% hint style="success" %}
 The Otherside est l’une des dimensions les plus intéressantes pour capturer des Pokémon rares, des dragons, des Pokémon Paradoxes et de nombreuses espèces de type Spectre ou Ténèbres.
@@ -88,7 +88,7 @@ Plusieurs rencontres de type Spectre et Ténèbres sont limitées à la nuit, no
 
 ---
 
-# 🌑 Deeplands
+## 🌑 Deeplands
 
 Les **Deeplands** représentent le cœur hostile de la dimension. Elles contiennent la plus vaste sélection de rencontres de The Otherside et donnent accès à l’Ancient Temple.
 
@@ -155,7 +155,7 @@ Type:0 et Marshadow sont liés à l’Ancient Temple et sont présentés sépar�
 
 ---
 
-# 🌲 Echoing Forest
+## 🌲 Echoing Forest
 
 L’**Echoing Forest** est le biome violet emblématique de la dimension, avec des rencontres surnaturelles, sonores et de type Psy.
 
@@ -214,7 +214,7 @@ Darkrai, Fantyrm, Dispareptil, Ire-Foudre, Hurle-Queue et Noctali.
 
 ---
 
-# 🌿 Blooming Caverns
+## 🌿 Blooming Caverns
 
 Les **Blooming Caverns** sont plus lumineuses et humides, avec des rencontres orientées Eau, Poison et Psy.
 
@@ -268,7 +268,7 @@ Mucuscule, Colimucus, Muplodocus, Fantyrm, Fongus-Furie et Chef-de-Fer.
 
 ---
 
-# 🪨 Overcast Columns
+## 🪨 Overcast Columns
 
 Un biome rocheux composé d’immenses colonnes minérales. Il constitue la destination principale pour chasser de puissantes rencontres liées aux types Dragon et aux Pokémon Paradoxes.
 
@@ -324,7 +324,7 @@ Les Overcast Columns concentrent le plus grand nombre de rencontres Ultra Rares 
 
 ---
 
-# 🏛️ Ancient Temple
+## 🏛️ Ancient Temple
 
 La structure principale trouvée dans les Deeplands.
 
@@ -363,7 +363,7 @@ Type:0 et Marshadow sont les deux principales rencontres Ultra Rares spécifique
 
 ---
 
-# ⚒️ Équipements et objets importants
+## ⚒️ Équipements et objets importants
 
 | ⚒️ Objet | 📋 Utilité |
 |---|---|
@@ -378,7 +378,7 @@ Type:0 et Marshadow sont les deux principales rencontres Ultra Rares spécifique
 
 ---
 
-# 🧠 Résumé rapide
+## 🧠 Résumé rapide
 
 | 🌍 Zone | ⭐ Intérêt principal |
 |---|---|
@@ -405,7 +405,7 @@ Type:0 et Marshadow sont les deux principales rencontres Ultra Rares spécifique
 
 ---
 
-# 📚 Sources utiles
+## 📚 Sources utiles
 
 - [Wiki officiel - The Otherside](https://github-wiki-see.page/m/KyaniteMods/DeeperAndDarker/wiki/The-Otherside)
 - [Wiki officiel - Guide de démarrage](https://github-wiki-see.page/m/KyaniteMods/DeeperAndDarker/wiki/Starting-Guide)

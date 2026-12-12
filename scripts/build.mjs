@@ -2,10 +2,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { marked } from 'marked';
+import { isNonIndexableMarkdown } from './seo-policy.mjs';
 
 const root = process.cwd();
 const out = path.join(root, 'dist');
-const ignored = new Set(['.git', '.gitignore', 'node_modules', 'dist', '.github', 'scripts']);
+const ignored = new Set(['.git', '.gitignore', 'node_modules', 'dist', '.github', '.wrangler', '.wrangler-dry-run', '.xdg-config', 'scripts']);
 // Public GitHub documentation that must never become a website route or search entry.
 const repositoryOnlyMarkdown = new Set(['CHANGELOG.md', 'CHANGELOG_FR.md']);
 // Old GitBook source assets are not part of the published wiki pages.
@@ -73,11 +74,11 @@ function normalizeHref(href, sourceDir) {
   if (/^(https?:|mailto:|#|\/\/)/i.test(href)) return href;
   const [target, hash = ''] = href.split('#');
   if (!target) return href;
-  const resolved = path.posix.normalize(path.posix.join(sourceDir, target));
-  const converted = resolved.endsWith('.md')
+  const resolved = path.posix.normalize(target.startsWith('/') ? target : path.posix.join(sourceDir, target));
+  const converted = /\.md$/i.test(resolved)
     ? resolved.replace(/README\.md$/i, 'index.html').replace(/\.md$/i, '.html')
     : resolved;
-  return `/${converted}${hash ? `#${hash}` : ''}`;
+  return `${converted.startsWith('/') ? converted : `/${converted}`}${hash ? `#${hash}` : ''}`;
 }
 
 marked.use({
@@ -301,12 +302,14 @@ const markdownFiles = walk(root).filter((file) => {
   return relative.endsWith('.md') && relative !== 'SUMMARY.md' && relative !== 'fr-FR/SUMMARY.md' && !repositoryOnlyMarkdown.has(relative) && !isLegacyAssetMarkdown(relative);
 });
 
-const markdownOutputPaths = new Set(markdownFiles.map((file) => {
-  const relative = path.relative(root, file).split(path.sep).join('/');
-  return relative.replace(/README\.md$/i, 'index.html').replace(/\.md$/i, '.html');
-}));
+const markdownOutputPaths = new Set(markdownFiles
+  .filter((file) => !isNonIndexableMarkdown(path.relative(root, file).split(path.sep).join('/')))
+  .map((file) => {
+    const relative = path.relative(root, file).split(path.sep).join('/');
+    return relative.replace(/README\.md$/i, 'index.html').replace(/\.md$/i, '.html');
+  }));
 
-const searchIndex = markdownFiles.map((file) => {
+const searchIndex = markdownFiles.filter((file) => !isNonIndexableMarkdown(path.relative(root, file).split(path.sep).join('/'))).map((file) => {
   const relative = path.relative(root, file).split(path.sep).join('/');
   const raw = fs.readFileSync(file, 'utf8');
   const title = raw.match(/^#\s+(.+)$/m)?.[1]?.replace(/\*\*/g, '') || path.basename(relative, '.md');

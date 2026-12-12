@@ -33,7 +33,7 @@ Les mobs hostiles réapparaîtront alors normalement à la surface, comme dans M
 ## ⚠️ Important
 
 {% hint style="warning" %}
-#### 🌐 Sur un serveur
+### 🌐 Sur un serveur
 
 Cette modification doit être effectuée côté serveur. Supprimer le mod uniquement côté client n'aura aucun effet sur les apparitions de mobs.
 {% endhint %}

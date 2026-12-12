@@ -8,7 +8,7 @@
 
 ---
 
-# 📚 Ce que couvre ce guide
+## 📚 Ce que couvre ce guide
 
 | 📌 Sujet | 📋 Contenu |
 |:---:|:---:|
@@ -22,7 +22,7 @@
 
 ---
 
-# 🐾 Apparitions Cobblemon dans l’Aether
+## 🐾 Apparitions Cobblemon dans l’Aether
 
 {% hint style="success" %}
 Le datapack v6.0 actuel définit des centaines de règles d’apparition propres à l’Aether, avec environ 190 à 200 espèces ou formes de Pokémon différentes disponibles dans chaque biome Skyroot.
@@ -43,7 +43,7 @@ De nombreuses rencontres de type Spectre et Dragon nécessitent une faible lumin
 
 ---
 
-# ☁️ Apparitions générales de l’Aether
+## ☁️ Apparitions générales de l’Aether
 
 Les quatre biomes Skyroot sont inclus dans les tags de biome globaux de l’Aether utilisés par le datapack :
 
@@ -61,7 +61,7 @@ Les familles de rencontres communes à une grande partie de la dimension compren
 
 ---
 
-# 🌿 Skyroot Meadow
+## 🌿 Skyroot Meadow
 
 Le biome le plus ouvert de l’Aether, offrant une excellente visibilité et une sélection particulièrement importante de rencontres spéciales.
 
@@ -155,7 +155,7 @@ Ptéra, Arkéapti, Aéroptéryx, Draby, Macronium, Braségali, Germignon, Pyrobu
 
 ---
 
-# 🌱 Skyroot Grove
+## 🌱 Skyroot Grove
 
 Un biome lumineux et riche en végétation, avec de nombreux starters, fossiles, Pokémon Paradoxes, Ultra-Chimères et rencontres légendaires.
 
@@ -247,7 +247,7 @@ Ptéra, Arkéapti, Aéroptéryx, Draby, Macronium, Braségali, Bamboiselle, Germ
 
 ---
 
-# 🌲 Skyroot Forest
+## 🌲 Skyroot Forest
 
 Un biome plus dense centré sur les espèces forestières, les dragons rares, les Pokémon Paradoxes, les Ultra-Chimères et les rencontres late-game.
 
@@ -329,7 +329,7 @@ Draby, Pierroteknik, Mouscoto, Cosmog, Efflèche, Archéduc, Solochi, Dracolosse
 
 ---
 
-# 🍃 Skyroot Woodland
+## 🍃 Skyroot Woodland
 
 Un biome boisé dense possédant une sélection distincte de Pokémon Paradoxes, d’Ultra-Chimères, de Pokémon légendaires et d’évolutions rares.
 
@@ -412,7 +412,7 @@ Draby, Pierroteknik, Fongus-Furie, Cosmog, Efflèche, Archéduc, Solochi, Dracol
 
 ---
 
-# 🌈 L’identité de l’Aether dans Cobblemon Realms
+## 🌈 L’identité de l’Aether dans Cobblemon Realms
 
 Les quatre biomes Skyroot partagent un vaste groupe principal de rencontres, mais chacun possède également sa propre sélection Ultra Rare. Meadow et Grove favorisent les Pokémon de départ des zones ouvertes, les fossiles, les Pokémon Paradoxes et les rencontres légendaires, tandis que Forest et Woodland se concentrent davantage sur les espèces forestières, les Ultra-Chimères et les Pokémon late-game.
 
@@ -426,7 +426,7 @@ Les quatre biomes Skyroot partagent un vaste groupe principal de rencontres, mai
 
 ---
 
-# 🚪 Comment accéder à l’Aether
+## 🚪 Comment accéder à l’Aether
 
 ## ✅ Activation du portail
 
@@ -442,7 +442,7 @@ Contrairement au Nether ou à The Otherside, l’Aether est accessible très tô
 
 ---
 
-# ⚠️ Préparer son exploration
+## ⚠️ Préparer son exploration
 
 ## 🎒 Préparation recommandée
 
@@ -464,7 +464,7 @@ Le plus grand danger de l’Aether ne vient pas toujours des monstres. Les chute
 
 ---
 
-# ☁️ Ce qui rend l’Aether différent
+## ☁️ Ce qui rend l’Aether différent
 
 L’Aether possède sa propre boucle de progression centrée sur :
 
@@ -477,7 +477,7 @@ L’Aether possède sa propre boucle de progression centrée sur :
 
 ---
 
-# ⚒️ Matériaux et progression
+## ⚒️ Matériaux et progression
 
 ## 🪨 Ressources principales
 
@@ -490,7 +490,7 @@ L’Aether possède sa propre boucle de progression centrée sur :
 
 ---
 
-# 🧪 Blocs utilitaires importants
+## 🧪 Blocs utilitaires importants
 
 | 🧪 Bloc | 📋 Fonction |
 |---|---|
@@ -500,7 +500,7 @@ L’Aether possède sa propre boucle de progression centrée sur :
 
 ---
 
-# ⚔️ Progression principale
+## ⚔️ Progression principale
 
 ## 🧭 Boucle générale de progression
 
@@ -513,7 +513,7 @@ L’Aether possède sa propre boucle de progression centrée sur :
 
 ---
 
-# 🐉 Créatures emblématiques
+## 🐉 Créatures emblématiques
 
 ## 🐦 Moas
 
@@ -540,7 +540,7 @@ Le plus grand danger de l’Aether ne vient pas toujours des monstres. Les chute
 
 ---
 
-# 🎒 Accessoires et utilitaires
+## 🎒 Accessoires et utilitaires
 
 L’Aether propose :
 
@@ -553,7 +553,7 @@ L’Aether propose :
 
 ---
 
-# 🏛️ Donjons et boss
+## 🏛️ Donjons et boss
 
 ## 🥉 Donjon de bronze
 
@@ -616,7 +616,7 @@ L’Aether est une dimension accessible très tôt, mais elle cache un vaste sys
 
 ---
 
-# 📚 Sources utiles
+## 📚 Sources utiles
 
 - [Wiki officiel du projet Aether](https://aether.wiki.gg/)
 - [The Aether - Wiki officiel](https://aether.wiki.gg/wiki/The_Aether/Skyroot_Grove)

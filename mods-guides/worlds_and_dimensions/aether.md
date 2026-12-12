@@ -8,7 +8,7 @@
 
 ---
 
-# 📚 What This Guide Covers
+## 📚 What This Guide Covers
 
 | 📌 Topic | 📋 Content |
 |:---:|:---:|
@@ -22,7 +22,7 @@
 
 ---
 
-# 🐾 Cobblemon Spawns in the Aether
+## 🐾 Cobblemon Spawns in the Aether
 
 {% hint style="success" %}
 The current v6.0 datapack defines hundreds of Aether-specific spawn rules, with around 190 to 200 distinct Pokémon species or forms available in each Skyroot biome.
@@ -43,7 +43,7 @@ Many Ghost-type and dragon encounters require low sky light or complete darkness
 
 ---
 
-# ☁️ General Aether Spawns
+## ☁️ General Aether Spawns
 
 All four Skyroot biomes are included in the Aether-wide biome tags used by the datapack:
 
@@ -61,7 +61,7 @@ Common encounter families shared across much of the dimension include:
 
 ---
 
-# 🌿 Skyroot Meadow
+## 🌿 Skyroot Meadow
 
 The most open Aether biome, offering excellent visibility and a particularly large selection of special encounters.
 
@@ -155,7 +155,7 @@ Aerodactyl, Archen, Archeops, Bagon, Bayleef, Blaziken, Chikorita, Cinderace, Co
 
 ---
 
-# 🌱 Skyroot Grove
+## 🌱 Skyroot Grove
 
 A bright, vegetation-rich biome with many starters, fossils, Paradox Pokémon, Ultra Beasts, and legendary encounters.
 
@@ -247,7 +247,7 @@ Aerodactyl, Archen, Archeops, Bagon, Bayleef, Blaziken, Celesteela, Chikorita, C
 
 ---
 
-# 🌲 Skyroot Forest
+## 🌲 Skyroot Forest
 
 A denser biome focused on woodland species, rare dragons, Paradox Pokémon, Ultra Beasts, and late-game encounters.
 
@@ -329,7 +329,7 @@ Bagon, Blacephalon, Buzzwole, Cosmog, Dartrix, Decidueye, Deino, Dragonite, Gabi
 
 ---
 
-# 🍃 Skyroot Woodland
+## 🍃 Skyroot Woodland
 
 A dense woodland biome with a distinct selection of Paradox Pokémon, Ultra Beasts, legendary Pokémon, and rare evolutions.
 
@@ -412,7 +412,7 @@ Bagon, Blacephalon, Brute Bonnet, Cosmog, Dartrix, Decidueye, Deino, Dragonite, 
 
 ---
 
-# 🌈 The Identity of the Aether in Cobblemon Realms
+## 🌈 The Identity of the Aether in Cobblemon Realms
 
 The four Skyroot biomes share a large core encounter pool, but each biome also has its own Ultra Rare selection. Meadow and Grove favor open-area starters, fossils, Paradox Pokémon, and legendary encounters, while Forest and Woodland focus more heavily on woodland species, Ultra Beasts, and late-game Pokémon.
 
@@ -426,7 +426,7 @@ The four Skyroot biomes share a large core encounter pool, but each biome also h
 
 ---
 
-# 🚪 How to Access the Aether
+## 🚪 How to Access the Aether
 
 ## ✅ Portal Activation
 
@@ -442,7 +442,7 @@ Unlike the Nether or The Otherside, the Aether can be accessed very early in a p
 
 ---
 
-# ⚠️ Preparing for Exploration
+## ⚠️ Preparing for Exploration
 
 ## 🎒 Recommended Preparation
 
@@ -464,7 +464,7 @@ The biggest danger in the Aether is not always monsters. Falling into the void i
 
 ---
 
-# ☁️ What Makes the Aether Different
+## ☁️ What Makes the Aether Different
 
 The Aether has its own progression loop centered around:
 
@@ -477,7 +477,7 @@ The Aether has its own progression loop centered around:
 
 ---
 
-# ⚒️ Materials and Progression
+## ⚒️ Materials and Progression
 
 ## 🪨 Main Resources
 
@@ -490,7 +490,7 @@ The Aether has its own progression loop centered around:
 
 ---
 
-# 🧪 Important Utility Blocks
+## 🧪 Important Utility Blocks
 
 | 🧪 Block | 📋 Function |
 |---|---|
@@ -500,7 +500,7 @@ The Aether has its own progression loop centered around:
 
 ---
 
-# ⚔️ Main Progression
+## ⚔️ Main Progression
 
 ## 🧭 General Progression Loop
 
@@ -513,7 +513,7 @@ The Aether has its own progression loop centered around:
 
 ---
 
-# 🐉 Iconic Creatures
+## 🐉 Iconic Creatures
 
 ## 🐦 Moas
 
@@ -540,7 +540,7 @@ The greatest danger in the Aether is not always monsters. Falling into the void 
 
 ---
 
-# 🎒 Accessories and Utilities
+## 🎒 Accessories and Utilities
 
 The Aether features:
 
@@ -553,7 +553,7 @@ The Aether features:
 
 ---
 
-# 🏛️ Dungeons and Bosses
+## 🏛️ Dungeons and Bosses
 
 ## 🥉 Bronze Dungeon
 
@@ -616,7 +616,7 @@ The Aether is a dimension accessible early on, but it hides an extensive progres
 
 ---
 
-# 📚 Useful Sources
+## 📚 Useful Sources
 
 - [Official Aether Project Wiki](https://aether.wiki.gg/)
 - [The Aether - Official Wiki](https://aether.wiki.gg/wiki/The_Aether/Skyroot_Grove)

@@ -26,7 +26,7 @@ There are three variants:
 
 ---
 
-# 🟡 Small Sphere Hiker
+## 🟡 Small Sphere Hiker
 
 The **Small Sphere Hiker** mainly trades small spheres for common items and various useful resources.
 
@@ -54,7 +54,7 @@ This variant offers between 5 and 8 different trades.
 
 ---
 
-# 🔴 Large Sphere Hiker
+## 🔴 Large Sphere Hiker
 
 The **Large Sphere Hiker** trades large spheres for rarer rewards and valuable items.
 
@@ -114,7 +114,7 @@ This variant generally offers between 5 and 8 different trades.
 
 ---
 
-# 💎 Treasure Hiker
+## 💎 Treasure Hiker
 
 The **Treasure Hiker** buys various items obtained in the Sinnoh Underground in exchange for spheres.
 

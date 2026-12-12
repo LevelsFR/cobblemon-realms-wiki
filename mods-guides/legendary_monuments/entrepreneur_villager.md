@@ -39,7 +39,7 @@ It offers various items, including:
 ## 📌 Trade List
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_legendary_monuments/entrepreneur.png" width="450" >
+  <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_legendary_monuments/entrepreneur.png" alt="Possible trades offered by the Entrepreneur Villager" width="450" >
   <figcaption style="text-align: center;">Possible trades list</figcaption>
 </figure>
 
@@ -48,7 +48,7 @@ It offers various items, including:
 ## 🛠️ Suitcase Block Crafting
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_legendary_monuments/station_dee_travail.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_legendary_monuments/station_dee_travail.png" alt="Suitcase Block crafting recipe" width="300" >
   <figcaption style="text-align: center;">Suitcase Block crafting recipe</figcaption>
 </figure>
 

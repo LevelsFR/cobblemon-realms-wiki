@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { isNonIndexableMarkdown, seoMetadataOverride } from './seo-policy.mjs';
 
 const root = process.cwd();
 // Keep repository-only maintenance changelogs out of content coverage warnings.
@@ -305,17 +306,22 @@ function articleHtml(html) {
 }
 
 
-function descriptionForPage(html, pagePath, language) {
-  if (pagePath === '/') return 'Official wiki for Cobblemon Realms, the independent Minecraft Pokémon modpack by LevelsFR. Discover Full and Lite downloads, quests, spawns and guides.';
-  if (pagePath === '/fr-FR/') return 'Wiki officiel de Cobblemon Realms, le modpack Pokémon Minecraft créé par LevelsFR. Téléchargements Full et Lite, quêtes, spawns et guides.';
-  const paragraphs = [...articleHtml(html).matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)]
+function descriptionParagraphs(html) {
+  return [...articleHtml(html).matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)]
     .map(([, inner]) => decodeEntities(stripHtml(inner)).replace(/\s+/g, ' ').trim())
     .filter((value) => value.length >= 65 && !/^(if you have any questions|questions, suggestions|si vous avez des questions|une question, une suggestion)/i.test(value));
+}
+
+function descriptionForPage(html, pagePath, language, paragraphFrequency) {
+  if (pagePath === '/') return 'Official wiki for Cobblemon Realms, the independent Minecraft Pokémon modpack by LevelsFR. Discover Full and Lite downloads, quests, spawns and guides.';
+  if (pagePath === '/fr-FR/') return 'Wiki officiel de Cobblemon Realms, le modpack Pokémon Minecraft créé par LevelsFR. Téléchargements Full et Lite, quêtes, spawns et guides.';
+  const paragraphs = descriptionParagraphs(html);
   const title = extractTitle(html, pagePath);
   const fallback = language === 'fr'
     ? `Découvrez ${title} dans le wiki officiel de Cobblemon Realms. Guides et informations pour Minecraft 1.21.1.`
     : `Explore ${title} in the official Cobblemon Realms Wiki. Guides and information for Minecraft 1.21.1.`;
-  const value = paragraphs[0] || fallback;
+  const value = paragraphs.find((paragraph) => paragraphFrequency.get(normalizeSearchText(paragraph)) === 1)
+    || fallback;
   if (value.length <= 160) return value;
   const head = value.slice(0, 160);
   const boundary = head.lastIndexOf(' ');
@@ -353,8 +359,8 @@ function isExternalHref(href) {
   return /^https?:\/\//i.test(href || '');
 }
 
-function buildAuditReport(pageRecords, pageMetaBase, commit) {
-  const pagePaths = new Set(pageRecords.map((page) => normalizedPagePath(page.path)));
+function buildAuditReport(pageRecords, pageMetaBase, commit, knownPagePaths) {
+  const pagePaths = new Set((knownPagePaths || pageRecords.map((page) => page.path)).map(normalizedPagePath));
   const inbound = new Map([...pagePaths].map((pagePath) => [pagePath, 0]));
   const brokenMap = new Map();
   const malformedExternal = [];
@@ -379,7 +385,7 @@ function buildAuditReport(pageRecords, pageMetaBase, commit) {
     if (page.internalLinks.length === 0 && currentPath !== '/') contentWarnings.push({ type: 'no-internal-link', path: page.path, title: page.title, severity: 'info' });
     if (!page.hasDescription) contentWarnings.push({ type: 'missing-description', path: page.path, title: page.title, severity: 'info' });
 
-    for (const href of page.hrefs) {
+    for (const href of page.siteHrefs || page.hrefs) {
       if (isExternalHref(href)) {
         try { new URL(href); } catch { malformedExternal.push({ source: page.path, href, severity: 'warning' }); }
         continue;
@@ -500,6 +506,7 @@ const commitSha = resolveCommitSha();
 const builtAt = new Date().toISOString();
 const htmlFiles = walk(out).filter((file) => file.endsWith('.html'));
 const htmlPaths = new Set(htmlFiles.map((file) => path.relative(out, file).split(path.sep).join('/')));
+const indexableHtmlPaths = new Set([...htmlPaths].filter((relative) => !isNonIndexableMarkdown(markdownSourceForHtml(relative))));
 const sitemapEntries = [];
 const pageUpdates = [];
 const auditPages = [];
@@ -514,6 +521,15 @@ if (fs.existsSync(pageMetaSource)) {
 }
 
 const enrichedSearchPages = enrichSearchIndex();
+const descriptionParagraphFrequency = new Map();
+for (const file of htmlFiles) {
+  const relative = path.relative(out, file).split(path.sep).join('/');
+  if (!indexableHtmlPaths.has(relative)) continue;
+  for (const paragraph of descriptionParagraphs(fs.readFileSync(file, 'utf8'))) {
+    const key = normalizeSearchText(paragraph);
+    descriptionParagraphFrequency.set(key, (descriptionParagraphFrequency.get(key) || 0) + 1);
+  }
+}
 
 for (const file of htmlFiles) {
   const relative = path.relative(out, file);
@@ -525,53 +541,60 @@ for (const file of htmlFiles) {
   const pagePath = canonicalPath(relative);
   const canonicalUrl = `${siteOrigin}${pagePath}`;
   const sourcePath = markdownSourceForHtml(relative);
+  const nonIndexable = isNonIndexableMarkdown(sourcePath);
   const language = normalizedRelative.startsWith('fr-FR/') ? 'fr' : 'en';
   const updatedDate = getRealLastUpdated(sourcePath);
   let html = fs.readFileSync(file, 'utf8');
+  const sourceTitle = extractTitle(html, pagePath);
+  const seoOverride = seoMetadataOverride(sourcePath, sourceTitle, language);
+  const seoTitle = seoOverride?.title || sourceTitle;
+  const description = seoOverride?.description || descriptionForPage(html, pagePath, language, descriptionParagraphFrequency);
 
   if (sourcePath) {
     html = replaceArticleDate(html, updatedDate, language);
-    if (updatedDate) datedPages += 1;
-    else unavailableDates += 1;
+    if (!nonIndexable) {
+      if (updatedDate) datedPages += 1;
+      else unavailableDates += 1;
 
-    pageUpdates.push({
-      title: extractTitle(html, pagePath),
-      path: pagePath,
-      source: sourcePath,
-      language,
-      updatedAt: updatedDate ? updatedDate.toISOString() : null
-    });
+      pageUpdates.push({
+        title: seoTitle,
+        path: pagePath,
+        source: sourcePath,
+        language,
+        updatedAt: updatedDate ? updatedDate.toISOString() : null
+      });
 
-    const contentHtml = articleHtml(html);
-    const articleHrefs = extractAttributeValues(contentHtml, 'href');
-    auditPages.push({
-      title: extractTitle(html, pagePath),
-      path: pagePath,
-      source: sourcePath,
-      sourceExists: fs.existsSync(path.join(root, sourcePath)),
-      language,
-      outputFile: file,
-      wordCount: pageWordCount(html),
-      h2Count: (contentHtml.match(/<h2\b/gi) || []).length,
-      hasDescription: /<meta\s+name=["']description["']\s+content=["'][^"']{20,}["']/i.test(html) || /<meta\s+content=["'][^"']{20,}["']\s+name=["']description["']/i.test(html),
-      hrefs: articleHrefs,
-      internalLinks: articleHrefs.map((href) => resolveInternalLink(href, pagePath)).filter(Boolean),
-      imageSources: extractAttributeValues(contentHtml, 'src')
-    });
+      const contentHtml = articleHtml(html);
+      const articleHrefs = extractAttributeValues(contentHtml, 'href');
+      auditPages.push({
+        title: seoTitle,
+        path: pagePath,
+        source: sourcePath,
+        sourceExists: fs.existsSync(path.join(root, sourcePath)),
+        language,
+        outputFile: file,
+        wordCount: pageWordCount(html),
+        h2Count: (contentHtml.match(/<h2\b/gi) || []).length,
+        hasDescription: description.length >= 50 && description.length <= 250,
+        hrefs: articleHrefs,
+        siteHrefs: extractAttributeValues(html, 'href'),
+        internalLinks: articleHrefs.map((href) => resolveInternalLink(href, pagePath)).filter(Boolean),
+        imageSources: extractAttributeValues(contentHtml, 'src')
+      });
+    }
   }
 
-  const pair = translationPair(normalizedRelative, htmlPaths);
-  const description = descriptionForPage(html, pagePath, language);
+  const pair = translationPair(normalizedRelative, indexableHtmlPaths);
   const isHome = pagePath === '/' || pagePath === '/fr-FR/';
   const pageTitle = isHome
     ? (language === 'fr' ? 'Cobblemon Realms | Wiki officiel du modpack par LevelsFR' : 'Cobblemon Realms | Official Modpack Wiki by LevelsFR')
-    : extractTitle(html, pagePath);
+    : seoTitle;
   const socialTitle = isHome ? pageTitle : `${pageTitle} | Cobblemon Realms Wiki`;
   const openGraphLocale = language === 'fr' ? 'fr_FR' : 'en_US';
   const headAssets = [
     `<link rel="canonical" href="${canonicalUrl}">`,
     ...(isHome ? [homeIdentitySchema(pagePath, language)] : []),
-    ...(normalizedRelative === '404.html' ? ['<meta name="robots" content="noindex,follow">'] : []),
+    ...(normalizedRelative === '404.html' || nonIndexable ? ['<meta name="robots" content="noindex,follow">'] : []),
     `<meta name="description" content="${escapeXml(description)}">`,
     `<meta property="og:type" content="${pagePath === '/' || pagePath === '/fr-FR/' ? 'website' : 'article'}">`,
     '<meta property="og:site_name" content="Cobblemon Realms Wiki">',
@@ -612,10 +635,11 @@ for (const file of htmlFiles) {
     `<script defer src="/assets/wiki-search-telemetry.js?v=${assetVersion}"></script>`
   ].join('\n  ');
 
+  html = html.replace(/<title[^>]*>[\s\S]*?<\/title>/i, `<title>${escapeXml(socialTitle)}</title>`);
   html = html.replace('</head>', `  ${headAssets}\n</head>`);
   fs.writeFileSync(file, html);
 
-  if (normalizedRelative !== '404.html') {
+  if (normalizedRelative !== '404.html' && !nonIndexable) {
     sitemapEntries.push({
       url: canonicalUrl,
       lastmod: updatedDate ? updatedDate.toISOString().slice(0, 10) : null
@@ -625,7 +649,10 @@ for (const file of htmlFiles) {
 
 sitemapEntries.sort((a, b) => a.url.localeCompare(b.url));
 pageUpdates.sort((a, b) => String(b.updatedAt || '').localeCompare(String(a.updatedAt || '')) || a.path.localeCompare(b.path));
-const auditReport = buildAuditReport(auditPages, pageMetaBase, commitSha);
+const knownPagePaths = [...htmlPaths]
+  .filter((relative) => relative !== '404.html' && !relative.startsWith('fr-FR/.gitbook/assets/'))
+  .map(canonicalPath);
+const auditReport = buildAuditReport(auditPages, pageMetaBase, commitSha, knownPagePaths);
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries.map((entry) => `  <url>\n    <loc>${escapeXml(entry.url)}</loc>${entry.lastmod ? `\n    <lastmod>${entry.lastmod}</lastmod>` : ''}\n  </url>`).join('\n')}\n</urlset>\n`;
 

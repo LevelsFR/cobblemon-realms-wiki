@@ -156,7 +156,7 @@ Recent **5.x and 6.x** releases listed here target **Minecraft 1.21.1 with NeoFo
 - **Cobblemon 1.8.4** and the major **CobbleSafari 0.4** exploration expansion.
 - **Exploration**: Ultra Space, Hyperspace Lumiose, Bell Tower, additional dimensions, rare encounters, and new rewards.
 - **Onboarding and progression**: new Welcome Screen, expanded Rustling Spots, Pokémon costumes, and a substantial chest-loot rebalance.
-- **Quality of life**: Cobblemon QoL Suite improvements, additional gear and items, and compatibility fixes.
+- **Quality of life**: [Cobblemon QoL Suite](https://modrinth.com/mod/cobblemon-qol-suite/) improvements, additional gear and items, and compatibility fixes.
 - **Server performance**: adaptive wild Pokémon AI and spawning throttling during low TPS, alongside further optimizations.
 
 [**Full official 6.3 changelog →**](https://www.curseforge.com/minecraft/modpacks/cobblemon-realms/files/9467600)
