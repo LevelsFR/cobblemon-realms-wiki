@@ -10,7 +10,7 @@
 
 ---
 
-# 📚 What This Guide Covers
+## 📚 What This Guide Covers
 
 | 📌 Topic | 📋 Content |
 |---|---|
@@ -24,7 +24,7 @@
 
 ---
 
-# 🚪 How to Access The Otherside
+## 🚪 How to Access The Otherside
 
 {% hint style="warning" %}
 Accessing The Otherside requires defeating or fighting the Warden to obtain a <strong>Heart of the Deep</strong>.
@@ -40,7 +40,7 @@ Accessing The Otherside requires defeating or fighting the Warden to obtain a <s
 
 ---
 
-# ⚠️ Before You Go
+## ⚠️ Before You Go
 
 ## 🎒 Recommended Equipment
 
@@ -66,7 +66,7 @@ The danger does not only come from mobs:
 
 ---
 
-# 🐾 Cobblemon Spawns in The Otherside
+## 🐾 Cobblemon Spawns in The Otherside
 
 {% hint style="success" %}
 The Otherside is one of the most interesting dimensions for capturing rare Pokémon, dragons, Paradox Pokémon, and many Ghost- or Dark-type species.
@@ -88,7 +88,7 @@ Several Ghost- and Dark-type encounters are restricted to nighttime, including t
 
 ---
 
-# 🌑 Deeplands
+## 🌑 Deeplands
 
 The **Deeplands** represent the hostile heart of the dimension. They contain the widest selection of Otherside encounters and provide access to the Ancient Temple.
 
@@ -155,7 +155,7 @@ Type: Null and Marshadow are tied to the Ancient Temple and are listed separatel
 
 ---
 
-# 🌲 Echoing Forest
+## 🌲 Echoing Forest
 
 The **Echoing Forest** is the dimension’s iconic purple biome, with supernatural, sound-based and Psychic-type encounters.
 
@@ -214,7 +214,7 @@ Darkrai, Dreepy, Drakloak, Raging Bolt, Scream Tail and Umbreon.
 
 ---
 
-# 🌿 Blooming Caverns
+## 🌿 Blooming Caverns
 
 The **Blooming Caverns** are brighter and more humid, with Water-, Poison- and Psychic-oriented encounters.
 
@@ -268,7 +268,7 @@ Goomy, Sliggoo, Goodra, Dreepy, Brute Bonnet and Iron Crown.
 
 ---
 
-# 🪨 Overcast Columns
+## 🪨 Overcast Columns
 
 A rocky biome made up of massive mineral columns. It is the main destination for hunting powerful Dragon- and Paradox-related encounters.
 
@@ -324,7 +324,7 @@ The Overcast Columns contain the highest concentration of Paradox and Dragon-rel
 
 ---
 
-# 🏛️ Ancient Temple
+## 🏛️ Ancient Temple
 
 The main structure found in the Deeplands.
 
@@ -363,7 +363,7 @@ Type: Null and Marshadow are the two major ultra rare encounters tied specifical
 
 ---
 
-# ⚒️ Important Equipment and Items
+## ⚒️ Important Equipment and Items
 
 | ⚒️ Item | 📋 Purpose |
 |---|---|
@@ -378,7 +378,7 @@ Type: Null and Marshadow are the two major ultra rare encounters tied specifical
 
 ---
 
-# 🧠 Quick Summary
+## 🧠 Quick Summary
 
 | 🌍 Area | ⭐ Main Interest |
 |---|---|
@@ -405,7 +405,7 @@ Type: Null and Marshadow are the two major ultra rare encounters tied specifical
 
 ---
 
-# 📚 Useful Sources
+## 📚 Useful Sources
 
 - [Official Wiki - The Otherside](https://github-wiki-see.page/m/KyaniteMods/DeeperAndDarker/wiki/The-Otherside)
 - [Official Wiki - Starting Guide](https://github-wiki-see.page/m/KyaniteMods/DeeperAndDarker/wiki/Starting-Guide)

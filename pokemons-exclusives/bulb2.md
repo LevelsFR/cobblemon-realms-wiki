@@ -4,7 +4,7 @@
 
 ### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_plante.png) ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_poison.png)
+- **Type:** ![Grass type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_plante.png) ![Poison type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_poison.png)
 
 ---
 
@@ -50,7 +50,7 @@ Once the machine has been assembled, you will be able to restore the fossils obt
 - 🖱️ Connect a `Hopper` to the `Restoration Tank`, then add organic matter.
 - 💤 Wait for the restoration process to finish, then catch the Pokémon with a Poké Ball.
 
-![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Lost-Lore/char2_bulb_squi2/char2_bulb2_squir2.png)
+![Bulbasaur Two, Charmander Two, and Squirtle Two](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Lost-Lore/char2_bulb_squi2/char2_bulb2_squir2.png)
 
 ---
 

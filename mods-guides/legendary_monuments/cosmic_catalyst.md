@@ -38,7 +38,7 @@ When right-clicking something other than **Cosmic Dust**, the catalyst allows yo
 ## 🛠️ Crafting
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_legendary_monuments/catalyseur_cosmique.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_legendary_monuments/catalyseur_cosmique.png" alt="Cosmic Catalyst crafting recipe" width="300" >
   <figcaption style="text-align: center;">Cosmic Catalyst crafting recipe</figcaption>
 </figure>
 

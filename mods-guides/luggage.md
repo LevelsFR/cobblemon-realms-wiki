@@ -1,5 +1,7 @@
 
 
+# Luggage Guide
+
 ## ℹ️ How Luggage Works
 
 {% hint style="info" %}
@@ -10,7 +12,7 @@
 
 ---
 
-# ✨ Features
+## ✨ Features
 
 - 🚶 Automatically follows its owner
 - 🧲 Picks up nearby dropped items
@@ -24,7 +26,7 @@ Unlike a regular chest, a Luggage keeps all of its data when picked up as an ite
 
 ---
 
-# ⚡ Charged Luggage
+## ⚡ Charged Luggage
 
 When a Luggage is struck by lightning, it becomes a **Charged Luggage**.
 
@@ -39,7 +41,7 @@ A lightning strike permanently transforms the Luggage into its charged version w
 
 ---
 
-# 🎮 Controls
+## 🎮 Controls
 
 ## 📣 Recall Whistle
 
@@ -70,7 +72,7 @@ Orders nearby Luggages to stay in place.
 
 ---
 
-# 💡 Recommended Uses
+## 💡 Recommended Uses
 
 Luggages are especially useful for:
 

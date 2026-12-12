@@ -20,7 +20,7 @@
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Biomes floraux - En journée                                                                                          |
 | 🔁 Évolution    | Xerneas                                                                                                              |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_fee.png) |
+| ⚔️ Type         | ![Type Fée](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_fee.png) |
 | 🧬 Talent       | Aura Féérique                                                                                                        |
 | 📊 Stats        | Attaquant spécial bulky                                                                                              |
 
@@ -36,7 +36,7 @@
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Biomes floraux                                                                                                       |
 | 🔁 Évolution    | Cresselia                                                                                                            |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
+| ⚔️ Type         | ![Type Psy](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
 | 🧬 Talent       | Lévitation                                                                                                           |
 | 📊 Stats        | Mur spécial lent                                                                                                     |
 
@@ -52,7 +52,7 @@
 | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Biomes montagneux - En journée                                                                                                                                                                                                               |
 | 🔁 Évolution    | Rayquaza                                                                                                                                                                                                                                     |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_vol.png) |
+| ⚔️ Type         | ![Type Dragon](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) ![Type Vol](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_vol.png) |
 | 🧬 Talent       | Air Lock                                                                                                                                                                                                                                     |
 | 📊 Stats        | Sweeper mixte rapide                                                                                                                                                                                                                         |
 
@@ -68,7 +68,7 @@
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Forêts                                                                                                               |
 | 🔁 Évolution    | Latias (♀) / Latios (♂)                                                                                              |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
+| ⚔️ Type         | ![Type Psy](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
 | 🧬 Talent       | Lévitation                                                                                                           |
 | 📊 Stats        | Sweeper rapide équilibré                                                                                             |
 
@@ -84,7 +84,7 @@
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Biomes enneigés (jour)                                                                                                  |
 | 🔁 Évolutions   | Zekrom / Reshiram / Kyurem                                                                                              |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) |
+| ⚔️ Type         | ![Type Dragon](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) |
 | 🧬 Talent       | Pression                                                                                                                |
 | 📊 Stats        | Attaquant mixte flexible                                                                                                |
 
@@ -104,7 +104,7 @@
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Déserts - En jorunée                                                                                                 |
 | 🔁 Évolution    | Groudon                                                                                                              |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
+| ⚔️ Type         | ![Type Sol](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
 | 🧬 Talent       | Dry Skin                                                                                                             |
 | 📊 Stats        | Attaquant physique bulky                                                                                             |
 
@@ -120,7 +120,7 @@
 | --------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Forêts                                                                                                                 |
 | 🔁 Évolution    | Zacian (♀) / Zamazenta (♂)                                                                                             |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_acier.png) |
+| ⚔️ Type         | ![Type Acier](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_acier.png) |
 | 🧬 Talent       | Cœur Noble / Chien de Garde (Caché)                                                                                    |
 | 📊 Stats        | Tank physique solide                                                                                                   |
 
@@ -136,7 +136,7 @@
 | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Forêts                                                                                                                                                                                                                                       |
 | 🔁 Évolution    | Keldeo                                                                                                                                                                                                                                       |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
+| ⚔️ Type         | ![Type Eau](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) ![Type Normal](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
 | 🧬 Talent       | Garde-Ami                                                                                                                                                                                                                                    |
 | 📊 Stats        | Support rapide spécial                                                                                                                                                                                                                       |
 
@@ -156,7 +156,7 @@
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Deep Ocean / pêche                                                                                                   |
 | 🔁 Évolution    | Kyogre                                                                                                               |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) |
+| ⚔️ Type         | ![Type Eau](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) |
 | 🧬 Talent       | Torrent                                                                                                              |
 | 📊 Stats        | Attaquant spécial bulky                                                                                              |
 
@@ -176,7 +176,7 @@
 | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Lush Caves                                                                                                                                                                                                                                   |
 | 🔁 Évolution    | Zygarde (50%)                                                                                                                                                                                                                                |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
+| ⚔️ Type         | ![Type Dragon](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) ![Type Sol](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
 | 🧬 Talent       | Mue                                                                                                                                                                                                                                          |
 | 📊 Stats        | Mur physique lent                                                                                                                                                                                                                            |
 
@@ -192,7 +192,7 @@
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Dripstone Caves                                                                                                         |
 | 🔁 Évolutions   | Registeel / Regirock / Regice via objets + échange                                                                      |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
+| ⚔️ Type         | ![Type Normal](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
 | 🧬 Talent       | Corps Sain / Fermeté (Caché)                                                                                            |
 | 📊 Stats        | Mur extrême lent                                                                                                        |
 
@@ -215,7 +215,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Floraux / Aether rares                                                                                                                                                                                                                      |
 | 🔁 Évolution    | Diancie                                                                                                                                                                                                                                     |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_roche.png) ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_fee.png) |
+| ⚔️ Type         | ![Type Roche](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_roche.png) ![Type Fée](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_fee.png) |
 | 🧬 Talent       | Corps Sain / Fermeté (Caché)                                                                                                                                                                                                                |
 | 📊 Stats        | Tank premium robuste                                                                                                                                                                                                                        |
 
@@ -235,7 +235,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | 🌍 Spawn        | Nether                                                                                                                   |
 | 🔁 Évolution    | Giratina                                                                                                                 |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_spectre.png) |
+| ⚔️ Type         | ![Type Spectre](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_spectre.png) |
 | 🧬 Talent       | Lévitation                                                                                                               |
 | 📊 Stats        | Tank mixte lent                                                                                                          |
 
@@ -251,7 +251,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | End                                                                                                                    |
 | 🔁 Évolution    | Dialga                                                                                                                 |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_acier.png) |
+| ⚔️ Type         | ![Type Acier](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_acier.png) |
 | 🧬 Talent       | Fermeté                                                                                                                |
 | 📊 Stats        | Mur spécial lent                                                                                                       |
 
@@ -268,7 +268,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | 🌍 Spawn        | End                                                                                                                  |
 | 🔁 Évolution    | Necrozma                                                                                                             |
 | ⚠️ Note         | Mécanique temporaire                                                                                                 |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
+| ⚔️ Type         | ![Type Psy](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
 | 🧬 Talent       | Prisme-Armure                                                                                                        |
 | 📊 Stats        | Attaquant spécial rare                                                                                               |
 
@@ -286,7 +286,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Savanes                                                                                                              |
 | 🔁 Évolution    | Sulfura                                                                                                              |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
+| ⚔️ Type         | ![Type Feu](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
 | 🧬 Talent       | Corps Ardent                                                                                                         |
 | 📊 Stats        | Attaquant spécial moyen                                                                                              |
 
@@ -302,7 +302,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Plaines enneigées                                                                                                      |
 | 🔁 Évolution    | Artikodin                                                                                                              |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_glace.png) |
+| ⚔️ Type         | ![Type Glace](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_glace.png) |
 | 🧬 Talent       | Corps Gel                                                                                                              |
 | 📊 Stats        | Mur spécial solide                                                                                                     |
 
@@ -318,7 +318,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Montagnes                                                                                                            |
 | 🔁 Évolution    | Électhor                                                                                                             |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
+| ⚔️ Type         | ![Type Sol](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
 | 🧬 Talent       | Statik                                                                                                               |
 | 📊 Stats        | Sweeper spécial fragile                                                                                              |
 
@@ -338,7 +338,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ------------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Forêt sombre                                                                                                              |
 | 🔁 Évolution    | Yveltal                                                                                                                   |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_tenebres.png) |
+| ⚔️ Type         | ![Type Ténèbres](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_tenebres.png) |
 | 🧬 Talent       | Aura Ténébreuse                                                                                                           |
 | 📊 Stats        | Attaquant mixte offensif                                                                                                  |
 
@@ -354,7 +354,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Zones de cloches rares                                                                                               |
 | 🔁 Évolution    | Ho-Oh                                                                                                                |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
+| ⚔️ Type         | ![Type Feu](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
 | 🧬 Talent       | Pression                                                                                                             |
 | 📊 Stats        | Attaquant spécial solide                                                                                             |
 
@@ -370,7 +370,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Déserts                                                                                                                 |
 | 🔁 Évolution    | Koraidon (échange + Dragon Fang)                                                                                        |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_combat.png) |
+| ⚔️ Type         | ![Type Combat](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_combat.png) |
 | 🧬 Talent       | Torche                                                                                                                  |
 | 📊 Stats        | Sweeper physique rapide                                                                                                 |
 
@@ -386,7 +386,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Plaines / Collines                                                                                                          |
 | 🔁 Évolution    | Miraidon                                                                                                                    |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_electrique.png) |
+| ⚔️ Type         | ![Type Électrik](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_electrique.png) |
 | 🧬 Talent       | Absorbe-Volt                                                                                                                |
 | 📊 Stats        | Sweeper spécial rapide                                                                                                      |
 
@@ -402,7 +402,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Forêts                                                                                                                  |
 | 🔁 Évolution    | Arceus                                                                                                                  |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
+| ⚔️ Type         | ![Type Normal](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
 | 🧬 Talent       | Adaptabilité                                                                                                            |
 | 📊 Stats        | Statistiques équilibrées                                                                                                |
 
@@ -418,13 +418,13 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Forêts                                                                                                                  |
 | 🔁 Évolution    | Viridium                                                                                                                |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_plante.png) |
+| ⚔️ Type         | ![Type Plante](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_plante.png) |
 | 🧬 Talent       | Acharné                                                                                                             |
 | 📊 Stats        | Statistiques équilibrées                                                                                                |
 
 💡 Vertrice évolue **au niveau 50** 
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/vertrice.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/vertrice_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/vertrice.png" alt="Vertrice" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/vertrice_shiny.png" alt="Vertrice chromatique" width="100">
 
 ***
 
@@ -434,13 +434,13 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Biomes Sableux                                                                                                          |
 | 🔁 Évolution    | Entei                                                                                                                |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
+| ⚔️ Type         | ![Type Feu](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
 | 🧬 Talent       | Torche                                                                                                            |
 | 📊 Stats        | Statistiques équilibrées                                                                                                |
 
 💡 Volcaroar évolue **au niveau 40 pendnat** un orage 
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/volcaroar.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/volcaroar_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/volcaroar.png" alt="Volcaroar" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/volcaroar_shiny.png" alt="Volcaroar chromatique" width="100">
 
 ***
 
@@ -450,13 +450,13 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Savannes                                                                                                                  |
 | 🔁 Évolution    | Raikou                                                                                                                |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_electrique.png) |
+| ⚔️ Type         | ![Type Électrik](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_electrique.png) |
 | 🧬 Talent       | Statik                                                                                                            |
 | 📊 Stats        | Statistiques équilibrées                                                                                                |
 
 💡 Fulguroar évolue **au niveau 40 pendant** un orage
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/fulguroar.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/fulguroar_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/fulguroar.png" alt="Fulguroar" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/fulguroar_shiny.png" alt="Fulguroar chromatique" width="100">
 
 ***
 
@@ -466,13 +466,13 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Plaines et Collines                                                                                                                  |
 | 🔁 Évolution    | Suicune                                                                                                                |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) |
+| ⚔️ Type         | ![Type Eau](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) |
 | 🧬 Talent       | Ciel Gris                                                                                                            |
 | 📊 Stats        | Statistiques équilibrées                                                                                                |
 
 💡 Foreroar évolue **au niveau 40 pendant** un orage
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/foreroar.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/foreroar_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/foreroar.png" alt="Foreroar" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/foreroar_shiny.png" alt="Foreroar chromatique" width="100">
 
 ***
 
@@ -482,13 +482,13 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Jungles                                                                                                                  |
 | 🔁 Évolution    | Mew                                                                                                                |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
+| ⚔️ Type         | ![Type Psy](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
 | 🧬 Talent       | Calque                                                                                                            |
 | 📊 Stats        | Statistiques équilibrées                                                                                                |
 
 💡 Myu évolue avec l’**amitié**
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myu.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myu_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myu.png" alt="Myu" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myu_shiny.png" alt="Myu chromatique" width="100">
 
 ***
 
@@ -498,13 +498,13 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | 🌍 Spawn        | Jungles (Ultra Rare) |
 | 🔁 Évolution    | Mewtwo |
-| ⚔️ Type         | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
+| ⚔️ Type         | ![Type Psy](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
 | 🧬 Talent       | Fuite                                                                                                            |
 | 📊 Stats        | Statistiques équilibrées                                                                                                |
 
 💡 Myutu évolue **au niveau 60** 
 
- <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myutu.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myutu_shiny.png" width="100"> 
+ <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myutu.png" alt="Myutu" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myutu_shiny.png" alt="Myutu chromatique" width="100">
  
 ***
 

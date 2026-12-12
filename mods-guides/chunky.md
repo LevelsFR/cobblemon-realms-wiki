@@ -16,7 +16,7 @@ By generating terrain in advance, the server no longer needs to calculate chunks
 
 ---
 
-# ✨ Features
+## ✨ Features
 
 - 🗺️ Pre-generate chunks within a defined area or radius
 - ⚙️ Manual or automatic startup generation
@@ -25,7 +25,7 @@ By generating terrain in advance, the server no longer needs to calculate chunks
 
 ---
 
-# 🧠 How it Works
+## 🧠 How it Works
 
 Chunky generates the world **before players arrive**.
 
@@ -39,7 +39,7 @@ This means:
 
 ---
 
-# ⌨️ Main Commands
+## ⌨️ Main Commands
 
 ## 📍 Define an Area
 
@@ -89,7 +89,7 @@ Immediately stops the current pre-generation process.
 
 ---
 
-# ⚙️ Advanced Settings
+## ⚙️ Advanced Settings
 
 Chunky allows you to configure:
 
@@ -103,7 +103,7 @@ Generating chunks too quickly may temporarily impact server performance. Adjust 
 
 ---
 
-# 💡 Best Practices
+## 💡 Best Practices
 
 For the best results:
 
@@ -115,7 +115,7 @@ For the best results:
 
 ---
 
-# 🎯 Why Use Chunky?
+## 🎯 Why Use Chunky?
 
 Pre-generation helps:
 
@@ -130,7 +130,7 @@ The more your world is pre-generated, the fewer slowdowns players will experienc
 
 ---
 
-# 🔗 Useful Resources
+## 🔗 Useful Resources
 
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge)
 - [Chunky Wiki - Guide](https://github.com/pop4959/Chunky/wiki/How-To%27s)
@@ -138,7 +138,7 @@ The more your world is pre-generated, the fewer slowdowns players will experienc
 
 ---
 
-# 🧾 Summary
+## 🧾 Summary
 
 Chunky is an essential tool for servers aiming to provide smooth exploration.
 

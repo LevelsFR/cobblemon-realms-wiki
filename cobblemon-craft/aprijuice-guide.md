@@ -15,13 +15,13 @@ It is a consumable item prepared in a <code>Fire Cauldron</code> placed on a <co
 The color of the Apricorn used during preparation determines a base bonus applied to the Aprijuice.  
 These effects are then added to the bonuses obtained from the ingredients.
 
-- ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_red_aprijuice.png) : +2 Acceleration / -1 Stamina  
-- ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_blue_aprijuice.png) : +2 Handling / -1 Jump  
-- ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_pink_aprijuice.png) : +2 Speed / -1 Acceleration  
-- ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_yellow_aprijuice.png) : +2 Stamina / -1 Handling  
-- ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_green_aprijuice.png) : +2 Jump / -1 Speed  
-- ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_white_aprijuice.png) : -2 to all stats
-- ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_black_aprijuice.png) : no bonus  
+- ![Red Aprijuice](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_red_aprijuice.png) : +2 Acceleration / -1 Stamina
+- ![Blue Aprijuice](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_blue_aprijuice.png) : +2 Handling / -1 Jump
+- ![Pink Aprijuice](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_pink_aprijuice.png) : +2 Speed / -1 Acceleration
+- ![Yellow Aprijuice](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_yellow_aprijuice.png) : +2 Stamina / -1 Handling
+- ![Green Aprijuice](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_green_aprijuice.png) : +2 Jump / -1 Speed
+- ![White Aprijuice](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_white_aprijuice.png) : -2 to all stats
+- ![Black Aprijuice](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_aprijuice/plain_aprijuice/plain_black_aprijuice.png) : no bonus
 
 ---
 

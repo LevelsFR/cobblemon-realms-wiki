@@ -24,7 +24,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Floral biomes - Daytime |
 | 🔁 Evolution | Xerneas |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_fee.png) |
+| ⚔️ Type | ![Fairy type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_fee.png) |
 | 🧬 Ability | Fairy Aura |
 | 📊 Stats | Bulky Special Attacker |
 
@@ -40,7 +40,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Floral biomes |
 | 🔁 Evolution | Cresselia |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
+| ⚔️ Type | ![Psychic type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
 | 🧬 Ability | Levitate |
 | 📊 Stats | Slow Special Wall |
 
@@ -56,7 +56,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Mountain biomes - Daytime |
 | 🔁 Evolution | Rayquaza |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_vol.png) |
+| ⚔️ Type | ![Dragon type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) ![Flying type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_vol.png) |
 | 🧬 Ability | Air Lock |
 | 📊 Stats | Fast Mixed Sweeper |
 
@@ -72,7 +72,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Forests |
 | 🔁 Evolution | Latias (♀) / Latios (♂) |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
+| ⚔️ Type | ![Psychic type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
 | 🧬 Ability | Levitate |
 | 📊 Stats | Balanced Fast Sweeper |
 
@@ -88,7 +88,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Snowy biomes (daytime) |
 | 🔁 Evolutions | Zekrom / Reshiram / Kyurem |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) |
+| ⚔️ Type | ![Dragon type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) |
 | 🧬 Ability | Pressure |
 | 📊 Stats | Flexible Mixed Attacker |
 
@@ -107,7 +107,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Deserts - Daytime |
 | 🔁 Evolution | Groudon |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
+| ⚔️ Type | ![Ground type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
 | 🧬 Ability | Dry Skin |
 | 📊 Stats | Bulky Physical Attacker |
 
@@ -123,7 +123,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Forests |
 | 🔁 Evolution | Zacian (♀) / Zamazenta (♂) |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_acier.png) |
+| ⚔️ Type | ![Steel type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_acier.png) |
 | 🧬 Ability | Justified / Guard Dog (Hidden) |
 | 📊 Stats | Solid Physical Tank |
 
@@ -139,7 +139,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Forests |
 | 🔁 Evolution | Keldeo |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
+| ⚔️ Type | ![Water type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) ![Normal type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
 | 🧬 Ability | Friend Guard |
 | 📊 Stats | Fast Special Support |
 
@@ -159,7 +159,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Deep Ocean / Fishing |
 | 🔁 Evolution | Kyogre |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) |
+| ⚔️ Type | ![Water type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) |
 | 🧬 Ability | Torrent |
 | 📊 Stats | Bulky Special Attacker |
 
@@ -179,7 +179,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Lush Caves |
 | 🔁 Evolution | Zygarde (50%) |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
+| ⚔️ Type | ![Dragon type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) ![Ground type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
 | 🧬 Ability | Shed Skin |
 | 📊 Stats | Slow Physical Wall |
 
@@ -195,7 +195,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 |---|---|
 | 🌍 Spawn | Dripstone Caves |
 | 🔁 Evolutions | Registeel / Regirock / Regice via items + trading |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
+| ⚔️ Type | ![Normal type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
 | 🧬 Ability | Clear Body / Sturdy (Hidden) |
 | 📊 Stats | Extremely Slow Wall |
 
@@ -218,7 +218,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Floral / Rare Aether biomes |
 | 🔁 Evolution | Diancie |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_roche.png) ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_fee.png) |
+| ⚔️ Type | ![Rock type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_roche.png) ![Fairy type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_fee.png) |
 | 🧬 Ability | Clear Body / Sturdy (Hidden) |
 | 📊 Stats | Premium Bulky Tank |
 
@@ -238,7 +238,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Nether |
 | 🔁 Evolution | Giratina |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_spectre.png) |
+| ⚔️ Type | ![Ghost type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_spectre.png) |
 | 🧬 Ability | Levitate |
 | 📊 Stats | Slow Mixed Tank |
 
@@ -254,7 +254,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | End |
 | 🔁 Evolution | Dialga |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_acier.png) |
+| ⚔️ Type | ![Steel type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_acier.png) |
 | 🧬 Ability | Sturdy |
 | 📊 Stats | Slow Special Wall |
 
@@ -271,7 +271,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 | 🌍 Spawn | End |
 | 🔁 Evolution | Necrozma |
 | ⚠️ Note | Temporary mechanic |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
+| ⚔️ Type | ![Psychic type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
 | 🧬 Ability | Prism Armor |
 | 📊 Stats | Rare Special Attacker |
 
@@ -289,7 +289,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Savannas |
 | 🔁 Evolution | Moltres |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
+| ⚔️ Type | ![Fire type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
 | 🧬 Ability | Flame Body |
 | 📊 Stats | Average Special Attacker |
 
@@ -305,7 +305,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Snowy Plains |
 | 🔁 Evolution | Articuno |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_glace.png) |
+| ⚔️ Type | ![Ice type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_glace.png) |
 | 🧬 Ability | Ice Body |
 | 📊 Stats | Solid Special Wall |
 
@@ -321,7 +321,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Mountains |
 | 🔁 Evolution | Zapdos |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
+| ⚔️ Type | ![Ground type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
 | 🧬 Ability | Static |
 | 📊 Stats | Fragile Special Sweeper |
 
@@ -341,7 +341,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Dark Forest |
 | 🔁 Evolution | Yveltal |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_tenebres.png) |
+| ⚔️ Type | ![Dark type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_tenebres.png) |
 | 🧬 Ability | Dark Aura |
 | 📊 Stats | Offensive Mixed Attacker |
 
@@ -357,7 +357,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Rare bell-related areas |
 | 🔁 Evolution | Ho-Oh |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
+| ⚔️ Type | ![Fire type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
 | 🧬 Ability | Pressure |
 | 📊 Stats | Solid Special Attacker |
 
@@ -373,7 +373,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Deserts |
 | 🔁 Evolution | Koraidon (trade + Dragon Fang) |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_combat.png) |
+| ⚔️ Type | ![Fighting type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_combat.png) |
 | 🧬 Ability | Flash Fire |
 | 📊 Stats | Fast Physical Sweeper |
 
@@ -389,7 +389,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Plains / Hills |
 | 🔁 Evolution | Miraidon |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_electrique.png) |
+| ⚔️ Type | ![Electric type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_electrique.png) |
 | 🧬 Ability | Volt Absorb |
 | 📊 Stats | Fast Special Sweeper |
 
@@ -405,7 +405,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Forests |
 | 🔁 Evolution | Arceus |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
+| ⚔️ Type | ![Normal type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
 | 🧬 Ability | Adaptability |
 | 📊 Stats | Balanced Stats |
 
@@ -421,13 +421,13 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Forests |
 | 🔁 Evolution | Virizion |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_plante.png) |
+| ⚔️ Type | ![Grass type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_plante.png) |
 | 🧬 Ability | Defiant |
 | 📊 Stats | Balanced Stats |
 
 💡 Vertrice evolves at **level 50**
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/vertrice.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/vertrice_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/vertrice.png" alt="Vertrice" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/vertrice_shiny.png" alt="Shiny Vertrice" width="100">
 
 ---
 
@@ -437,13 +437,13 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Sandy biomes |
 | 🔁 Evolution | Entei |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
+| ⚔️ Type | ![Fire type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
 | 🧬 Ability | Flash Fire |
 | 📊 Stats | Balanced Stats |
 
 💡 Volcaroar evolves at **level 40** during a **thunderstorm**
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/volcaroar.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/volcaroar_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/volcaroar.png" alt="Volcaroar" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/volcaroar_shiny.png" alt="Shiny Volcaroar" width="100">
 
 ---
 
@@ -453,13 +453,13 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Savannas |
 | 🔁 Evolution | Raikou |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_electrique.png) |
+| ⚔️ Type | ![Electric type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_electrique.png) |
 | 🧬 Ability | Static |
 | 📊 Stats | Balanced Stats |
 
 💡 Fulguroar evolves at **level 40** during a **thunderstorm**
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/fulguroar.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/fulguroar_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/fulguroar.png" alt="Fulguroar" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/fulguroar_shiny.png" alt="Shiny Fulguroar" width="100">
 
 ---
 
@@ -469,13 +469,13 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Plains and Hills biomes |
 | 🔁 Evolution | Suicune |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) |
+| ⚔️ Type | ![Water type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) |
 | 🧬 Ability | Cloud Nine |
 | 📊 Stats | Balanced Stats |
 
 💡 Foreroar evolves at **level 40** during a **thunderstorm**
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/foreroar.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/foreroar_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/foreroar.png" alt="Foreroar" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/foreroar_shiny.png" alt="Shiny Foreroar" width="100">
 
 ---
 
@@ -485,13 +485,13 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Jungles |
 | 🔁 Evolution | Mew |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
+| ⚔️ Type | ![Psychic type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
 | 🧬 Ability | Trace |
 | 📊 Stats | Balanced Stats |
 
 💡 Myu evolves with **high friendship**
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myu.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myu_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myu.png" alt="Myu" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myu_shiny.png" alt="Shiny Myu" width="100">
 
 ---
 
@@ -501,13 +501,13 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 |---|---|
 | 🌍 Spawn | Jungles (ultra-rare) |
 | 🔁 Evolution | Mewtwo |
-| ⚔️ Type | ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
+| ⚔️ Type | ![Psychic type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_psy.png) |
 | 🧬 Ability | Run Away |
 | 📊 Stats | Balanced Stats |
 
 💡 Myutu evolves at **level 60**
 
-<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myutu.png" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myutu_shiny.png" width="100">
+<img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myutu.png" alt="Myutu" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/myutu_shiny.png" alt="Shiny Myutu" width="100">
 
 ---
 

@@ -19,7 +19,7 @@ Le **Pad de Téléportation** permet de relier deux plateformes entre elles afin
 La version disponible en mode Survie peut être fabriquée puis configurée à l'aide d'un **Forgelimarteau**.
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/pad_teleport.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/pad_teleport.png" alt="Plateforme de téléportation" width="300" >
   <figcaption style="text-align: center;">Recette de fabrication du Pad de Téléportation</figcaption>
 </figure>
 
@@ -62,7 +62,7 @@ L'interface permet de sélectionner le **mode du pad**, de définir manuellement
 Le **Forgelimarteau** n'est pas un bloc, mais il constitue un outil essentiel pour configurer plusieurs des blocs présentés sur cette page.
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/forgelimarteau.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/forgelimarteau.png" alt="Forgelimarteau" width="300" >
   <figcaption style="text-align: center;">Recette de fabrication du Forgelimarteau</figcaption>
 </figure>
 
@@ -79,7 +79,7 @@ La **Statue Pokémon** est un socle de deux blocs de hauteur permettant d'affich
 ### 🛠️ Obtention
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/statue_pokemon.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/statue_pokemon.png" alt="Statue Pokémon" width="300" >
   <figcaption style="text-align: center;">Recette de fabrication d'une Statue Pokémon</figcaption>
 </figure>
 
@@ -93,7 +93,7 @@ La statue possède une résistance comparable à celle d'une **enclume** et néc
 
 ### ⚙️ Configuration
 
-**Faites un clic droit** sur l'une des deux parties avec un <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/items/forgeliroue_update.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/items/forgeliroue_update.png" title="Forgeliroue" width="32"></a> pour ouvrir l'interface de configuration. Le bouton **Confirmer** enregistre les modifications, **Réinitialiser** restaure les paramètres par défaut et la touche **Échap** permet de quitter sans enregistrer les changements.
+**Faites un clic droit** sur l'une des deux parties avec un <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/items/forgeliroue_update.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/items/forgeliroue_update.png" alt="Forgeliroue" title="Forgeliroue" width="32"></a> pour ouvrir l'interface de configuration. Le bouton **Confirmer** enregistre les modifications, **Réinitialiser** restaure les paramètres par défaut et la touche **Échap** permet de quitter sans enregistrer les changements.
 
 | Paramètre | Fonction |
 | --- | --- |
@@ -135,12 +135,12 @@ Les **Amas de Boue** et les **Amas de Bouillasse** sont deux petits amas présen
 Les deux blocs peuvent apparaître naturellement : les **Amas de Boue** dans le **biome Sol** et les **Amas de Bouillasse** dans le **biome Poison**. Ils peuvent également être fabriqués à l'aide des recettes suivantes :
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/amas_de_boue.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/amas_de_boue.png" alt="Amas de Boue" width="300" >
   <figcaption style="text-align: center;">Recette de fabrication de l'Amas de Boue</figcaption>
 </figure>
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/amas_de_bouillasse.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/amas_de_bouillasse.png" alt="Amas de Bouillasse" width="300" >
   <figcaption style="text-align: center;">Recette de fabrication de l'Amas de Bouillasse</figcaption>
 </figure>
 
@@ -154,26 +154,26 @@ Les **Cratères et Geysers** sont trois dangers environnementaux fonctionnant su
 
 | Bloc | Biome | Effet |
 | :---: | :---: | :---: |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/volcanic_crater.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/volcanic_crater.png" title="Cratère Volcanique" width="48"></a> | Feu | Projette une gerbe de flammes depuis le sol. |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/hot_geyser.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/hot_geyser.png" title="Geyser Chaud" width="48"></a> | Eau | Projette une colonne d'eau brûlante. |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/draconic_crater.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/draconic_crater.png" title="Cratère Draconique" width="48"></a> | Dragon | Fait tomber une Météore Draco sur la créature ayant déclenché le cratère. |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/volcanic_crater.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/volcanic_crater.png" alt="Cratère Volcanique" title="Cratère Volcanique" width="48"></a> | Feu | Projette une gerbe de flammes depuis le sol. |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/hot_geyser.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/hot_geyser.png" alt="Geyser Chaud" title="Geyser Chaud" width="48"></a> | Eau | Projette une colonne d'eau brûlante. |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/draconic_crater.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/draconic_crater.png" alt="Cratère Draconique" title="Cratère Draconique" width="48"></a> | Dragon | Fait tomber une Météore Draco sur la créature ayant déclenché le cratère. |
 
 Le **délai entre l'activation et l'éruption** vous laisse quelques instants pour vous éloigner. Continuez à avancer après avoir déclenché le bloc afin d'être hors de portée lorsque l'éruption se produit.
 
 Les trois blocs utilisent le même principe de fabrication : **8 blocs associés au thème du biome autour d'un Bloc de Magma**.
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/cratere_volcanique.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/cratere_volcanique.png" alt="Cratère Volcanique" width="300" >
   <figcaption style="text-align: center;">Recette de fabrication du Cratère Volcanique</figcaption>
 </figure>
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/geyser_chaud.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/geyser_chaud.png" alt="Geyser Chaud" width="300" >
   <figcaption style="text-align: center;">Recette de fabrication du Geyser Chaud</figcaption>
 </figure>
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/cratere_draconique.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/cratere_draconique.png" alt="Cratère Draconique" width="300" >
   <figcaption style="text-align: center;">Recette de fabrication du Cratère Draconique</figcaption>
 </figure>
 
@@ -197,16 +197,16 @@ Les pièges peuvent être détruits rapidement à la main et sont **instantaném
 
 | Piège | Normal | Renforcé |
 | --- | --- | --- |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_obscurite.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_obscurite.png" title="Piège d'Obscurité" width="48"></a> | Obscurité pendant 10 s | Cécité pendant 20 s |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_explosion.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_explosion.png" title="Piège d'Explosif" width="48"></a> | Explosion causant de faibles dégâts sans détruire les blocs | Explosion capable de détruire les blocs fragiles et infligeant de vrais dégâts |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_flatulent.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_flatulent.png" title="Piège Flatulent" width="48"></a> | Comme l'Explosion, avec un effet sonore | Comme l'Explosion renforcée, avec un effet sonore plus important |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_feu.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_feu.png" title="Piège de Feu" width="48"></a> | Met le joueur en feu pendant 2 s | Inflige un feu plus puissant pendant 5 s |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_gravite.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_gravite.png" title="Piège de Gravité" width="48"></a> | Lévitation pendant 3 s | Lévitation pendant 10 s |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_poussee.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_poussee.png" title="Piège de Poussée" width="48"></a> | Déplace la cible d'1 bloc vers l'avant | Déplace la cible de 3 blocs vers l'avant |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_roche.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_roche.png" title="Piège de Roche" width="48"></a> | Fait tomber une Météore Draco à proximité | Fait tomber directement une Météore Draco sur la cible |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_ralentissement.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_ralentissement.png" title="Piège de Ralentissement" width="48"></a> | Lenteur I pendant 10 s | Lenteur IV pendant 10 s |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_teleportation.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_teleportation.png" title="Piège de Téléportation" width="48"></a> | Téléportation aléatoire jusqu'à 8 blocs | Téléportation aléatoire jusqu'à 32 blocs |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_vent.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_vent.png" title="Piège de Vent" width="48"></a> | Projection similaire à une charge de vent | Projection similaire à une charge de vent plus puissante |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_obscurite.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_obscurite.png" alt="Piège d'Obscurité" title="Piège d'Obscurité" width="48"></a> | Obscurité pendant 10 s | Cécité pendant 20 s |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_explosion.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_explosion.png" alt="Piège d'Explosif" title="Piège d'Explosif" width="48"></a> | Explosion causant de faibles dégâts sans détruire les blocs | Explosion capable de détruire les blocs fragiles et infligeant de vrais dégâts |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_flatulent.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_flatulent.png" alt="Piège Flatulent" title="Piège Flatulent" width="48"></a> | Comme l'Explosion, avec un effet sonore | Comme l'Explosion renforcée, avec un effet sonore plus important |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_feu.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_feu.png" alt="Piège de Feu" title="Piège de Feu" width="48"></a> | Met le joueur en feu pendant 2 s | Inflige un feu plus puissant pendant 5 s |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_gravite.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_gravite.png" alt="Piège de Gravité" title="Piège de Gravité" width="48"></a> | Lévitation pendant 3 s | Lévitation pendant 10 s |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_poussee.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_poussee.png" alt="Piège de Poussée" title="Piège de Poussée" width="48"></a> | Déplace la cible d'1 bloc vers l'avant | Déplace la cible de 3 blocs vers l'avant |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_roche.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_roche.png" alt="Piège de Roche" title="Piège de Roche" width="48"></a> | Fait tomber une Météore Draco à proximité | Fait tomber directement une Météore Draco sur la cible |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_ralentissement.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_ralentissement.png" alt="Piège de Ralentissement" title="Piège de Ralentissement" width="48"></a> | Lenteur I pendant 10 s | Lenteur IV pendant 10 s |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_teleportation.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_teleportation.png" alt="Piège de Téléportation" title="Piège de Téléportation" width="48"></a> | Téléportation aléatoire jusqu'à 8 blocs | Téléportation aléatoire jusqu'à 32 blocs |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_vent.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_vent.png" alt="Piège de Vent" title="Piège de Vent" width="48"></a> | Projection similaire à une charge de vent | Projection similaire à une charge de vent plus puissante |
 
 {% hint style="warning" %}
 <p align="center">

@@ -156,7 +156,7 @@ Les versions récentes des branches **5.x et 6.x** listées ici ciblent **Minecr
 - **Cobblemon 1.8.4** et importante extension **CobbleSafari 0.4**.
 - **Exploration** : Ultra Space, Hyperspace Lumiose, Bell Tower, nouvelles dimensions, rencontres rares et récompenses.
 - **Accueil et progression** : nouvel écran de bienvenue, Rustling Spots étendus, costumes Pokémon et équilibrage majeur des coffres.
-- **Qualité de vie** : améliorations de Cobblemon QoL Suite, équipements et objets supplémentaires, correctifs de compatibilité.
+- **Qualité de vie** : améliorations de [Cobblemon QoL Suite](https://modrinth.com/mod/cobblemon-qol-suite/), équipements et objets supplémentaires, correctifs de compatibilité.
 - **Performances serveur** : réduction adaptative de l'IA et des apparitions de Pokémon sauvages lorsque le TPS baisse, ainsi que d'autres optimisations.
 
 [**Changelog complet officiel 6.3 →**](https://www.curseforge.com/minecraft/modpacks/cobblemon-realms/files/9467600)

@@ -1,5 +1,7 @@
 
 
+# Caves Only Settings
+
 {% hint style="info" %}
 <p align="center">
 By default, Cobblemon Realms limits hostile mob spawns mainly to caves thanks to the mod <strong>In Control!</strong>. If you want behavior closer to vanilla Minecraft, simply remove this mod.
@@ -8,7 +10,7 @@ By default, Cobblemon Realms limits hostile mob spawns mainly to caves thanks to
 
 ---
 
-# ⚙️ Steps to Follow
+## ⚙️ Steps to Follow
 
 1. Open the `mods` folder of your Cobblemon Realms installation.
 2. Look for the file `InControl-*.jar`.
@@ -21,7 +23,7 @@ Hostile mobs will then start spawning normally on the surface again, just like i
 
 ---
 
-# 📌 Consequences
+## 📌 Consequences
 
 | Change | Impact |
 |:---:|:---:|
@@ -32,7 +34,7 @@ Hostile mobs will then start spawning normally on the surface again, just like i
 
 ---
 
-# ⚠️ Important
+## ⚠️ Important
 
 {% hint style="warning" %}
 ### 🌐 On a Server

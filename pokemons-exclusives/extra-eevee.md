@@ -17,15 +17,15 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-# 👻 Spectreon
+## 👻 Spectreon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_spectre.png)
+- **Type:** ![Ghost type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_spectre.png)
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -40,42 +40,42 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Prankster, Insomnia
 - **Hidden Ability:** Perish Body
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - ✨ Magical biomes *(Ultra Rare, level 18-40, light level 0)*
 - 🏜️ Soul Sand Valley *(Rare, level 20-68)*
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Reach at least **160 friendship**
 - then level up in a **Soul Sand Valley** biome
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > Spectreon tend to lurk in dark forests, waiting for the day their trainer comes back for them. Most are not even aware that they have passed away and continue wandering. Wild Spectreon are initially cautious around trainers, but can form an intense bond when shown affection. Many Spectreon were once abandoned Eevee.
 
 ---
 
-# ☣️ Acideon
+## ☣️ Acideon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_poison.png)
+- **Type:** ![Poison type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_poison.png)
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -90,20 +90,20 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Poison Point, Liquid Ooze
 - **Hidden Ability:** Corrosion
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - 🐸 Swamp-tagged biomes *(Ultra Rare, level 18-40)*
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Reach level **24** or higher
 - have a **Muk** in the party
@@ -111,21 +111,21 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > Acideon like to roll around in swamp mud to strengthen their poisonous capabilities. The orb on their tail is the source of the toxins they inject into opponents, and even lightly touching it can cause life-long damage.
 
 ---
 
-# 🥊 Champeon
+## 🥊 Champeon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_combat.png)
+- **Type:** ![Fighting type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_combat.png)
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -140,20 +140,20 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Fur Coat, Defiant
 - **Hidden Ability:** Scrappy
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - 🌾 Windswept Savanna *(Ultra Rare, level 18-40)*
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Reach level **36** or higher
 - hold a **Focus Band**
@@ -161,21 +161,21 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > When an Eevee becomes inspired by a fighter's spirit, it trains for years until it eventually becomes a Champeon. Champeon like to train together in tall mountains so they do not disturb nearby towns or cities.
 
 ---
 
-# 🪽 Aereon
+## 🪽 Aereon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_vol.png)
+- **Type:** ![Flying type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_vol.png)
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -190,14 +190,14 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Unburden, Hustle
 - **Hidden Ability:** Simple
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - 🌼 Meadow
 - ⛰️ Windswept Hills
@@ -205,27 +205,27 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Right-click Eevee with an **Air Balloon**
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > Aereon like to swim among the clouds alongside other Flying-type Pokémon. Similar to Vaporeon, Aereon can turn into clouds as a defense mechanism. The clouds within its fur can change depending on its emotions, becoming stormy, hot, or cold.
 
 ---
 
-# ⛏️ Minereon
+## ⛏️ Minereon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_roche.png)
+- **Type:** ![Rock type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_roche.png)
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -240,14 +240,14 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Sand Force, Sturdy
 - **Hidden Ability:** Keen Eye
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - 🕳️ Uses the datapack's **underground** spawn preset in Overworld biomes
 - ❌ Excludes biomes tagged `#cobblemon:is_abyss`
@@ -255,7 +255,7 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Hold an **Iron Pickaxe**
 - be inside a **Dripstone Caves** biome
@@ -263,21 +263,21 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > Minereon use the spike on their tail to carve ores and gemstones from caves, while the metal-like tips on their ears clear excess rock. Their eyes help them see what they are mining deep underground. When threatened, Minereon can slam their tail into the ground and launch sharp rocks toward an enemy.
 
 ---
 
-# 🐝 Hiveon
+## 🐝 Hiveon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_insecte.png)
+- **Type:** ![Bug type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_insecte.png)
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -292,21 +292,21 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Compound Eyes, Swarm
 - **Hidden Ability:** Pressure
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - 🍯 Overworld biomes near a **Beehive** or **Bee Nest**
 - *(Ultra Rare, level 18-40)*
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Eevee must hold a **Beehive**
 - have a **Beedrill** in the party
@@ -314,21 +314,21 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > Hiveon like to camp in trees with their beehive-like tails hanging from the leaves. Their tail attracts unsuspecting creatures before Hiveon injects them with a strong poison. The pollen they collect comes from flowering Oran Berries and can also be used to create an intense poison.
 
 ---
 
-# 🤖 Automeon
+## 🤖 Automeon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_acier.png)
+- **Type:** ![Steel type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_acier.png)
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -343,14 +343,14 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Battle Armor, Clear Body
 - **Hidden Ability:** Analytic
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - 🔴 Overworld biomes near a **Redstone Torch**
 - 🧱 or near an **Iron Block**
@@ -358,28 +358,28 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Eevee must hold a **Lever**
 - use a **Block of Redstone** on Eevee
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > Rumor has it that when an Automeon takes a fatal blow in battle, its eyes flicker in a sporadic pattern that nobody has deciphered. Automeon was only discovered recently and is now closely studied by scientists.
 
 ---
 
-# 🐉 Wyveon
+## 🐉 Wyveon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png)
+- **Type:** ![Dragon type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png)
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -394,14 +394,14 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Rivalry, Overcoat
 - **Hidden Ability:** Rock Head
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - ⛰️ Biomes tagged `#cobblemon:is_peak`
 - ❌ Excludes biomes tagged `#cobblemon:is_snowy`
@@ -409,7 +409,7 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Reach at least **160 friendship**
 - be in **The End**
@@ -417,21 +417,21 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > The crystals embedded in Wyveon's body are actually hardened scales. When threatened, Wyveon can shoot these scales toward enemies and are extremely territorial. They also bring different evolutionary stones to ruins in attempts to summon a mythical Eevee that has harnessed every element.
 
 ---
 
-# 🏮 Dungeon
+## 🏮 Dungeon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png)
+- **Type:** ![Ground type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png)
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -446,21 +446,21 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Arena Trap, Own Tempo
 - **Hidden Ability:** Mold Breaker
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - 🏜️ Badlands-tagged biomes *(Ultra Rare, level 18-40)*
 - 🌑 Biomes tagged `#cobblemon:is_abyss` *(Rare, level 18-40)*
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Hold a **Lantern**
 - be inside the **Deep Dark**
@@ -468,22 +468,22 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > Dungeon lurk in the deepest caves, where some trainers may never step foot. The lantern hanging from their tail can lure other Pokémon in the darkness. When a trainer gets lost, Dungeon may instead use that lantern to guide them back to the cave entrance and sometimes even join them on their journey.
 
 ---
 
-# 🌈 Evereon
+## 🌈 Evereon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png)
+- **Type:** ![Normal type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png)
 - **Special Trait:** Can change type
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -498,21 +498,21 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Protean, Libero
 - **Hidden Ability:** Pure Power
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - ❌ None
 - *(Cannot be found in the wild)*
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Defeat all **18 required Eeveelutions**
 - **8 standard Eeveelutions + 10 Extra Eeveelutions**
@@ -520,21 +520,21 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > When an Eevee has trained against the masters of every element, its genetic code becomes capable of becoming anything. Very rarely, that Eevee can become everything. Evereon was known only through myth until exceptionally strong Eevee began awakening that legend again.
 
 ---
 
-# 🌟 Eeveeon
+## 🌟 Eeveeon
 
-## 🧾 General Information
+### 🧾 General Information
 
-- **Type:** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png)
+- **Type:** ![Normal type](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png)
 
 ---
 
-## 📊 Stats
+### 📊 Stats
 
 | Stat | Value |
 |---|---|
@@ -549,20 +549,20 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 🎯 Abilities
+### 🎯 Abilities
 
 - **Abilities:** Adaptability, Anticipation
 - **Hidden Ability:** Normalize
 
 ---
 
-## 🌍 Spawn Locations
+### 🌍 Spawn Locations
 
 - 🌍 Overworld biomes with visible sky *(Ultra Rare, level 18-40)*
 
 ---
 
-## 🔮 Evolution Method
+### 🔮 Evolution Method
 
 - Reach **255 friendship**
 - Eevee must know **Last Resort**
@@ -570,7 +570,7 @@ Each Eeveelution has its own characteristics:
 
 ---
 
-## 📜 Description
+### 📜 Description
 
 > When an Eevee remains unevolved for long enough, it grows naturally on its own and develops better stamina and battling capabilities. Scientists jokingly called these matured Eevee "Eeveeon", and the name eventually became common. Eeveeon are also closely tied to the myth of an Eevee capable of utilizing every type.
 

@@ -19,7 +19,7 @@ The **Teleportation Pad** allows two platforms to be linked together in order to
 The version available in Survival mode can be crafted and then configured using a **Tinkhammer**.
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/pad_teleport.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/pad_teleport.png" alt="Teleport Pad" width="300" >
   <figcaption style="text-align: center;">Teleportation Pad crafting recipe</figcaption>
 </figure>
 
@@ -62,7 +62,7 @@ The interface allows you to select the **pad mode**, manually set the **X / Y / 
 The **Tinkhammer** is not a block, but it is an essential tool for configuring several of the blocks presented on this page.
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/forgelimarteau.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/forgelimarteau.png" alt="Tinkhammer" width="300" >
   <figcaption style="text-align: center;">Tinkhammer crafting recipe</figcaption>
 </figure>
 
@@ -79,7 +79,7 @@ The **Pokémon Statue** is a two-block-tall pedestal that allows you to display 
 ### 🛠️ Obtaining
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/statue_pokemon.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/statue_pokemon.png" alt="Pokémon Statue" width="300" >
   <figcaption style="text-align: center;">Pokémon Statue crafting recipe</figcaption>
 </figure>
 
@@ -93,7 +93,7 @@ The statue has durability comparable to that of an **anvil** and requires at lea
 
 ### ⚙️ Configuration
 
-**Right-click** on either of the two parts with a <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/items/forgeliroue_update.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/items/forgeliroue_update.png" title="Tinkhammer" width="32"></a> to open the configuration interface. The **Confirm** button saves the changes, **Reset** restores the default settings, and the **Esc** key exits without saving the changes.
+**Right-click** on either of the two parts with a <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/items/forgeliroue_update.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/items/forgeliroue_update.png" alt="Tinkhammer" title="Tinkhammer" width="32"></a> to open the configuration interface. The **Confirm** button saves the changes, **Reset** restores the default settings, and the **Esc** key exits without saving the changes.
 
 | Setting | Function |
 | --- | --- |
@@ -135,12 +135,12 @@ The **Whirlwind** is a small tornado that appears on the ground and may seem har
 Both blocks can appear naturally: **Mud Piles** in the **Ground biome** and **Sludge Piles** in the **Poison biome**. They can also be crafted using the following recipes:
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/amas_de_boue.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/amas_de_boue.png" alt="Mud Pile" width="300" >
   <figcaption style="text-align: center;">Mud Pile crafting recipe</figcaption>
 </figure>
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/amas_de_bouillasse.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/amas_de_bouillasse.png" alt="Sludge Pile" width="300" >
   <figcaption style="text-align: center;">Sludge Pile crafting recipe</figcaption>
 </figure>
 
@@ -154,26 +154,26 @@ The Sludge Pile recipe is **shapeless**: it requires 4 Mud Piles and 1 Black Slu
 
 | Block | Biome | Effect |
 | :---: | :---: | :---: |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/volcanic_crater.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/volcanic_crater.png" title="Volcanic Crater" width="48"></a> | Fire | Shoots a burst of flames from the ground. |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/hot_geyser.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/hot_geyser.png" title="Hot Geyser" width="48"></a> | Water | Shoots a column of boiling water. |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/draconic_crater.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/draconic_crater.png" title="Draconic Crater" width="48"></a> | Dragon | Causes a Draco Meteor to fall on the creature that triggered the crater. |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/volcanic_crater.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/volcanic_crater.png" alt="Volcanic Crater" title="Volcanic Crater" width="48"></a> | Fire | Shoots a burst of flames from the ground. |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/hot_geyser.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/hot_geyser.png" alt="Hot Geyser" title="Hot Geyser" width="48"></a> | Water | Shoots a column of boiling water. |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/draconic_crater.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/draconic_crater.png" alt="Draconic Crater" title="Draconic Crater" width="48"></a> | Dragon | Causes a Draco Meteor to fall on the creature that triggered the crater. |
 
 The **delay between activation and eruption** gives you a few moments to move away. Keep moving after triggering the block so that you are out of range when the eruption occurs.
 
 All three blocks use the same crafting principle: **8 blocks associated with the biome's theme surrounding a Magma Block**.
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/cratere_volcanique.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/cratere_volcanique.png" alt="Volcanic Crater" width="300" >
   <figcaption style="text-align: center;">Volcanic Crater crafting recipe</figcaption>
 </figure>
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/geyser_chaud.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/geyser_chaud.png" alt="Hot Geyser" width="300" >
   <figcaption style="text-align: center;">Hot Geyser crafting recipe</figcaption>
 </figure>
 
 <figure style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/cratere_draconique.png" width="300" >
+  <img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/cratere_draconique.png" alt="Draconic Crater" width="300" >
   <figcaption style="text-align: center;">Draconic Crater crafting recipe</figcaption>
 </figure>
 
@@ -197,16 +197,16 @@ Traps can be quickly destroyed by hand and are **instantly collected with shears
 
 | Trap | Normal | Reinforced |
 | --- | --- | --- |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_obscurite.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_obscurite.png" title="Darkness Trap" width="48"></a> | Darkness for 10 s | Blindness for 20 s |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_explosion.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_explosion.png" title="Explosion Trap" width="48"></a> | Explosion causing minor damage without destroying blocks | Explosion capable of destroying fragile blocks and dealing real damage |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_flatulent.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_flatulent.png" title="Fart Trap" width="48"></a> | Like the Explosion, with a sound effect | Like the Reinforced Explosion, with a stronger sound effect |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_feu.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_feu.png" title="Fire Trap" width="48"></a> | Sets the player on fire for 2 s | Inflicts a stronger fire effect for 5 s |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_gravite.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_gravite.png" title="Gravity Trap" width="48"></a> | Levitation for 3 s | Levitation for 10 s |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_poussee.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_poussee.png" title="Move Trap" width="48"></a> | Moves the target 1 block forward | Moves the target 3 blocks forward |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_roche.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_roche.png" title="Rock Trap" width="48"></a> | Causes a Draco Meteor to fall nearby | Causes a Draco Meteor to fall directly on the target |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_ralentissement.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_ralentissement.png" title="Slow Trap" width="48"></a> | Slowness I for 10 s | Slowness IV for 10 s |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_teleportation.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_teleportation.png" title="Teleport Trap" width="48"></a> | Random teleportation up to 8 blocks | Random teleportation up to 32 blocks |
-| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_vent.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_vent.png" title="Wind Trap" width="48"></a> | Launch similar to a wind charge | Launch similar to a stronger wind charge |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_obscurite.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_obscurite.png" alt="Darkness Trap" title="Darkness Trap" width="48"></a> | Darkness for 10 s | Blindness for 20 s |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_explosion.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_explosion.png" alt="Explosion Trap" title="Explosion Trap" width="48"></a> | Explosion causing minor damage without destroying blocks | Explosion capable of destroying fragile blocks and dealing real damage |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_flatulent.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_flatulent.png" alt="Fart Trap" title="Fart Trap" width="48"></a> | Like the Explosion, with a sound effect | Like the Reinforced Explosion, with a stronger sound effect |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_feu.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_feu.png" alt="Fire Trap" title="Fire Trap" width="48"></a> | Sets the player on fire for 2 s | Inflicts a stronger fire effect for 5 s |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_gravite.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_gravite.png" alt="Gravity Trap" title="Gravity Trap" width="48"></a> | Levitation for 3 s | Levitation for 10 s |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_poussee.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_poussee.png" alt="Move Trap" title="Move Trap" width="48"></a> | Moves the target 1 block forward | Moves the target 3 blocks forward |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_roche.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_roche.png" alt="Rock Trap" title="Rock Trap" width="48"></a> | Causes a Draco Meteor to fall nearby | Causes a Draco Meteor to fall directly on the target |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_ralentissement.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_ralentissement.png" alt="Slow Trap" title="Slow Trap" width="48"></a> | Slowness I for 10 s | Slowness IV for 10 s |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_teleportation.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_teleportation.png" alt="Teleport Trap" title="Teleport Trap" width="48"></a> | Random teleportation up to 8 blocks | Random teleportation up to 32 blocks |
+| <a href="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_vent.png"><img src="https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/imgwiki/CobbleSafari/blocs_utiles/piege_vent.png" alt="Wind Trap" title="Wind Trap" width="48"></a> | Launch similar to a wind charge | Launch similar to a stronger wind charge |
 
 {% hint style="warning" %}
 <p align="center">

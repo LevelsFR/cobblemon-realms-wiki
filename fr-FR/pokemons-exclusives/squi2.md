@@ -4,7 +4,7 @@
 
 ### 🧾 Informations générales
 
-- **Type :** ![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png)
+- **Type :** ![Type Eau](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png)
 
 ---
 
@@ -50,7 +50,7 @@ Une fois la machine assemblée, vous pourrez restaurer les fossiles obtenus au c
 - 🖱️ Connectez un `Entonnoir` au `Réservoir de restauration`, puis ajoutez-y de la matière organique.
 - 💤 Attendez la fin de la restauration, puis capturez le Pokémon avec une Poké Ball.
 
-![](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Lost-Lore/char2_bulb_squi2/char2_bulb2_squir2.png)
+![Bulbizarre Two, Salamèche Two et Carapuce Two](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Lost-Lore/char2_bulb_squi2/char2_bulb2_squir2.png)
 
 ---
 
