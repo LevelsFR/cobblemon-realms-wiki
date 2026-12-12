@@ -33,7 +33,7 @@ Pendant que l’effet est actif, chaque nuit de sommeil peut donner :
 
 L’Attrape-Rêves peut être obtenu de deux façons :
 
-- 🧵 Craft avec **9 Fils du Rêve**
+- 🧵 Craft avec **9 [Fils du Rêve](/fr-FR/mods-guides/legendary_monuments/dream_string)**
 - 💼 Achat auprès du **Villageois Entrepreneur**
 
 ![Recette de fabrication de l'Attrape-Rêves](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_legendary_monuments/dream_catcher.png)

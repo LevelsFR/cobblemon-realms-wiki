@@ -32,7 +32,7 @@
 | **Machine** | Utilisez le Cube de Zygarde sur l'unité de réassemblage |
 
 {% hint style="info" %}
-**Rubriques distinctes :** [Pokémon exclusifs](../pokemons-exclusives/baby-legends.md) présente les espèces et variantes propres au modpack. La rubrique Cosmétiques Pokémon est réservée aux apparences. Vous trouverez ici les transformations ayant une mécanique de jeu.
+**Rubriques distinctes :** [Pokémon exclusifs](../pokemons-exclusives/baby-legends.md) présente les espèces et variantes propres au modpack. La rubrique Cosmétiques Pokémon est réservée aux apparences. Vous trouverez ici les transformations ayant une mécanique de jeu. Pour l’évolution de Delcalf, consultez [sa section dans Baby Legends](/fr-FR/pokemons-exclusives/baby-legends#delcalf).
 {% endhint %}
 
 

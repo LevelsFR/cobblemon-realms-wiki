@@ -4,7 +4,7 @@
 
 {% hint style="info" %}
 <p align="center">
-The official trainer progression in <strong>Cobblemon Realms v6</strong> is built around a single continuous challenge: the <strong>Gym World Tour</strong>. You progress through the Gym Leaders of each region in a strict order, earn their Badges, and gradually increase your personal Level Cap.
+In <strong>Cobblemon Realms v6</strong>, your Level Cap starts at <strong>15</strong>. Defeat your next <strong>Gym World Tour</strong> Leader to earn their Badge and raise the cap. The guide below follows the fixed order from Kanto to Paldea.
 </p>
 {% endhint %}
 

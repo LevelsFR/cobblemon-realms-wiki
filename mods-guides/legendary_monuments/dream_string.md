@@ -2,7 +2,7 @@
 
 {% hint style="info" %}
 <p align="center">
-The <strong>Dream String</strong> is a material used to craft the <strong>Dream Catcher</strong> and can replace regular string in crafting recipes.
+In Cobblemon Realms, battle Pokémon at night to obtain <strong>Dream String</strong>. Use it to craft the <a href="/mods-guides/legendary_monuments/dream_catcher">Dream Catcher</a> or as a substitute for regular string in recipes.
 </p>
 {% endhint %}
 

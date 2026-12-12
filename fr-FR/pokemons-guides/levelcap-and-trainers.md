@@ -4,7 +4,7 @@
 
 {% hint style="info" %}
 <p align="center">
-La progression officielle des dresseurs dans <strong>Cobblemon Realms v6</strong> repose désormais sur un seul parcours continu : le <strong>Gym World Tour</strong>. Vous affrontez les Champions d'Arène de chaque région dans un ordre strict, remportez leurs Badges et augmentez progressivement votre Level Cap personnel.
+Dans <strong>Cobblemon Realms v6</strong>, votre niveau maximum commence à <strong>15</strong>. Battez votre prochain Champion d’Arène du <strong>Gym World Tour</strong> pour obtenir son Badge et relever cette limite. La progression suit un ordre précis, de Kanto à Paldea.
 </p>
 {% endhint %}
 

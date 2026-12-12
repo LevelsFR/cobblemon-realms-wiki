@@ -9,7 +9,7 @@ CobbleWorkers permet d'assigner certaines tâches à vos Pokémon afin d'automat
 {% endhint %}
 
 <p align="center">
-Cette page détaille les différents métiers disponibles ainsi que les Pokémon pouvant les exercer.
+Ce guide décrit les métiers disponibles dans Cobblemon Realms, les Pokémon qui peuvent les exercer et les réglages qui définissent leur zone de travail.
 </p>
 
 ---

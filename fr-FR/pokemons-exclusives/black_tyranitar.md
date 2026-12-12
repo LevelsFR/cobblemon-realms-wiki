@@ -1,5 +1,7 @@
 # 🦖 Tyranocif Noir
 
+Dans Cobblemon Realms, Tyranocif Noir est une rencontre ultra rare dans les villages générés naturellement de l’Overworld. Consultez la localisation ci-dessous pour les types de villages et les niveaux d’apparition.
+
 ## 🦖 Tyranocif Noir
 
 ### 🧾 Informations générales

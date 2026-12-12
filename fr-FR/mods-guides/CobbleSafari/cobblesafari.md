@@ -16,7 +16,7 @@ CobbleSafari enrichit l'expérience Cobblemon Realms avec de nouvelles dimension
 
 ## 📚 Guides disponibles
 
-Retrouvez les différentes fonctionnalités de CobbleSafari dans les pages suivantes :
+Pour commencer, découvrez [comment accéder à la Dimension Safari](/fr-FR/mods-guides/CobbleSafari/safari_dimension) et consultez la [liste des Pokémon du Safari](/fr-FR/mods-guides/CobbleSafari/wild_pokemon_safari). Les guides de l’Ultra-Espace, d’Hyperspace Lumiose et de la Tour Carillon se trouvent ci-dessous.
 
 * [🦁 CobbleSafari](cobblesafari.md)
   * [🎡 Dimension Safari](safari_dimension.md)
