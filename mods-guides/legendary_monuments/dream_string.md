@@ -19,17 +19,15 @@ The Dream String can be used for:
 
 ## 🌙 Acquisition
 
-The Dream String is obtained by battling Pokémon during the night.
-
-- 🌑 5% chance to obtain a **Dream String** after a nighttime battle
+At night, knock out a **wild Pokémon** and stay near it. In the version shipped with Realms 6.3, the mod rolls when a wild Pokémon faints. A player within **32 blocks** can receive the item. The shipped settings give each eligible player a **5%** chance for that fainting event.
 
 ---
 
 ## ⚠️ Note
 
 - Rare item
-- Only tied to nighttime battles
-- Random drop
+- Check your inventory after a successful roll. If there is no room, the item drops by your character.
+- The server can change the configured chance.
 
 ---
 

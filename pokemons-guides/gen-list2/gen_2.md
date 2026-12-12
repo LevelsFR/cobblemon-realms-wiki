@@ -236,6 +236,12 @@ To obtain **Ho-Oh**, you must first summon [Raikou](https://wiki.cobblemon-realm
 
 By combining these three feathers on a crafting table, you will obtain a `Rainbow Feather`.
 
+**Which Ho-Oh path are you following?**
+
+- **Legendary Monuments:** the item for this pedestal is the Rainbow Feather.
+- **Myths & Legends:** the Rainbow Wing and Clear Bell are keys for that addon's wild Ho-Oh spawn rules.
+- **CobbleSafari:** its Bell Tower is a separate Ho-Oh boss encounter.
+
 Once you have this feather, go to the [Bell Tower](https://wiki.cobblemon-realms.com/mods-guides/legendary_monuments/overworld_world#bell-tower), complete the path to the top, then use the `Rainbow Feather` on the [Ho-Oh Pedestal](https://wiki.cobblemon-realms.com/mods-guides/legendary_monuments/pedestals).
 
 A **level 60 Ho-Oh will then appear**, with a **2% chance of being shiny**.

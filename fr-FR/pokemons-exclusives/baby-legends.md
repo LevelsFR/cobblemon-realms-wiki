@@ -160,7 +160,7 @@
 | 🧬 Talent       | Torrent                                                                                                              |
 | 📊 Stats        | Attaquant spécial bulky                                                                                              |
 
-💡 Delcalf évolue en Kyogre au **niveau 60** pendant un orage.
+💡 Delcalf évolue en Kyogre au **niveau 60** ou plus lorsqu’il **gagne un niveau pendant un orage**.
 
 ![Delcalf](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/Delcalf.png) ![Delcalf Shiny](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/Delcalf_shiny.png)
 
