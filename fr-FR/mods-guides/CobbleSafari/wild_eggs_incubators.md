@@ -29,7 +29,7 @@ Reposez-le pour reprendre l’incubation.
 
 ## 🧬 Compatibilité Cobbreeding
 
-Les œufs Cobbreeding sont compatibles avec l’incubateur :
+Les œufs [Cobbreeding](../../breeding/README.md) sont compatibles avec l’incubateur :
 
 - ⏱️ Temps d’éclosion réduit de **33%**
 - 🎯 Choix de la Poké Ball à la récupération

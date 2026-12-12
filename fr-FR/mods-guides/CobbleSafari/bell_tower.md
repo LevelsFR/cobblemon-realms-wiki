@@ -52,7 +52,7 @@ Ho-Oh utilise des attaques de **Feu et de Vol**, ainsi que des mécaniques de sa
 Le correctif **0.4.1** répare également la distribution des récompenses des Lost Items de la tour. Leur obtention n'est pas garantie à chaque visite.
 
 ## 🧭 Voir aussi
-[Combats de boss](fight_boss.md) · [Objectifs dimensionnels](dimensional_objectives.md) · [Portails de Hoopa](hoopa_portals.md).
+[Combats de boss](fight_boss.md) · [Objectifs dimensionnels](dimensional_objectives.md) · [Portails de Hoopa](hoopa_portals.md) · [Blocs et décorations de CobbleSafari](blocs_utiles.md).
 
 {% hint style="warning" %}
 **Cobblemon Realms :** les rencontres, récompenses et durées peuvent varier selon le monde. Référez-vous aux indications affichées en jeu.

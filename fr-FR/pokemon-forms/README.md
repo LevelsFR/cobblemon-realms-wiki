@@ -36,6 +36,8 @@
 {% endhint %}
 
 
+Pour un exemple de variante rencontrée à l’état sauvage, découvrez [où trouver Tyranocif Noir](../pokemons-exclusives/black_tyranitar.md).
+
 {% hint style="warning" %}
 **Note pour le modpack :** ces mécaniques proviennent du code source de Mega Showdown. L'obtention des objets, les recettes et les fonctionnalités actives peuvent varier selon la version installée dans Cobblemon Realms et la configuration du serveur. La présence d'un objet dans le code ne garantit pas son obtention en survie.
 {% endhint %}

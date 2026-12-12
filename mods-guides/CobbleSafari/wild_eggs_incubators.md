@@ -29,7 +29,7 @@ Place it again to resume incubation.
 
 ## 🧬 Cobbreeding Compatibility
 
-Cobbreeding eggs are compatible with the incubator:
+[Cobbreeding](../../breeding/README.md) eggs are compatible with the incubator:
 
 - ⏱️ Hatching time reduced by **33%**
 - 🎯 Choice of Poké Ball upon retrieval
