@@ -10,22 +10,13 @@ The <strong>Dreamcatcher</strong> is an item placed near a bed that grants the <
 
 ## 🧭 Main Function
 
-The Dream Catcher must be placed on a roof, near a bed.
-
-When a player sleeps nearby, they receive the following effect:
-
-- 🌙 **Lucid Dream**
+Hang the Dream Catcher **under a solid block**, near your bed. It grants the **Lucid Dream** effect to players nearby. Check that the effect is active before you sleep.
 
 ---
 
 ## ✨ Lucid Dreaming Effect
 
-While the effect is active, each night of sleep may grant:
-
-- 🌑 10% chance to obtain a **Nightmare Essence**
-- 🌕 10% chance to obtain a **Lunar Feather**
-
-⚠️ These two items cannot be obtained during the same night.
+The reward is checked when you wake up after sleeping for at least **100 game ticks**, provided you still have **Lucid Dream**. In the shipped Realms 6.3 settings, the first roll gives a **10%** chance of a **Lunar Feather**. If it fails, a second roll gives a **10%** chance of **Nightmare Essence**, or **9% per eligible wake-up** overall. You can receive at most one of the two items.
 
 ---
 
@@ -42,9 +33,9 @@ The Dream Catcher can be obtained in two ways:
 
 ## 🛠️ Placement
 
-- 📍 Must be placed on a roof
-- 🛏️ Must be near a bed
-- 🌙 Only works while the player is sleeping
+- 📍 Attach it to the underside of a solid block.
+- 🛏️ If you do not see **Lucid Dream** by the bed, move the Dream Catcher closer.
+- 🌙 Keep the effect active through wake-up to qualify for the reward.
 
 ---
 

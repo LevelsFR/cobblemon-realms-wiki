@@ -163,7 +163,7 @@ The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemo
 | 🧬 Ability | Torrent |
 | 📊 Stats | Bulky Special Attacker |
 
-💡 Delcalf evolves into Kyogre at **level 60** during a thunderstorm.
+💡 Delcalf evolves into Kyogre at **level 60** or above when it **levels up during a thunderstorm**.
 
 ![Delcalf](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/Delcalf.png) ![Delcalf Shiny](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/Delcalf_shiny.png)
 

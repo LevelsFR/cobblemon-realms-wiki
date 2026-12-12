@@ -7,7 +7,7 @@ Understand how Cobbreeding is configured in <strong>Cobblemon Realms</strong>. T
 {% endhint %}
 
 {% hint style="warning" %}
-**Which values are these?** The values below were checked against the **`cobbreeding/main.json` file supplied with the Cobblemon Realms configuration archive**. They are a verified snapshot of those files, **not a live verification of the public server**. The exact behavior also depends on the installed mod version. Keep this distinction in mind when comparing different pack versions or private servers.
+**Which values are these?** These settings come from **`config/cobbreeding/main.json`** shipped with **Cobblebreeding 2.4.1** in Realms Full and Lite 6.3 and their matching server packs. Multiplayer uses the server’s own configuration, which may differ from the shipped files. Keep this distinction in mind when comparing different pack versions or private servers.
 {% endhint %}
 
 ---
@@ -68,12 +68,11 @@ The last four flags relate to the **optional Ditto + Ditto random-egg feature**.
 | --- | --- | --- |
 | `maxNumberOfActivatedPasturePerPlayer` | `-1` | No per-player activated Pasture limit in this file |
 | `allowHoppersToPullFromPastureBlock` | `true` | Hopper extraction of eggs is enabled |
-| `eggEncryptionEnabled` | `true` | Egg data is encrypted to prevent early inspection |
-| `customColors` | `false` | Type-based egg colors disabled in this configuration snapshot |
+| `eggEncryptionEnabled` | `false` | Encryption is disabled for eggs generated with the shipped settings |
 | `cobblemonSizeVariationsCompatEnabled` | `true` | Legacy optional compatibility flag present in this snapshot |
 
 {% hint style="warning" %}
-`customColors` and `cobblemonSizeVariationsCompatEnabled` are **version-dependent/legacy parameters**. Their presence in an older configuration does not prove that newer Cobbreeding builds still use them.
+`customColors` is absent from the shipped file. `cobblemonSizeVariationsCompatEnabled` is present, but that alone does not establish how the compatibility behaves in game.
 {% endhint %}
 
 ### 🧬 Inherited Species Features
@@ -98,7 +97,7 @@ The available feature names can evolve between releases. They control which spec
 - A **configurable chance for an egg to hatch into an Alpha Pokémon**.
 - An option to **enable Alpha inheritance** from parents.
 
-Those options are part of the newer mod release, **not fields verified in the supplied configuration snapshot**. Do not assume they are enabled on the public server.
+The 6.3 configuration sets `alphaChances` to `0.05` and `inheritAlpha` to `false`. Alpha inheritance from parents is disabled in the shipped settings. These are configuration values for the distributed packs.
 
 {% hint style="info" %}
 **Version compatibility:** Cobbreeding 2.4.1 is published for **Cobblemon 1.8.2 or later** in the applicable Minecraft 1.21.1 branch. Always use the Cobbreeding version bundled with your installed modpack release, rather than upgrading a single dependency without checking compatibility.
