@@ -32,7 +32,7 @@
 | **Machine** | Use a Zygarde Cube with the Reassembly Unit |
 
 {% hint style="info" %}
-**Separate categories:** [Pokémon Exclusives](../pokemons-exclusives/baby-legends.md) covers modpack-specific species and variants, while Pokémon Cosmetics covers appearance-only differences. This section focuses on transformations with a gameplay mechanic.
+**Separate categories:** [Pokémon Exclusives](../pokemons-exclusives/baby-legends.md) covers modpack-specific species and variants, while Pokémon Cosmetics covers appearance-only differences. This section focuses on transformations with a gameplay mechanic. For Delcalf’s evolution, see [its section in Baby Legends](/pokemons-exclusives/baby-legends#delcalf).
 {% endhint %}
 
 

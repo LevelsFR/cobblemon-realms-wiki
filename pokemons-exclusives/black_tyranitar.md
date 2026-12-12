@@ -1,5 +1,7 @@
 # 🦖 Black Tyranitar
 
+In Cobblemon Realms, Black Tyranitar is an ultra rare encounter in naturally generated Overworld villages. See Location below for the eligible village types and spawn levels.
+
 ## 🦖 Black Tyranitar
 
 ### 🧾 General Information

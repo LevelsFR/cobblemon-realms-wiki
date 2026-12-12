@@ -16,7 +16,7 @@ CobbleSafari enhances the Cobblemon Realms experience with new dimensions, mecha
 
 ## 📚 Available Guides
 
-Find all CobbleSafari features in the following pages:
+Start with [how to reach the Safari Dimension](/mods-guides/CobbleSafari/safari_dimension) and the [Safari Pokémon list](/mods-guides/CobbleSafari/wild_pokemon_safari). The guides to Ultra Space, Hyperspace Lumiose, and the Bell Tower are below.
 
 * [🦁 CobbleSafari](cobblesafari.md)
   * [🎡 Safari Dimension](safari_dimension.md)

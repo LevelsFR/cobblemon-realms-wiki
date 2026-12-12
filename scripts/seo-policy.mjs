@@ -85,6 +85,54 @@ export function seoMetadataOverride(sourcePath, heading, language) {
         };
   }
 
+  if (relative === 'mods-guides/CobbleSafari/cobblesafari.md') {
+    return isFrench
+      ? {
+          title: 'Guide CobbleSafari : Safari et Ultra-Espace',
+          description: 'Découvrez comment accéder à la Dimension Safari, quels Pokémon y trouver et où consulter les guides de l’Ultra-Espace dans Cobblemon Realms.'
+        }
+      : {
+          title: 'CobbleSafari Guide: Safari and Ultra Space',
+          description: 'Find how to reach the Safari Dimension, which Pokémon appear there, and where to find the Ultra Space guides for Cobblemon Realms.'
+        };
+  }
+
+  if (relative === 'mods-guides/legendary_monuments/dream_string.md') {
+    return isFrench
+      ? {
+          title: 'Comment obtenir le Fil du Rêve',
+          description: 'Obtenez le Fil du Rêve en combattant des Pokémon la nuit dans Cobblemon Realms, puis utilisez-le pour fabriquer un Attrape-Rêves.'
+        }
+      : {
+          title: 'How to Get Dream String',
+          description: 'Learn how to get Dream String from nighttime Pokémon battles and use it to craft a Dream Catcher in Cobblemon Realms.'
+        };
+  }
+
+  if (relative === 'pokemons-guides/cobbleworkers-guide.md') {
+    return isFrench
+      ? {
+          title: 'Guide CobbleWorkers : métiers des Pokémon',
+          description: 'Consultez les métiers de CobbleWorkers dans Cobblemon Realms, les Pokémon qui peuvent les exercer et les réglages de leur zone de travail.'
+        }
+      : {
+          title: 'CobbleWorkers Guide: Pokémon Jobs',
+          description: 'Find which Pokémon can do each CobbleWorkers job in Cobblemon Realms and how the work radius and cooldowns are configured.'
+        };
+  }
+
+  if (relative === 'pokemons-exclusives/black_tyranitar.md') {
+    return isFrench
+      ? {
+          title: 'Où trouver Tyranocif Noir',
+          description: 'Trouvez Tyranocif Noir dans Cobblemon Realms. Le guide indique les villages concernés, ses niveaux d’apparition et ses talents.'
+        }
+      : {
+          title: 'Where to Find Black Tyranitar',
+          description: 'Find Black Tyranitar in Cobblemon Realms, with the village spawn locations, encounter levels, and abilities of this rare form.'
+        };
+  }
+
   if (relative === 'pokemons-guides/levelcap-and-trainers.md') {
     return isFrench
       ? {

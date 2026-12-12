@@ -9,7 +9,7 @@ CobbleWorkers allows you to assign specific tasks to your Pokémon in order to a
 {% endhint %}
 
 <p align="center">
-This page details the different available jobs and the Pokémon capable of performing them.
+This guide covers the worker roles in Cobblemon Realms, which Pokémon can fill them, and the settings that control their work radius.
 </p>
 
 ---

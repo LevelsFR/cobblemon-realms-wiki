@@ -2,7 +2,7 @@
 
 {% hint style="info" %}
 <p align="center">
-Le <strong>Fil du Rêve</strong> est un matériau utilisé pour fabriquer l'<strong>Attrape-Rêves</strong> et peut remplacer la ficelle classique dans les recettes de craft.
+Dans Cobblemon Realms, le <strong>Fil du Rêve</strong> se récupère en combattant des Pokémon la nuit. Il sert à fabriquer l’<a href="/fr-FR/mods-guides/legendary_monuments/dream_catcher">Attrape-Rêves</a> et peut aussi remplacer la ficelle classique dans les recettes.
 </p>
 {% endhint %}
 

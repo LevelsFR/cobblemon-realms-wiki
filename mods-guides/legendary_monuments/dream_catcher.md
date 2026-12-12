@@ -33,7 +33,7 @@ While the effect is active, each night of sleep may grant:
 
 The Dream Catcher can be obtained in two ways:
 
-- 🧵 Crafted with **9 Dream Threads**
+- 🧵 Crafted with **9 [Dream Threads](/mods-guides/legendary_monuments/dream_string)**
 - 💼 Purchased from the **Entrepreneur Villager**
 
 ![Dream Catcher crafting recipe](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Craft-recettes/craft_legendary_monuments/dream_catcher.png)
