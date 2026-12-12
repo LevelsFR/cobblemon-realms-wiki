@@ -388,6 +388,9 @@ Ne vous limitez pas à la surface :
 | 📖 [Tags de biome](pokemons-guides/biome-tags-reference.md) | Comprendre les catégories de biomes |
 | ☁️ [Guide de l'Aether](mods-guides/worlds_and_dimensions/aether.md) | Explorer les apparitions de l'Aether |
 | 🌑 [Guide de The Otherside](mods-guides/worlds_and_dimensions/deeper_and_darker.md) | Explorer les apparitions de The Otherside |
+| [Rustling Spots](mods-guides/rustling_spots.md) | Repérer les rencontres dans les herbes qui bougent |
+| [Optimisation des apparitions](pokemons-guides/wild-boost-mechanics.md) | Comprendre les séries de captures et de K.O. |
+| [Formes Pokémon](pokemon-forms/README.md) | Changer la forme d’un Pokémon déjà obtenu |
 
 ---
 

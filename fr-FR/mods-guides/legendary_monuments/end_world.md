@@ -20,7 +20,7 @@ Structure permettant d'obtenir <strong>Hoopa</strong>.
 - Grand labyrinthe principal
 - Deux labyrinthes secondaires
 - Combat contre une illusion de **Hoopa Déchaîné chromatique**
-- Quiz sur l'univers de [Hoopa](../../pokemons-guides/gen-list2/gen_6.md#hoopa)
+- Quiz sur l'univers de Hoopa
 - Récompense finale permettant d'invoquer [Hoopa](../../pokemons-guides/gen-list2/gen_6.md#hoopa)
 
 ### 🌍 Génération

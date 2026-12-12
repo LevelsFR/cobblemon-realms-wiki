@@ -3,6 +3,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { marked } from 'marked';
 import { isNonIndexableMarkdown } from './seo-policy.mjs';
+import { normalizeMarkdownHref } from './canonical-article-links.mjs';
 
 const root = process.cwd();
 const out = path.join(root, 'dist');
@@ -70,24 +71,13 @@ function replaceEmojiShortcodes(value = '') {
   return value.replace(/:([a-z0-9_+-]+):/gi, (match, name) => emojiShortcodes.get(name.toLowerCase()) || match);
 }
 
-function normalizeHref(href, sourceDir) {
-  if (/^(https?:|mailto:|#|\/\/)/i.test(href)) return href;
-  const [target, hash = ''] = href.split('#');
-  if (!target) return href;
-  const resolved = path.posix.normalize(target.startsWith('/') ? target : path.posix.join(sourceDir, target));
-  const converted = /\.md$/i.test(resolved)
-    ? resolved.replace(/README\.md$/i, 'index.html').replace(/\.md$/i, '.html')
-    : resolved;
-  return `${converted.startsWith('/') ? converted : `/${converted}`}${hash ? `#${hash}` : ''}`;
-}
-
 marked.use({
   gfm: true,
   renderer: {
     link({ href, title, tokens }) {
       const text = this.parser.parseInline(tokens);
       const current = this.options.sourceDir || '';
-      const normalized = normalizeHref(href, current);
+      const normalized = normalizeMarkdownHref(href, current);
       return `<a href="${escapeHtml(normalized)}"${title ? ` title="${escapeHtml(title)}"` : ''}>${text}</a>`;
     }
   }
@@ -103,8 +93,8 @@ function renderGitBookMarkdown(source, sourceDir) {
   );
 
   // Raw HTML links bypass marked's Markdown link renderer, so convert local .md routes too.
-  text = text.replace(/(<a\b[^>]*\bhref=["'])([^"']+\.md(?:#[^"']*)?)(["'])/gi,
-    (_, prefix, href, quote) => `${prefix}${normalizeHref(href, sourceDir)}${quote}`);
+  text = text.replace(/(<a\b[^>]*\bhref=["'])([^"']+\.md(?:[?#][^"']*)?)(["'])/gi,
+    (_, prefix, href, quote) => `${prefix}${normalizeMarkdownHref(href, sourceDir)}${quote}`);
 
   const storeBlock = (html) => {
     const token = `@@GITBOOK_BLOCK_${blocks.length}@@`;

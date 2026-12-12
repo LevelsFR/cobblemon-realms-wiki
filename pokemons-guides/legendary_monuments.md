@@ -11,6 +11,7 @@
 * [🏝️ Generation 7 - Alola](gen-list2/gen_7.md)
 * [👑 Generation 8 - Galar/Hisui](gen-list2/gen_8.md)
 * [🎓 Generation 9 - Paldea/Kitakami](gen-list2/gen_9.md)
+* [Legendary Monuments structures by dimension](../mods-guides/legendary_monuments/all_world.md)
 
 {% hint style="success" %}
 ## 📥 Contact Us

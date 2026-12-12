@@ -37,6 +37,10 @@ L'édition **Full** conserve une expérience survie et construction plus complè
 | Apparitions Pokémon | [Pokémon et apparitions](pokemon-and-spawns.md) |
 | Recherche d'apparitions | [Explorateur des spawns](spawn-explorer.md) |
 | Élevage et pâturages | [Cobbreeding](breeding/README.md) |
+| Rejoindre un monde multijoueur | [Serveurs multijoueurs](multiplayer-servers.md) |
+| Postes de travail et métiers des Pokémon | [CobbleWorkers](pokemons-guides/cobbleworkers-guide.md) |
+| Choisir une monture | [Système de montures](pokemons-guides/riding-system.md) |
+| Guides des mods installés | [Guides des mods](mods-guides/README.md) |
 | En cas de problème | [FAQ](faq.md) et [Signaler un problème](report-a-bug.md) |
 
 {% hint style="warning" %}

@@ -1,3 +1,4 @@
+import { articlePathMap, rewriteArticleLinks } from './canonical-article-links.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -507,6 +508,7 @@ const builtAt = new Date().toISOString();
 const htmlFiles = walk(out).filter((file) => file.endsWith('.html'));
 const htmlPaths = new Set(htmlFiles.map((file) => path.relative(out, file).split(path.sep).join('/')));
 const indexableHtmlPaths = new Set([...htmlPaths].filter((relative) => !isNonIndexableMarkdown(markdownSourceForHtml(relative))));
+const articleAliases = articlePathMap([...indexableHtmlPaths].filter((file) => file !== '404.html'), canonicalPath);
 const sitemapEntries = [];
 const pageUpdates = [];
 const auditPages = [];
@@ -549,6 +551,8 @@ for (const file of htmlFiles) {
   const seoOverride = seoMetadataOverride(sourcePath, sourceTitle, language);
   const seoTitle = seoOverride?.title || sourceTitle;
   const description = seoOverride?.description || descriptionForPage(html, pagePath, language, descriptionParagraphFrequency);
+
+  if (sourcePath && !nonIndexable) html = rewriteArticleLinks(html, pagePath, siteOrigin, articleAliases);
 
   if (sourcePath) {
     html = replaceArticleDate(html, updatedDate, language);

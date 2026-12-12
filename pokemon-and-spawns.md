@@ -388,6 +388,9 @@ Don't limit yourself to the surface:
 | 📖 [Biome Tags](pokemons-guides/biome-tags-reference.md) | Understand biome categories |
 | ☁️ [Aether Guide](mods-guides/worlds_and_dimensions/aether.md) | Explore Aether spawns |
 | 🌑 [The Otherside Guide](mods-guides/worlds_and_dimensions/deeper_and_darker.md) | Explore The Otherside spawns |
+| [Rustling Spots](mods-guides/rustling_spots.md) | Investigate encounters in rustling grass |
+| [Spawn improvements](pokemons-guides/wild-boost-mechanics.md) | Understand capture and knockout streaks |
+| [Pokémon Forms](pokemon-forms/README.md) | Check how to change the form of a Pokémon you already have |
 
 ---
 

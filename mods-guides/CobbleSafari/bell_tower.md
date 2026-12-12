@@ -52,7 +52,7 @@ Ho-Oh attacks with **Fire, Flying and jumping mechanics**. Stay mobile and watch
 The 0.4.1 update also fixes the distribution of **Bell Tower Lost Item loot**. Do not assume that either item is guaranteed after a single run.
 
 ## 🧭 More Help
-[Boss Battles](fight_boss.md) · [Dimensional Objectives](dimensional_objectives.md) · [Hoopa Portals](hoopa_portals.md).
+[Boss Battles](fight_boss.md) · [Dimensional Objectives](dimensional_objectives.md) · [Hoopa Portals](hoopa_portals.md) · [CobbleSafari blocks and decorations](blocs_utiles.md).
 
 {% hint style="warning" %}
 **Cobblemon Realms:** some encounters, rewards and timers may differ from the base mod. Follow the information shown in game.

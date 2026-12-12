@@ -20,7 +20,7 @@ Structure used to obtain <strong>Hoopa</strong>.
 - Large main maze
 - Two secondary mazes
 - Battle against a **Shiny Hoopa Unbound** illusion
-- Quiz about the world of [Hoopa](../../pokemons-guides/gen-list2/gen_6.md#hoopa)
+- Quiz about the world of Hoopa
 - Final reward allowing you to summon [Hoopa](../../pokemons-guides/gen-list2/gen_6.md#hoopa)
 
 ### 🌍 Generation

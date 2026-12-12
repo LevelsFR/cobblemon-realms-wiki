@@ -37,6 +37,10 @@
 | Pokémon encounters | [Pokémon and Spawns](pokemon-and-spawns.md) |
 | New spawn search tool | [Spawn Explorer](spawn-explorer.md) |
 | Breeding and Pastures | [Cobbreeding](breeding/README.md) |
+| Joining a multiplayer world | [Multiplayer servers](multiplayer-servers.md) |
+| Workstations and Pokémon jobs | [CobbleWorkers](pokemons-guides/cobbleworkers-guide.md) |
+| Choosing a mount | [Riding System](pokemons-guides/riding-system.md) |
+| Guides to installed mods | [Mod Guides](mods-guides/README.md) |
 | When something goes wrong | [FAQ](faq.md) and [Report a Bug](report-a-bug.md) |
 
 {% hint style="warning" %}

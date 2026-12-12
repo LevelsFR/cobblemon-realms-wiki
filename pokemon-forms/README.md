@@ -36,6 +36,8 @@
 {% endhint %}
 
 
+For an example of a variant you encounter in the wild, see [where to find Black Tyranitar](../pokemons-exclusives/black_tyranitar.md).
+
 {% hint style="warning" %}
 **Modpack note:** These mechanics are documented from Mega Showdown's upstream source. Item acquisition, recipes and enabled features may differ with the installed Cobblemon Realms version or server configuration. An upstream item existing does not prove it is obtainable in survival here.
 {% endhint %}

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import { verifyCanonicalArticleLinks } from './test-canonical-article-links.mjs';
 
 const root = process.cwd();
 const dist = path.join(root, 'dist');
@@ -152,6 +153,7 @@ const indexablePages = allHtmlFiles
   .filter((file) => file !== '404.html')
   .map((file) => ({ file, html: read(file) }))
   .filter(({ html }) => !/<meta name="robots" content="noindex,follow">/.test(html));
+verifyCanonicalArticleLinks(indexablePages.map(({ file }) => file), read, canonicalForFile, origin);
 const headingCleanupPages = new Set([
   'fr-FR/mods-guides/worlds_and_dimensions/aether.html',
   'fr-FR/mods-guides/worlds_and_dimensions/deeper_and_darker.html',
