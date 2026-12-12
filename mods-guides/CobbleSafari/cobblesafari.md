@@ -18,6 +18,12 @@ CobbleSafari enhances the Cobblemon Realms experience with new dimensions, mecha
 
 Start with [how to reach the Safari Dimension](/mods-guides/CobbleSafari/safari_dimension) and the [Safari Pokémon list](/mods-guides/CobbleSafari/wild_pokemon_safari). The guides to Ultra Space, Hyperspace Lumiose, and the Bell Tower are below.
 
+**Your first Safari visit in Realms 6.3**
+
+1. On Spawn Island, look for the **REALMS SAFARI** sign and use the Safari Teleporter. Read the destination and fee shown before confirming. The shipped Full and Lite settings use **Safari Tickets** when a fee is due.
+2. Start with one target from the Pokémon list. Look for its Safari biome and use Safari Balls. The destination guide explains the capture rules.
+3. Watch the timer shown in game and look for the Safari exit drone when you are ready to leave. Servers can change the entry rules and timers.
+
 * [🦁 CobbleSafari](cobblesafari.md)
   * [🎡 Safari Dimension](safari_dimension.md)
     * [🐾 Safari Pokémon](wild_pokemon_safari.md)

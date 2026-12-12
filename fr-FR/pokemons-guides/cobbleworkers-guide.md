@@ -16,25 +16,15 @@ Ce guide décrit les métiers disponibles dans Cobblemon Realms, les Pokémon qu
 
 ## ⚙️ Fonctionnement
 
-- Placez vos Pokémon en tant que **CobbleWorkers**
-- Chaque Pokémon dispose d’un ou plusieurs rôles selon son profil
-- Les tâches sont exécutées automatiquement dans un rayon défini (`cobbleworkers.json`)
-- Certains rôles incluent des temps de recharge (eau, lave, etc.)
+**Première tâche : remplir un chaudron.** Placez un chaudron vide près d’un **bloc de pâturage**, puis laissez un Pokémon de type Eau se promener depuis ce pâturage. Avec la tâche de production d’eau fournie, un Pokémon éligible prend la tâche automatiquement et remplit le chaudron. Aucun métier n’est à attribuer dans un menu distinct.
+
+Full et Lite 6.3 livrent un rayon de recherche de **8 blocs à l’horizontale** et de **5 à la verticale** dans `cobbleworkers.json` dans le dossier `config/cobbleworkers/`. Si le Pokémon reste inactif, vérifiez que le chaudron est vide, assez proche et accessible, et que le Pokémon se promène dans le pâturage. S’il vient de remplir un autre chaudron, tenez compte du **délai de 90 secondes par Pokémon**. L’administration d’un serveur peut remplacer les tâches et modifier les réglages.
 
 ---
 
 ## 🧬 Configuration personnalisée
 
-Par défaut, la majorité des rôles étaient attribués à **Pikachu**, avec quelques exceptions comme :
-
-- **Apitrini** pour le miel
-- **Leveinard** pour les soins
-
-{% hint style="info" %}
-<p align="center">
-Cobblemon Realms utilise une configuration personnalisée afin d'attribuer des rôles plus cohérents avec le <strong>type</strong>, les <strong>capacités</strong> ou le <strong>lore</strong> des Pokémon. Cette approche permet à davantage d'espèces d'avoir une utilité unique au sein de votre base.
-</p>
-{% endhint %}
+Dans CobbleWorkers 2.0.7, les définitions de tâches déterminent quels Pokémon sont éligibles, selon leur type, leur espèce, leur talent ou leurs capacités. Les archives contiennent aussi un ancien fichier `config/cobbleworkers.json` avec des listes d’espèces. Les conditions ci-dessous sont celles des tâches fournies dans le JAR 2.0.7. Un datapack serveur peut fournir d’autres définitions.
 
 ---
 
@@ -59,15 +49,14 @@ Cobblemon Realms utilise une configuration personnalisée afin d'attribuer des r
 - **Brassage (Dragon)** : Minidraco, Coupenotte, Griknot  
 
 ### 📦 Collecte
-- **Miel** : Apitrini, Apireine, Teddiursa, Pikachu  
-- **Pêche (Eau)** : Magicarpe, Barpau, Rémoraid  
-- **Pick Up** : tout Pokémon avec le talent **Pick Up**  
-- **Dive Loot** : tout Pokémon connaissant **Dive**  
-- **Ramassage (Psychique)** : Abra, Tarsal, Mentali  
+- **Miel** : Apitrini ou Apireine
+- **Pêche** : un Pokémon de type Eau dans l’eau
+- **Butin de Ramassage** : un Pokémon doté du talent **Ramassage**
+- **Butin de Plongée** : un Pokémon dans l’eau qui connaît **Plongée**
+- **Collecte des objets au sol** : un Pokémon de type Psy
 
 ### 🛠️ Support
-- **Soins** : Ptiravi, Leveinard, Leuphorie, Nanméouïe, Pikachu  
-  → Soignent les joueurs proches via des capacités de soin (Vœu, Soin, etc.)
+- **Soins** : un Pokémon qui connaît une capacité prise en charge, comme **Vœu**, **Soin** ou **Fontaine de Vie**, peut soigner les joueurs proches.
 - **Extinction (Eau)** : Carapuce, Tiplouf, Moustillon  
 
 ---
@@ -77,8 +66,8 @@ Cobblemon Realms utilise une configuration personnalisée afin d'attribuer des r
 {% hint style="success" %}
 ### ✅ Conseils pratique :
 
-- Configurez les Workers via `cobbleworkers.json`
-- Associez les Pokémon à leur environnement (type → logique de base)
+- Pour administrer un serveur, réglez la recherche dans `cobbleworkers.json` dans le dossier `config/cobbleworkers/` et définissez l’éligibilité des tâches dans un datapack.
+- Choisissez un Pokémon qui répond aux conditions de la tâche souhaitée.
 - Spécialisez les rôles pour gagner en efficacité
 - Placez des soigneurs dans les zones fréquentées
 </p>

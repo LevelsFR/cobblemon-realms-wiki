@@ -10,7 +10,8 @@
 1. Explorez [Hyperspace Lumiose](hyperspace_lumiose.md) et ramassez les ingrédients disponibles.
 2. Trouvez un **Cooking Pot** et ouvrez son interface.
 3. Choisissez les ingrédients et préparez votre donut.
-4. Examinez son infobulle pour consulter la **saveur, le palier et les effets**.
+4. Examinez l’infobulle pour connaître la **saveur, le palier et les effets**. Pour une chasse, cherchez un bonus de rencontre ou de capture. Pour une sortie axée sur les récompenses, cherchez un bonus de butin.
+5. Mangez le donut aromatisé quand vous êtes prêt à profiter de ses bonus. Dans CobbleSafari 0.4.1, un nouveau donut aromatisé retire les effets du précédent avant d’appliquer les siens.
 
 {% hint style="info" %}
 Le code définit plusieurs pouvoirs et niveaux de bonus. Le résultat final dépend de la génération et des ingrédients. Aucune recette exacte ou quantité d'ingrédients n'est inventée dans ce guide.

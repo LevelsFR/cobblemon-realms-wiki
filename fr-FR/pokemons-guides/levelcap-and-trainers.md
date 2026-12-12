@@ -349,6 +349,12 @@ Plusieurs systèmes en jeu permettent de suivre votre Gym World Tour :
 
 Il n'est plus nécessaire de choisir entre plusieurs séries de dresseurs. Le World Tour définit directement votre prochain Défi d'Arène officiel.
 
+**Si la progression bloque dans Realms 6.3**
+
+- **Le niveau reste bloqué à 15 ou vous cherchez le prochain Badge ?** Vérifiez la Badge Box et vos Avancements, puis utilisez une porte de la Ligue pour rejoindre le prochain défi disponible. Si l’entrée refuse votre équipe, prenez des Pokémon qui respectent le plafond affiché pour ce défi.
+- **Le Champion est absent ou le combat ne démarre pas ?** Si vous êtes dans l’arène, quittez-la avec `/arena_leave`, puis essayez de passer à nouveau par le Hall de la Ligue. Cette commande permet de sortir de l’arène. Elle ne répare pas la progression.
+- **Toujours aucun Badge ou changement de plafond après une victoire ?** Vérifiez si la victoire apparaît dans votre progression. Si le problème persiste, indiquez à l’équipe du serveur le Champion, le serveur, la version du pack et le message exact affiché. La récupération des arènes et la vérification des données de progression relèvent de l’équipe.
+
 ---
 
 ## 🚧 Fin actuelle du World Tour
