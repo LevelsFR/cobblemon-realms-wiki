@@ -10,7 +10,8 @@
 1. Explore [Hyperspace Lumiose](hyperspace_lumiose.md) and collect cooking ingredients.
 2. Find a **Cooking Pot** and open its interface.
 3. Choose ingredients and prepare a donut.
-4. Check the generated donut's tooltip for its **flavor, tier and powers** before using it.
+4. Check the generated donut’s tooltip for its **flavor, tier and powers**. For a Pokémon hunt, look for a listed encounter or capture power. For a reward run, look for a loot power.
+5. Eat the flavored donut when you are ready to use those powers. In CobbleSafari 0.4.1, a new flavored donut clears the previous donut power effects before applying its own.
 
 {% hint style="info" %}
 The source defines several donut powers and levels. The final result depends on its ingredients and generation logic. This guide intentionally does **not** invent exact recipes or ingredient counts.

@@ -236,6 +236,12 @@ Pour obtenir **Ho-Oh**, vous devez d'abord invoquer [Raikou](https://wiki.cobble
 
 En combinant ces trois plumes sur une table de fabrication, vous obtenez une `Plume Arc-en-ciel`.
 
+**Quel parcours de Ho-Oh suivez-vous ?**
+
+- **Legendary Monuments :** l’objet demandé par ce piédestal est la Plume Arc-en-ciel.
+- **Myths & Legends :** l’Arcenci’Aile et le Glas Transparent sont des objets clés des règles d’apparition de Ho-Oh sauvage de cet addon.
+- **CobbleSafari :** sa Tour Carillon propose un combat de boss distinct contre Ho-Oh.
+
 Une fois cette plume en votre possession, rendez-vous à la [Tour Carillon](https://wiki.cobblemon-realms.com/fr-FR/mods-guides/legendary_monuments/overworld_world#tour-carillon), terminez le parcours jusqu'au sommet, puis utilisez la `Plume Arc-en-ciel` sur le [Piédestal de Ho-Oh](https://wiki.cobblemon-realms.com/fr-FR/mods-guides/legendary_monuments/pedestals).
 
 Un **Ho-Oh niveau 60 apparaîtra** alors, avec **2 % de chances d'être chromatique**.

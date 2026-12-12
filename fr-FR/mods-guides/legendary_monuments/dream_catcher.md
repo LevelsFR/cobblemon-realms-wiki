@@ -10,22 +10,13 @@ L'<strong>Attrape-Rêves</strong> est un objet placé près du lit permettant de
 
 ## 🧭 Fonction principale
 
-L’Attrape-Rêves doit être placé sur un toit, à proximité d’un lit.
-
-Lorsqu’un joueur dort à proximité, il obtient l’effet :
-
-- 🌙 **Rêve Lucide**
+Suspendez l’Attrape-Rêves **sous un bloc solide**, à proximité de votre lit. Il confère l’effet **Rêve Lucide** aux joueurs proches. Vérifiez que l’effet est actif avant de vous coucher.
 
 ---
 
 ## ✨ Effet de Rêve Lucide
 
-Pendant que l’effet est actif, chaque nuit de sommeil peut donner :
-
-- 🌑 10% de chance d’obtenir une **Essence du Cauchemar**
-- 🌕 10% de chance d’obtenir une **Plume Lunaire**
-
-⚠️ Ces deux objets ne peuvent pas être obtenus la même nuit.
+Le tirage a lieu au réveil si vous avez dormi au moins **100 ticks de jeu** et que **Rêve Lucide** est encore actif. Avec les réglages livrés dans Realms 6.3, le premier tirage donne **10 %** de chance d’obtenir une **Plume Lunaire**. S’il échoue, un second donne **10 %** de chance d’obtenir une **Essence du Cauchemar**, soit **9 % par réveil éligible** au total. Vous pouvez obtenir au plus un des deux objets.
 
 ---
 
@@ -42,9 +33,9 @@ L’Attrape-Rêves peut être obtenu de deux façons :
 
 ## 🛠️ Placement
 
-- 📍 À placer sur un toit
-- 🛏️ Doit être proche d’un lit
-- 🌙 Fonctionne uniquement lors du sommeil du joueur
+- 📍 Fixez-le sous un bloc solide.
+- 🛏️ Si **Rêve Lucide** n’apparaît pas près du lit, rapprochez l’Attrape-Rêves.
+- 🌙 Gardez l’effet jusqu’au réveil pour être éligible au tirage.
 
 ---
 

@@ -7,7 +7,7 @@ Comprenez le fonctionnement des réglages de <strong>Cobbreeding dans Cobblemon 
 {% endhint %}
 
 {% hint style="warning" %}
-**À quelles valeurs se fier ?** Les paramètres ci-dessous ont été vérifiés dans le fichier **`cobbreeding/main.json` de l'archive de configuration Cobblemon Realms fournie**. Ils décrivent cet état précis des fichiers, **pas une lecture en direct du serveur public**. Le comportement exact dépend également de la version du mod installée.
+**À quelles valeurs se fier ?** Ces paramètres proviennent de **`config/cobbreeding/main.json`**, fourni avec **Cobbreeding 2.4.1** dans Realms Full et Lite 6.3 et dans leurs packs serveur. En multijoueur, la configuration du serveur s’applique et peut différer des fichiers livrés.
 {% endhint %}
 
 ---
@@ -68,12 +68,11 @@ Les quatre derniers paramètres concernent **uniquement la mécanique optionnell
 | --- | --- | --- |
 | `maxNumberOfActivatedPasturePerPlayer` | `-1` | Pas de limite de pâturages actifs par joueur dans ce fichier |
 | `allowHoppersToPullFromPastureBlock` | `true` | Récupération des œufs par entonnoir autorisée |
-| `eggEncryptionEnabled` | `true` | Données des œufs chiffrées pour éviter leur inspection anticipée |
-| `customColors` | `false` | Coloration des œufs selon le type désactivée dans cet état |
+| `eggEncryptionEnabled` | `false` | Le chiffrement est désactivé pour les œufs générés avec les réglages livrés |
 | `cobblemonSizeVariationsCompatEnabled` | `true` | Ancienne option de compatibilité présente dans ce fichier |
 
 {% hint style="warning" %}
-`customColors` et `cobblemonSizeVariationsCompatEnabled` sont des **paramètres historiques ou dépendants de la version**. Leur présence dans une ancienne configuration ne prouve pas qu'ils existent toujours dans les versions récentes de Cobbreeding.
+`customColors` est absent du fichier livré. `cobblemonSizeVariationsCompatEnabled` y figure, mais sa présence ne suffit pas à établir le comportement de la compatibilité en jeu.
 {% endhint %}
 
 ### 🧬 Caractéristiques d'espèce transmissibles
@@ -98,7 +97,7 @@ La liste dépend de la version du mod. Elle définit quelles caractéristiques v
 - Une **chance configurable d'obtenir un Pokémon Alpha à l'éclosion**.
 - Une option pour **activer la transmission du statut Alpha** depuis les parents.
 
-Ces options sont documentées dans cette version du mod, mais **elles ne figurent pas dans l'archive de configuration examinée**. Ne supposez pas qu'elles sont actives sur le serveur public.
+La configuration 6.3 fixe `alphaChances` à `0.05` et `inheritAlpha` à `false`. La transmission du statut Alpha par les parents est désactivée dans les réglages livrés. Ces valeurs proviennent des packs distribués.
 
 {% hint style="info" %}
 **Compatibilité :** Cobbreeding 2.4.1 est publié pour **Cobblemon 1.8.2 ou supérieur**, sur la branche Minecraft 1.21.1 concernée. Utilisez de préférence la version intégrée à votre modpack : mettre à jour seulement Cobbreeding peut provoquer une incompatibilité.

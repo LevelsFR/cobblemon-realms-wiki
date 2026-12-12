@@ -18,6 +18,12 @@ CobbleSafari enrichit l'expérience Cobblemon Realms avec de nouvelles dimension
 
 Pour commencer, découvrez [comment accéder à la Dimension Safari](/fr-FR/mods-guides/CobbleSafari/safari_dimension) et consultez la [liste des Pokémon du Safari](/fr-FR/mods-guides/CobbleSafari/wild_pokemon_safari). Les guides de l’Ultra-Espace, d’Hyperspace Lumiose et de la Tour Carillon se trouvent ci-dessous.
 
+**Première visite du Safari dans Realms 6.3**
+
+1. Sur l’île de départ, cherchez le panneau **SAFARI REALMS** et utilisez le téléporteur. Vérifiez la destination et le coût affichés avant de confirmer. Les réglages livrés avec les éditions Full et Lite utilisent des **tickets Safari** quand l’entrée est payante.
+2. Choisissez un Pokémon dans la liste. Cherchez son biome dans le Safari et utilisez des Safari Balls. Le guide de la dimension détaille les règles de capture.
+3. Surveillez le temps affiché en jeu et cherchez le drone de sortie lorsque vous voulez partir. Les serveurs peuvent modifier les règles d’accès et les durées.
+
 * [🦁 CobbleSafari](cobblesafari.md)
   * [🎡 Dimension Safari](safari_dimension.md)
     * [🐾 Pokémon du Safari](wild_pokemon_safari.md)

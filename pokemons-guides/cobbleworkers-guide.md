@@ -16,25 +16,15 @@ This guide covers the worker roles in Cobblemon Realms, which Pokémon can fill 
 
 ## ⚙️ How It Works
 
-- Assign your Pokémon as **CobbleWorkers**
-- Each Pokémon has one or more possible roles depending on its profile
-- Tasks are automatically performed within a defined radius (`cobbleworkers.json`)
-- Some roles include cooldowns (water, lava, etc.)
+**First job: fill a cauldron.** Place an empty cauldron near a **Pasture Block**, then let a Water-type Pokémon roam from that pasture. With the bundled water-generator job, an eligible Pokémon takes the task automatically and fills the cauldron. There is no separate job to assign in a menu.
+
+Full and Lite 6.3 ship a scan radius of **8 blocks horizontally** and **5 vertically** in `cobbleworkers.json` in the `config/cobbleworkers/` folder. If the Pokémon stays idle, check that the cauldron is empty, close enough and reachable, and that the Pokémon is roaming in the pasture. If it has just filled another cauldron, allow for the job’s **90-second cooldown per Pokémon**. Server owners can override the jobs and settings.
 
 ---
 
 ## 🧬 Custom Configuration
 
-By default, most roles were originally assigned to **Pikachu**, with a few exceptions such as:
-
-- **Combee** for honey production
-- **Chansey** for healing
-
-{% hint style="info" %}
-<p align="center">
-Cobblemon Realms uses a custom configuration to assign roles that better match Pokémon <strong>types</strong>, <strong>abilities</strong>, or <strong>lore</strong>. This approach allows more species to have a unique purpose within your base.
-</p>
-{% endhint %}
+In CobbleWorkers 2.0.7, the active job definitions specify which Pokémon are eligible, for example by type, species, Ability or move. The shipped archives also contain an older `config/cobbleworkers.json` with example species lists. Use the job requirements below for the bundled 2.0.7 jobs. A server datapack can supply different job definitions.
 
 ---
 
@@ -59,15 +49,14 @@ Cobblemon Realms uses a custom configuration to assign roles that better match P
 - **Brewing (Dragon)**: Dratini, Axew, Gible  
 
 ### 📦 Gathering
-- **Honey**: Combee, Vespiquen, Teddiursa, Pikachu  
-- **Fishing (Water)**: Magikarp, Feebas, Remoraid  
-- **Pick Up**: Any Pokémon with the **Pickup** ability  
-- **Dive Loot**: Any Pokémon that knows **Dive**  
-- **Scavenging (Psychic)**: Abra, Ralts, Espeon  
+- **Honey**: Combee or Vespiquen
+- **Fishing**: a Water-type Pokémon in water
+- **Pickup loot**: a Pokémon with the **Pickup** Ability
+- **Dive loot**: a Pokémon in water that knows **Dive**
+- **Ground item gathering**: a Psychic-type Pokémon
 
 ### 🛠️ Support
-- **Healing**: Happiny, Chansey, Blissey, Audino, Pikachu  
-  → Heal nearby players using healing moves (Wish, Heal Pulse, etc.)
+- **Healing**: a Pokémon with a supported move such as **Wish**, **Recover** or **Life Dew** can heal nearby players.
 - **Fire Extinguishing (Water)**: Squirtle, Piplup, Oshawott  
 
 ---
@@ -77,8 +66,8 @@ Cobblemon Realms uses a custom configuration to assign roles that better match P
 {% hint style="success" %}
 ### ✅ Practical Tips:
 
-- Configure Workers through `cobbleworkers.json`
-- Match Pokémon to their environment (type → logical role)
+- For server owners, adjust the scan in `cobbleworkers.json` in the `config/cobbleworkers/` folder and use datapack job definitions for eligibility rules.
+- Match the Pokémon to the requirements of the task you want.
 - Specialize roles for better efficiency
 - Place healers near frequently visited areas
 </p>

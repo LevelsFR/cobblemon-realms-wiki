@@ -349,6 +349,12 @@ Your Gym World Tour can be followed through several in-game systems:
 
 There is no need to choose between multiple trainer series anymore. The World Tour itself defines your next official Gym challenge.
 
+**If you get stuck in Realms 6.3**
+
+- **Still capped at 15 or unsure which Badge is next?** Check the Badge Box and your Advancements, then use a League Door to reach the next eligible Gym. If the entrance refuses your party, bring Pokémon within the cap shown for that challenge.
+- **The Gym Leader is missing or the battle won’t start?** If you are in an arena, leave with `/arena_leave` and try entering again through the League Hall. This returns you from the arena. It does not repair progression.
+- **The badge or cap still hasn’t changed after a Gym victory?** Check whether the victory is recorded. If the issue persists, send staff the Gym Leader’s name, the server and pack version, and the exact message you saw. Arena recovery and progression checks are for staff.
+
 ---
 
 ## 🚧 Current End of the World Tour
