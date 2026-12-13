@@ -284,7 +284,7 @@ La plage d'IV correspond aux valeurs observées dans les équipes de chaque rég
 
 ## 🏅 Badges & PokeBadges
 
-Cobblemon Realms utilise **PokeBadges** pour son système de Badges d'Arène.
+Cobblemon Realms utilise **PokeBadges** pour son système de Badges d'Arène. Consultez la [fiche officielle de PokeBadges](https://modrinth.com/mod/pokebadges) pour les informations sur sa publication autonome.
 
 Le Professeur Chen vous remet une **Badge Box** au début de votre aventure. Ensuite, chaque victoire contre un Champion attribue le Badge régional correspondant via le système de progression.
 
