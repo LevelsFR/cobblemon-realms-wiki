@@ -284,7 +284,7 @@ IV ranges show the stat values found across each region's teams; EV figures are 
 
 ## 🏅 Badges & PokeBadges
 
-Cobblemon Realms uses **PokeBadges** for its Gym Badge system.
+Cobblemon Realms uses **PokeBadges** for its Gym Badge system. See the [official PokeBadges project](https://modrinth.com/mod/pokebadges) for its standalone release information.
 
 Professor Oak gives you a **Badge Box** at the beginning of your adventure. From that point onward, defeating Gym Leaders awards the corresponding regional Badge through the progression system.
 
