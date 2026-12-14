@@ -190,12 +190,14 @@
     return 'gameplay';
   }
 
+  Object.defineProperty(window, 'CR_WIKI_CLASSIFY_SEARCH_TOPIC', {
+    value: classifySearchTopic,
+    configurable: false,
+    writable: false
+  });
+
   function privacyAllowsAnalytics() {
-    if (location.hostname !== 'wiki.cobblemon-realms.com') return false;
-    if (navigator.globalPrivacyControl === true) return false;
-    if (navigator.doNotTrack === '1' || window.doNotTrack === '1') return false;
-    try { if (window.localStorage.getItem('cr-wiki-analytics-opt-out') === '1') return false; } catch {}
-    return true;
+    return typeof window.CR_WIKI_ANALYTICS_ALLOWED === 'function' && window.CR_WIKI_ANALYTICS_ALLOWED();
   }
 
   function sendAnalytics(event, detail = '') {
@@ -748,13 +750,8 @@
       }
       if (url.origin === location.origin) return;
 
-      const hostname = url.hostname.toLowerCase();
-      let destination = 'external';
-      if (hostname.includes('curseforge.com')) destination = 'curseforge';
-      else if (hostname.includes('discord.com') || hostname === 'discord.gg') destination = 'discord';
-      else if (hostname.includes('github.com')) destination = 'github';
-      else if (hostname.includes('bisecthosting.com')) destination = 'bisecthosting';
-      else if (hostname.includes('gitbook.io')) destination = 'gitbook';
+      const classifier = window.CR_WIKI_OUTBOUND_POLICY?.classifyHostname;
+      const destination = typeof classifier === 'function' ? classifier(url.hostname) : 'external';
       sendAnalytics('outbound', destination);
     }, { capture: true });
   }

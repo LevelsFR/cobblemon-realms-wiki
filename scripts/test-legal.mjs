@@ -18,6 +18,7 @@ for (const variant of variants) {
   assert.ok(home.includes('data-analytics-toggle'), 'Analytics privacy control is missing');
   assert.ok(home.includes('data-contact-reveal'), 'Collapsible contact disclosure is missing');
   assert.ok(home.includes('/assets/contact-reveal.js'), 'Contact disclosure script is missing');
+  assert.ok(home.includes('/assets/analytics-client-policy.js'), 'Analytics policy script is missing');
   assert.ok(!home.includes('@gmail.com'), 'Email must not be written into generated HTML');
   assert.ok(home.includes('/assets/legal-footer.css'), 'Legal footer stylesheet is missing');
   assert.ok(home.includes('/assets/privacy-controls.js'), 'Privacy controls script is missing');
@@ -47,6 +48,7 @@ for (const page of pages) assert.ok(missing.includes(`data-legal-page="${page}"`
 
 const client = fs.readFileSync(path.join(dist, 'assets/site-features.js'), 'utf8');
 const telemetry = fs.readFileSync(path.join(dist, 'assets/wiki-search-telemetry.js'), 'utf8');
+const policy = fs.readFileSync(path.join(dist, 'assets/analytics-client-policy.js'), 'utf8');
 const privacy = fs.readFileSync(path.join(dist, 'assets/privacy-controls.js'), 'utf8');
 const contactReveal = fs.readFileSync(path.join(dist, 'assets/contact-reveal.js'), 'utf8');
 assert.ok(contactReveal.includes('String.fromCharCode'), 'Contact must not appear as plain text in scripts');
@@ -55,8 +57,16 @@ assert.ok(contactReveal.includes('details.open'), 'Email must be tied to expansi
 const searchIndex = read('search-index.json');
 assert.ok(!searchIndex.includes('@gmail.com'), 'Search index must not expose contact email');
 const prefKey = 'cr-wiki-analytics-opt-out';
-for (const source of [client, telemetry, privacy]) {
-  assert.ok(source.includes(prefKey), 'Client privacy preference key is inconsistent');
+assert.ok(policy.includes(prefKey), 'Analytics policy must honor the stored privacy preference');
+assert.ok(privacy.includes(prefKey), 'Privacy controls must use the shared opt-out preference');
+for (const source of [client, telemetry]) {
+  assert.ok(source.includes('CR_WIKI_ANALYTICS_ALLOWED'), 'Telemetry caller must use the shared analytics policy');
+}
+for (const variant of variants) {
+  const home = read(variant.home);
+  const policyIndex = home.indexOf('/assets/analytics-client-policy.js');
+  assert.ok(policyIndex < home.indexOf('/assets/site-features.js'), 'Analytics policy must load before site telemetry');
+  assert.ok(policyIndex < home.indexOf('/assets/wiki-search-telemetry.js'), 'Analytics policy must load before search telemetry');
 }
 assert.ok(privacy.includes('navigator.globalPrivacyControl'), 'Global Privacy Control handling is missing');
 console.log('Legal footer and privacy controls checks passed for EN, FR, 404 and telemetry.');

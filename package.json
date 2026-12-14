@@ -6,7 +6,7 @@
     "build": "node scripts/build.mjs && node scripts/postbuild.mjs && node scripts/finalize-display.mjs",
     "deploy": "wrangler deploy",
     "preview": "npm run build && wrangler dev",
-    "check:cloudflare": "npm run build && node scripts/test-static-routing.mjs && node scripts/test-server-status.mjs && node scripts/test-legal.mjs && node scripts/test-player-experience.mjs && node scripts/test-repository-only.mjs && node scripts/test-legacy-gitbook.mjs && node scripts/test-legacy-redirects.mjs && node --check assets/start-guide.js && node --check assets/spawn-explorer.js && node --check scripts/worker.mjs && node --check assets/wiki.js && wrangler deploy --dry-run --outdir .wrangler-dry-run",
+    "check:cloudflare": "npm run build && node scripts/test-static-routing.mjs && node scripts/test-server-status.mjs && node scripts/test-legal.mjs && node scripts/test-player-experience.mjs && node scripts/test-repository-only.mjs && node scripts/test-legacy-gitbook.mjs && node scripts/test-legacy-redirects.mjs && npm run test:analytics && node --check assets/start-guide.js && node --check assets/spawn-explorer.js && node --check scripts/worker.mjs && node --check assets/wiki.js && wrangler deploy --dry-run --outdir .wrangler-dry-run",
     "test:static-routing": "npm run build && node scripts/test-static-routing.mjs",
     "test:server-status": "node scripts/test-server-status.mjs",
     "test:seo": "node scripts/test-seo.mjs && node scripts/test-legacy-redirects.mjs",
@@ -18,6 +18,7 @@
     "test:admin-v8-theme": "node scripts/test-admin-v8-theme.mjs",
     "test:admin-v8-editorial": "node scripts/test-admin-v8-editorial.mjs",
     "test:search-quality": "node scripts/test-search-quality.mjs",
+    "test:analytics": "node --test scripts/test-analytics.mjs scripts/test-analytics-privacy.mjs scripts/test-search-quality.mjs",
     "test:redirects": "npm run build && node scripts/test-legacy-redirects.mjs"
   },
   "dependencies": {

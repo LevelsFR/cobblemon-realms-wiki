@@ -1,6 +1,6 @@
 # Cookies et stockage local
 
-**Dernière révision : 20 novembre 2026.**
+**Dernière révision : 13 décembre 2026.**
 
 Cette page décrit les mécanismes de stockage et de mesure identifiables dans le code du wiki Cobblemon Realms.
 
@@ -12,7 +12,7 @@ L'infrastructure Cloudflare peut utiliser des mécanismes techniques de sécurit
 
 ## Mesure d'audience et recherche
 
-La télémétrie applicative du wiki envoie des événements à son propre serveur sans nécessiter de cookie statistique. Des termes de recherche et des retours facultatifs sur les articles peuvent aussi être enregistrés côté serveur. Voir la [Politique de confidentialité](/fr-FR/privacy-policy).
+La télémétrie applicative du wiki envoie des événements agrégés vers son backend D1 sans nécessiter de cookie statistique. Le texte des recherches reste dans le navigateur pour la recherche locale et la classification par sujet ; l'implémentation mise à jour n'envoie qu'une catégorie prédéfinie. Les recherches libres collectées avant cette modification restent dans D1 dans l'attente d'une décision de conservation approuvée séparément. Des retours facultatifs sur les articles peuvent aussi être enregistrés côté serveur. Voir la [Politique de confidentialité](/fr-FR/privacy-policy).
 
 L'absence de cookie publicitaire ne signifie pas que toutes les données de navigation sont anonymes ni que les traitements échappent au RGPD.
 

@@ -629,6 +629,8 @@ for (const file of htmlFiles) {
     `<link rel="stylesheet" href="/assets/section-links.css?v=${assetVersion}">`,
     `<link rel="stylesheet" href="/assets/wiki-feedback.css?v=${assetVersion}">`,
     `<link rel="stylesheet" href="/assets/wiki-intelligence.css?v=${assetVersion}">`,
+    `<script defer src="/assets/analytics-client-policy.js?v=${assetVersion}"></script>`,
+    `<script defer src="/assets/outbound-hosts.js?v=${assetVersion}"></script>`,
     `<script defer src="/assets/site-features.js?v=${assetVersion}"></script>`,
     `<script defer src="/assets/page-meta-badges.js?v=${assetVersion}"></script>`,
     `<script defer src="/assets/search-filter-polish.js?v=${assetVersion}"></script>`,

@@ -1,6 +1,6 @@
 # Cookies & Local Storage
 
-**Last reviewed: 20 November 2026.**
+**Last reviewed: 13 December 2026.**
 
 This page explains browser storage and website measurement features visible in the Cobblemon Realms Wiki source.
 
@@ -12,7 +12,7 @@ Cloudflare's infrastructure may use technical security mechanisms. The exact lis
 
 ## Website statistics and search terms
 
-The wiki's own analytics sends events to its first-party backend and, as currently implemented, does not need an analytics cookie. In addition to aggregated events, search terms and optional article feedback can be saved server-side. Details are in the [Website Privacy Policy](/privacy-policy).
+The wiki's own analytics sends aggregate events to its first-party D1 backend and does not need an analytics cookie. Search text stays in the browser for local matching and topic classification; the updated implementation sends only a predefined category. Free-text searches collected before this change remain in D1 pending a separately approved retention decision. Optional article feedback can also be saved server-side. Details are in the [Website Privacy Policy](/privacy-policy).
 
 The absence of an advertising cookie does not mean that all browsing information is anonymous or that all data processing is exempt from the GDPR.
 
