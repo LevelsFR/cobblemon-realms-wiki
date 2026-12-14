@@ -2,6 +2,74 @@
 
 > **Repository-only maintenance history.** This document tracks changes to the **wiki**, not Cobblemon Realms modpack releases. It is public to anyone viewing this GitHub repository but is intentionally **excluded from the generated website, wiki search, navigation and sitemap**. For the modpack release history, use the [official wiki](https://wiki.cobblemon-realms.com/version-history).
 
+## 14 December 2026
+
+## 13 December 2026
+
+### SEO Growth V4: Our Story project discovery
+
+- Added a bilingual Our Story Collection section to the existing Mod Guides index, with official links for seven LevelsFR projects.
+- Distinguished independently published releases from versions verified in the Realms 6.3 server packs; added official PokéBadges links to the trainer progression guides.
+- Preserved existing navigation, page URLs and metadata. No unverified official server onboarding instructions were introduced.
+
+
+## 12 December 2026
+
+### SEO Growth V3: verified gameplay documentation
+
+- Refreshed nine English/French guide pairs using the shipped Realms 6.3 archives and mod sources: CobbleSafari, Hyperspace Donuts, Dream Catcher, Dream String, Baby Legends, CobbleWorkers, Cobbreeding, Johto legendary Pokémon and trainer progression.
+- Corrected Delcalf evolution conditions, Cobbreeding egg settings, Safari and Dream item explanations, and distinctions between Ho-Oh summoning systems.
+- Clarified trainer troubleshooting and the difference between shipped configuration and live server settings, which were not independently verified.
+
+
+### SEO Growth V2: canonical links and topic navigation
+
+- Normalized internal article links to canonical destinations while preserving fragments, language routes and historical redirects.
+- Improved contextual navigation between eight guide pairs, including beginner guidance, forms, spawns, Safari and legendary content.
+- Added canonical-link regression tests and an internal-link graph audit. Preserved sitemap membership and intentionally excluded routes.
+
+
+### SEO Growth V1: search relevance
+
+- Improved titles and descriptions where appropriate and clarified content for CobbleSafari, CobbleWorkers, Dream String, Black Tyranitar and trainer progression.
+- Strengthened contextual links between Dream String and Dream Catcher and between Pokémon Forms and Baby Legends.
+- Updated seven bilingual guide pairs without adding competing landing pages.
+
+
+### SEO Foundation: accessibility and indexing reliability
+
+- Corrected duplicate SEO metadata, image alternatives, multiple H1 headings and malformed internal links.
+- Applied targeted indexing policies to internal editorial documentation and incomplete Distortion World guides while preserving existing canonical URLs and historical redirects.
+- Updated the build, SEO regression checks and Wrangler dependency. These improvements do not guarantee search rankings.
+
+
+## 6 December 2026
+
+### Riding guide: Ride+ 1.4.2
+
+- Updated both riding guides to document the visual rider-position calibrations of twelve existing mounts.
+- Preserved movement styles, riding statistics and seat counts; these are not twelve new mounts.
+- Updated the source-version references while retaining the distinction between standalone Ride+ and the version installed in a particular modpack release.
+
+
+## 4 December 2026
+
+### Riding guide: Ride+ 1.4.1
+
+- Expanded the bilingual catalogue to 281 Pokémon/form entries, including Celesteela as a one-seat flying mount and a separate entry for the already supported Galarian Rapidash.
+- Documented the Fabric startup fix in the standalone Ride+ release.
+
+
+## 3 December 2026
+
+### Riding guide: Ride+ 1.4.0
+
+- Updated the bilingual riding catalogue from 264 to 279 Pokémon/form entries, including twelve species and three form extensions.
+- Documented Mega Gengar, Mega Rayquaza and Galarian Moltres, with source-version and installed-version caveats.
+
+
+## 23 November 2026
+
 ## 22 November 2026
 
 ### Google Search Console 404 remediation

@@ -2,6 +2,74 @@
 
 > **Historique de maintenance réservé au dépôt GitHub.** Ce document décrit les évolutions du **wiki**, et non les versions du modpack Cobblemon Realms. Il est public pour toute personne consultant ce dépôt, mais volontairement **exclu du site généré, de la recherche, de la navigation et du sitemap**. Pour les versions du modpack, consulter l'[historique officiel](https://wiki.cobblemon-realms.com/fr-FR/version-history).
 
+## 14 décembre 2026
+
+## 13 décembre 2026
+
+### SEO Growth V4 : découverte des projets Our Story
+
+- Ajout d'une section bilingue Our Story Collection dans l'index existant des guides de mods, avec les liens officiels de sept projets LevelsFR.
+- Distinction entre les versions autonomes et les versions vérifiées dans les Server Packs Realms 6.3 ; ajout de liens officiels vers PokéBadges dans les guides de progression.
+- Préservation de la navigation, des URL et des métadonnées. Aucune procédure non vérifiée de connexion au serveur officiel n'a été ajoutée.
+
+
+## 12 décembre 2026
+
+### SEO Growth V3 : documentation de gameplay vérifiée
+
+- Actualisation de neuf paires de guides EN/FR à partir des archives Realms 6.3 et des sources des mods : CobbleSafari, Donuts d'Hyperspace, Attrape-Rêves, Fil du Rêve, Baby Legends, CobbleWorkers, Cobbreeding, légendaires de Johto et progression des dresseurs.
+- Correction des conditions d'évolution de Delcalf, des paramètres d'œufs Cobbreeding, des explications Safari et des objets liés aux rêves, ainsi que des différences entre les systèmes d'invocation de Ho-Oh.
+- Clarification du dépannage de la progression et de la distinction entre la configuration distribuée et les paramètres actifs du serveur, qui n'ont pas été vérifiés indépendamment.
+
+
+### SEO Growth V2 : liens canoniques et navigation thématique
+
+- Normalisation des liens internes vers leurs destinations canoniques, en conservant les fragments, les routes linguistiques et les redirections historiques.
+- Amélioration du maillage contextuel de huit paires de guides, notamment l'accueil des joueurs, les formes, les apparitions, Safari et les légendaires.
+- Ajout de tests de normalisation et d'un audit du graphe des liens internes. Préservation des URL du sitemap et des exclusions intentionnelles.
+
+
+### SEO Growth V1 : pertinence des recherches
+
+- Optimisation ciblée des titres, descriptions et contenus de CobbleSafari, CobbleWorkers, Fil du Rêve, Tyranocif Noir et de la progression des dresseurs.
+- Renforcement des liens entre Fil du Rêve et Attrape-Rêves, ainsi qu'entre Formes Pokémon et Baby Legends.
+- Actualisation de sept paires de guides bilingues sans créer de pages concurrentes.
+
+
+### SEO Foundation : accessibilité et fiabilité de l'indexation
+
+- Correction des métadonnées SEO dupliquées, textes alternatifs d'images, titres H1 multiples et liens internes mal formés.
+- Application d'exclusions ciblées à la documentation éditoriale interne et aux guides incomplets du Monde Distorsion, en préservant les URL canoniques et redirections historiques.
+- Mise à jour de la génération, des tests SEO et de Wrangler. Ces améliorations ne garantissent pas le classement dans les moteurs de recherche.
+
+
+## 6 décembre 2026
+
+### Guide des montures : Ride+ 1.4.2
+
+- Actualisation des deux guides pour documenter les calibrations visuelles du positionnement des cavaliers sur douze montures existantes.
+- Conservation des modes de déplacement, des statistiques et du nombre de places ; il ne s'agit pas de douze nouvelles montures.
+- Mise à jour des références de versions sources, en distinguant Ride+ autonome de la version installée dans une version donnée du modpack.
+
+
+## 4 décembre 2026
+
+### Guide des montures : Ride+ 1.4.1
+
+- Extension du catalogue bilingue à 281 entrées Pokémon/formes, avec Bamboiselle comme monture aérienne à une place et une entrée distincte pour Galopa de Galar, déjà pris en charge.
+- Documentation du correctif de démarrage Fabric de la version autonome de Ride+.
+
+
+## 3 décembre 2026
+
+### Guide des montures : Ride+ 1.4.0
+
+- Actualisation du catalogue bilingue de 264 à 279 entrées Pokémon/formes, dont douze espèces et trois extensions de forme.
+- Documentation de Méga-Ectoplasma, Méga-Rayquaza et Sulfura de Galar, avec les réserves liées aux versions sources et installées.
+
+
+## 23 novembre 2026
+
 ## 22 novembre 2026
 
 ### Correction des erreurs 404 signalées par Google Search Console
