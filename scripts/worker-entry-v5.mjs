@@ -82,39 +82,35 @@ function baseStatus(meta, path) {
 }
 
 export function searchQuality(rows) {
-  const byQuery = new Map();
-  let searches = 0;
-  let clicks = 0;
-  let zeros = 0;
-
-  for (const row of rows || []) {
-    const count = Number(row.count || 0);
-    if (row.event === 'search') searches += count;
-    if (row.event === 'click') clicks += count;
-    if (row.event === 'zero') zeros += count;
-    const key = `${row.language || 'en'}|${row.category || 'other'}|${row.query || ''}`;
-    const current = byQuery.get(key) || {
-      query: row.query || '', language: row.language || 'en', category: row.category || 'other', searches: 0, clicks: 0, zeros: 0
-    };
-    if (row.event === 'search') current.searches += count;
-    if (row.event === 'click') current.clicks += count;
-    if (row.event === 'zero') current.zeros += count;
-    byQuery.set(key, current);
+  const categories = new Map();
+  let withResults=0,clicks=0,zeros=0;
+  for(const row of rows||[]){
+    const count=Number(row.count||0),event=row.event;
+    if(event==='search') withResults+=count;
+    else if(event==='search_click'||event==='click') clicks+=count;
+    else if(event==='search_zero'||event==='zero') zeros+=count;
+    else continue;
+    const category=['gameplay','mods','legendary','server','commands','installation','pokemon','performance','support','version','other'].includes(row.category)?row.category:'other';
+    const language=row.language==='fr'?'fr':'en',key=`${language}|${category}`;
+    const item=categories.get(key)||{language,category,searches:0,clicks:0,zeros:0};
+    if(event==='search') item.searches+=count;
+    else if(event==='search_click'||event==='click') item.clicks+=count;
+    else item.zeros+=count;
+    categories.set(key,item);
   }
-
-  // The client historically emits 'search' only when results are available, and 'zero' otherwise.
-  // Treat these as disjoint events; never subtract zero events from successful searches.
-  const successful = searches;
-  const attempts = searches + zeros;
-  const successRate = attempts ? Math.round(successful / attempts * 100) : 100;
-  const clickRate = attempts ? Math.min(100, Math.round(clicks / attempts * 100)) : 0;
-  const zeroRate = attempts ? Math.round(zeros / attempts * 100) : 0;
-  const failures = [...byQuery.values()]
-    .filter(row => row.zeros > 0)
-    .sort((a, b) => b.zeros - a.zeros || b.searches - a.searches || a.query.localeCompare(b.query))
-    .slice(0, 30);
-
-  return { searches: attempts, withResults: successful, clicks, zeros, successful, successRate, clickRate, zeroRate, uniqueQueries: byQuery.size, failures };
+  const attempts=withResults+zeros;
+  return {
+    available:attempts+clicks>0,
+    searches:attempts,
+    withResults,
+    clicks,
+    zeros,
+    successful:withResults,
+    successRate:attempts?Math.round(withResults/attempts*100):null,
+    clickRate:attempts?Math.min(100,Math.round(clicks/attempts*100)):null,
+    zeroRate:attempts?Math.round(zeros/attempts*100):null,
+    categories:[...categories.values()].sort((a,b)=>a.category.localeCompare(b.category)||a.language.localeCompare(b.language))
+  };
 }
 
 function redirectHealth(rows, pages) {
@@ -187,7 +183,7 @@ async function buildAdminIntelligence(req, env) {
   let searchRows = [], redirectRows = [], overrideRows = [], feedbackRows = [];
   if (d) {
     const [search, redirects, overrides, feedback] = await Promise.all([
-      d.prepare('SELECT query,event,category,language,SUM(count) AS count,MAX(updated_at) AS updatedAt FROM search_query_events WHERE bucket >= ? GROUP BY query,event,category,language ORDER BY count DESC LIMIT 2500').bind(cutoff).all().catch(empty),
+      d.prepare("SELECT detail AS category,event,language,SUM(count) AS count,MAX(updated_at) AS updatedAt FROM analytics_hourly WHERE bucket >= ? AND event IN ('search','search_click','search_zero') GROUP BY detail,event,language ORDER BY count DESC LIMIT 100").bind(cutoff).all().catch(empty),
       d.prepare('SELECT old_path AS oldPath,new_path AS newPath,active,updated_at AS updatedAt,updated_by AS updatedBy FROM wiki_redirects ORDER BY updated_at DESC LIMIT 2000').all().catch(empty),
       d.prepare('SELECT path,status FROM page_meta_overrides LIMIT 2500').all().catch(empty),
       d.prepare("SELECT id,path,moderation_status AS status,hidden FROM article_feedback_comments WHERE hidden=0 AND moderation_status IN ('open','read') LIMIT 2500").all().catch(empty)

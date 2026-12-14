@@ -123,7 +123,7 @@ async function loadMergedMeta(req, env) {
   const base = await assetJson(req, env, '/page-meta.json') || {};
   const d = db(env);
   if (!d) return base;
-  await initV4(env);
+  try { await initV4(env); } catch { return base; }
   const [oldOverrides, badges, taxonomy] = await Promise.all([
     d.prepare('SELECT path,status,badges_json AS badgesJson,filters_json AS filtersJson,updated_at AS updatedAt,updated_by AS updatedBy FROM page_meta_overrides ORDER BY updated_at DESC LIMIT 2000').all().catch(() => ({ results: [] })),
     d.prepare('SELECT key,label_fr AS labelFr,label_en AS labelEn,icon,color,active,updated_at AS updatedAt,updated_by AS updatedBy FROM badge_definitions ORDER BY key ASC').all().catch(() => ({ results: [] })),
@@ -274,10 +274,10 @@ async function adminState(req, env, s) {
   const d = db(env); await initV4(env);
   const cutoff = new Date(Date.now() - 30 * 86400000).toISOString();
   const empty = () => ({ results: [] });
-  const [redirects, synonyms, zeroTerms, views, feedback, comments, reviews, notFound] = d ? await Promise.all([
+  const [redirects, synonyms, zeroCategories, views, feedback, comments, reviews, notFound] = d ? await Promise.all([
     d.prepare('SELECT old_path AS oldPath,new_path AS newPath,active,created_at AS createdAt,updated_at AS updatedAt,updated_by AS updatedBy FROM wiki_redirects ORDER BY updated_at DESC LIMIT 1000').all().catch(empty),
     d.prepare('SELECT term,aliases_json AS aliasesJson,active,created_at AS createdAt,updated_at AS updatedAt,updated_by AS updatedBy FROM search_synonyms ORDER BY term ASC LIMIT 1000').all().catch(empty),
-    d.prepare('SELECT query,category,language,SUM(count) AS count,MAX(updated_at) AS updatedAt FROM search_zero_terms WHERE bucket >= ? GROUP BY query,category,language ORDER BY count DESC LIMIT 100').bind(cutoff).all().catch(empty),
+    d.prepare("SELECT detail AS category,language,SUM(count) AS count,MAX(updated_at) AS updatedAt FROM analytics_hourly WHERE bucket >= ? AND event='search_zero' GROUP BY detail,language ORDER BY count DESC LIMIT 50").bind(cutoff).all().catch(empty),
     d.prepare("SELECT path,language,SUM(count) AS count,MAX(updated_at) AS updatedAt FROM analytics_hourly WHERE bucket >= ? AND event='pageview' GROUP BY path,language ORDER BY count DESC LIMIT 2000").bind(cutoff).all().catch(empty),
     d.prepare('SELECT path,language,yes_count AS yes,no_count AS no,updated_at AS updatedAt FROM article_feedback ORDER BY updated_at DESC LIMIT 2000').all().catch(empty),
     d.prepare("SELECT id,path,language,reason,comment,moderation_status AS status,hidden,created_at AS createdAt FROM article_feedback_comments WHERE hidden=0 AND moderation_status IN ('open','read') ORDER BY id DESC LIMIT 1000").all().catch(empty),
@@ -308,7 +308,7 @@ async function adminState(req, env, s) {
     taxonomy: taxonomyHealth(pages, meta || {}),
     redirects: (redirects.results || []).map(x => ({ ...x, active: Number(x.active || 0) })),
     synonyms: (synonyms.results || []).map(x => ({ ...x, aliases: arr(x.aliasesJson), active: Number(x.active || 0) })),
-    zeroTerms: zeroTerms.results || [],
+    zeroCategories: zeroCategories.results || [],
     notFound: notFound.results || [],
     health,
     regression,

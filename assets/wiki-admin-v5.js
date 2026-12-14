@@ -85,7 +85,7 @@
         <section class="section"><div class="section-head"><h2>🌍 Translation readiness</h2>${status(`${num(data.translationDrift?.count || 0)} drift`, data.translationDrift?.count ? 'warn' : 'ok')}</div><p>Pairs are flagged only when the Git update timestamps differ by at least <strong>${num(data.translationDrift?.thresholdHours || 12)} hours</strong>.</p><a class="button" href="${esc(link('translation-drift'))}">Open Translation Drift</a></section>
         <section class="section"><div class="section-head"><h2>🔀 Redirect readiness</h2>${status(redirect.healthy ? 'Healthy' : 'Needs attention', redirect.healthy ? 'ok' : 'danger')}</div><ul class="check-list"><li>${num(redirect.active)} active redirects</li><li>${num(redirect.missingTargets?.length || 0)} missing destinations</li><li>${num(redirect.loops?.length || 0)} detected loops</li><li>${num(redirect.chains?.length || 0)} redirect chains</li></ul><a class="button" href="${esc(link('redirects'))}">Open Redirect Manager</a></section>
       </div>
-      <section class="section"><div class="section-head"><h2>🎯 Search readiness</h2>${status(`${num(data.searchQuality?.successRate || 0)}% successful`, Number(data.searchQuality?.successRate || 0) >= 85 ? 'ok' : 'warn')}</div><p><strong>${num(data.searchQuality?.searches || 0)}</strong> stable searches tracked over the last 30 days, with <strong>${num(data.searchQuality?.zeroRate || 0)}%</strong> ending without a result.</p><a class="button" href="${esc(link('search-quality'))}">Open Search Quality</a></section>
+      <section class="section"><div class="section-head"><h2>🎯 Search readiness</h2>${status(data.searchQuality?.available?`${num(data.searchQuality.successRate)}% with results`:'No search data',data.searchQuality?.available&&Number(data.searchQuality.successRate)>=85?'ok':'warn')}</div><p><strong>${data.searchQuality?.available?num(data.searchQuality.searches):'No data'}</strong> categorized search events tracked over the last 30 days.</p><a class="button" href="${esc(link('search-quality'))}">Open Search Quality</a></section>
     `);
   }
 
@@ -110,19 +110,15 @@
     const q = data.searchQuality || {};
     replacePanel('Search Quality', `
       <div class="hero-grid">
-        ${card('Search success', `${q.successRate ?? 100}%`, 'non-zero-result searches')}
-        ${card('Result click rate', `${q.clickRate ?? 0}%`, 'click events / all stable searches')}
-        ${card('Zero-result rate', `${q.zeroRate ?? 0}%`, 'zeros / stable searches')}
-        ${card('Stable searches', q.searches || 0, 'last 30 days')}
+        ${card('Searches with results', q.available ? `${num(q.successRate)}%` : 'No data', num(q.withResults || 0))}
+        ${card('Result click events', q.available ? num(q.clicks) : 'No data', 'Not confirmed conversions')}
+        ${card('No-result searches', q.available ? `${num(q.zeroRate)}%` : 'No data', num(q.zeros || 0))}
+        ${card('Stable search events', q.available ? num(q.searches) : 'No data', 'last 30 days')}
       </div>
       <section class="section">
-        <div class="section-head"><h2>🎯 Search quality scorecard</h2>${status(`${q.successRate ?? 100}% success`, Number(q.successRate ?? 100) >= 85 ? 'ok' : 'warn')}</div>
-        <p class="data-note">A search counts after the existing stability delay, not on every keystroke. Success means the tracked search did not end as a zero-result search. Click rate measures how often a result was actually opened.</p>
-        <ul class="check-list"><li><strong>${num(q.searches)}</strong> stable searches</li><li><strong>${num(q.successful)}</strong> searches with results</li><li><strong>${num(q.clicks)}</strong> result clicks</li><li><strong>${num(q.zeros)}</strong> zero-result searches</li><li><strong>${num(q.uniqueQueries)}</strong> unique query/category/language combinations</li></ul>
-      </section>
-      <section class="section">
-        <div class="section-head"><h2>🔎 Top failing searches</h2>${status(`${num(q.failures?.length || 0)} shown`, q.failures?.length ? 'warn' : 'ok')}</div>
-        ${(q.failures || []).length ? `<table><thead><tr><th>Query</th><th>Language</th><th>Category</th><th>Searches</th><th>Zero results</th><th>Clicks</th></tr></thead><tbody>${q.failures.map(item => `<tr><td><strong>${esc(item.query)}</strong></td><td>${status(String(item.language || '').toUpperCase())}</td><td>${esc(item.category || 'other')}</td><td>${num(item.searches)}</td><td><strong>${num(item.zeros)}</strong></td><td>${num(item.clicks)}</td></tr>`).join('')}</tbody></table>` : '<div class="empty">No failing search query recorded in the last 30 days.</div>'}
+        <div class="section-head"><h2>🎯 Search quality scorecard</h2>${status(q.available?`${num(q.successRate)}% with results`:'No search data',q.available&&Number(q.successRate)>=85?'ok':'warn')}</div>
+        <p class="data-note">A search event is recorded after the stability delay using only a predefined topic and language. Searches with and without results are separate event categories. Result clicks are aggregate events; they do not prove a conversion or identify a visitor.</p>
+        ${q.categories?.length ? `<table><thead><tr><th>Topic</th><th>Language</th><th>Searches with results</th><th>Result clicks</th><th>No-result events</th></tr></thead><tbody>${q.categories.map(item => `<tr><td>${esc(item.category)}</td><td>${status(String(item.language).toUpperCase())}</td><td>${num(item.searches)}</td><td>${num(item.clicks)}</td><td>${num(item.zeros)}</td></tr>`).join('')}</tbody></table>` : '<div class="empty">No categorized search observations in the last 30 days.</div>'}
       </section>
     `);
   }

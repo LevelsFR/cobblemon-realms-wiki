@@ -1,4 +1,4 @@
-import baseWorker from './worker-entry-v5.mjs';
+import baseWorker, { searchQuality as buildSearchQuality } from './worker-entry-v5.mjs';
 
 const ADMIN_TABS = new Set(['readiness', 'translation-drift', 'search-quality']);
 const DRIFT_THRESHOLD_MS = 12 * 60 * 60 * 1000;
@@ -74,7 +74,7 @@ async function fallbackData(req, env) {
   if (d) {
     const cutoff = new Date(Date.now() - SEARCH_CUTOFF_MS).toISOString();
     const results = await Promise.all([
-      d.prepare('SELECT query,event,category,language,SUM(count) AS count FROM search_query_events WHERE bucket >= ? GROUP BY query,event,category,language LIMIT 2500').bind(cutoff).all().catch(empty),
+      d.prepare("SELECT detail AS category,event,language,SUM(count) AS count FROM analytics_hourly WHERE bucket >= ? AND event IN ('search','search_click','search_zero') GROUP BY detail,event,language LIMIT 100").bind(cutoff).all().catch(empty),
       d.prepare('SELECT old_path AS oldPath,new_path AS newPath,active FROM wiki_redirects LIMIT 2000').all().catch(empty),
       d.prepare("SELECT id FROM article_feedback_comments WHERE hidden=0 AND moderation_status IN ('open','read') LIMIT 2500").all().catch(empty),
       d.prepare("SELECT path,status FROM page_meta_overrides WHERE status IN ('unknown','draft','needs-review') LIMIT 2500").all().catch(empty)
@@ -85,28 +85,7 @@ async function fallbackData(req, env) {
     overrides = results[3].results || [];
   }
 
-  let searches = 0, clicks = 0, zeros = 0;
-  const failures = new Map();
-  for (const row of search) {
-    const count = Number(row.count || 0);
-    if (row.event === 'search') searches += count;
-    if (row.event === 'click') clicks += count;
-    if (row.event === 'zero') {
-      zeros += count;
-      const key = `${row.language || 'en'}|${row.category || 'other'}|${row.query || ''}`;
-      const current = failures.get(key) || { query: row.query || '', language: row.language || 'en', category: row.category || 'other', zeros: 0 };
-      current.zeros += count; failures.set(key, current);
-    }
-  }
-  // search and zero are disjoint stable-search outcomes in the existing telemetry.
-  const attempts = searches + zeros;
-  const searchQuality = {
-    searches: attempts, clicks, zeros,
-    successRate: attempts ? pct(searches, attempts) : 100,
-    clickRate: attempts ? Math.min(100, pct(clicks, attempts)) : 0,
-    zeroRate: attempts ? pct(zeros, attempts) : 0,
-    failures: [...failures.values()].sort((a, b) => b.zeros - a.zeros || a.query.localeCompare(b.query)).slice(0, 30)
-  };
+  const searchQuality = buildSearchQuality(search);
 
   const live = new Set(pages.map(page => cleanPath(page.path)));
   const activeRedirects = redirects.filter(row => Number(row.active || 0));
@@ -142,7 +121,7 @@ function fallbackPanel(tab, data) {
   }
   if (tab === 'search-quality') {
     const q = data.searchQuality;
-    return `<section class="section v6-server-fallback"><div class="section-head"><h2>🎯 Search Quality · Server fallback</h2>${status(`${n(q.successRate)}% success`, q.successRate >= 85 ? 'ok' : 'warn')}</div><div class="hero-grid">${card('Stable searches', q.searches, '30 days')}${card('Success rate', `${q.successRate}%`, 'with results')}${card('Click rate', `${q.clickRate}%`, 'result opened')}${card('Zero-result rate', `${q.zeroRate}%`, 'needs improvement')}</div>${q.failures.length ? `<table><thead><tr><th>Query</th><th>Language</th><th>Category</th><th>Zeros</th></tr></thead><tbody>${q.failures.map(row => `<tr><td><strong>${h(row.query)}</strong></td><td>${h(String(row.language).toUpperCase())}</td><td>${h(row.category)}</td><td>${n(row.zeros)}</td></tr>`).join('')}</tbody></table>` : '<div class="empty">No failing search recorded in the last 30 days.</div>'}</section>`;
+    return `<section class="section v6-server-fallback"><div class="section-head"><h2>🎯 Search Quality · Server fallback</h2>${status(q.available?`${n(q.successRate)}% with results`:'No search data',q.available&&q.successRate>=85?'ok':'warn')}</div><div class="hero-grid">${card('Stable search events',q.available?n(q.searches):'No data','30 days')}${card('Searches with results',q.available?`${n(q.successRate)}%`:'No data',n(q.withResults))}${card('Result click events',q.available?n(q.clicks):'No data','Events, not conversions')}${card('No-result events',q.available?`${n(q.zeroRate)}%`:'No data',n(q.zeros))}</div>${q.categories.length?`<table><thead><tr><th>Topic</th><th>Language</th><th>Searches with results</th><th>Result clicks</th><th>No-result events</th></tr></thead><tbody>${q.categories.map(row=>`<tr><td>${h(row.category)}</td><td>${h(String(row.language).toUpperCase())}</td><td>${n(row.searches)}</td><td>${n(row.clicks)}</td><td>${n(row.zeros)}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">No categorized search observations in the last 30 days.</div>'}</section>`;
   }
   const r = data.readiness, redirects = data.redirectHealth;
   return `<section class="section v6-server-fallback"><div class="section-head"><h2>🚦 Release Readiness · Server fallback</h2>${status(`${r.score}% · ${r.label}`, r.score >= 95 ? 'ok' : r.score >= 70 ? 'warn' : 'danger')}</div><div class="hero-grid">${card('Readiness', `${r.score}%`, r.label)}${card('Critical audit', r.critical, 'build')}${card('Translation drift', r.translationDrift, 'pairs')}${card('Redirect issues', r.redirectIssues, 'integrity')}</div><ul class="check-list"><li>Build warnings: <strong>${n(r.warnings)}</strong></li><li>Pages marked unknown / draft / needs-review in D1: <strong>${n(r.needsReview)}</strong></li><li>Active feedback items: <strong>${n(r.openFeedback)}</strong></li><li>Active redirects: <strong>${n(redirects.active)}</strong></li><li>Missing redirect targets: <strong>${n(redirects.missingTargets.length)}</strong></li><li>Redirect loops: <strong>${n(redirects.loops.length)}</strong></li></ul><p class="data-note">This fallback is rendered by the Worker and remains readable if the enhanced admin JavaScript fails.</p></section>`;

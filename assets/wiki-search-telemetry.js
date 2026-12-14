@@ -10,20 +10,19 @@
   let timer = 0;
 
   function privacyAllowsAnalytics() {
-    if (location.hostname !== 'wiki.cobblemon-realms.com') return false;
-    if (navigator.globalPrivacyControl === true) return false;
-    if (navigator.doNotTrack === '1' || window.doNotTrack === '1') return false;
-    try { if (window.localStorage.getItem('cr-wiki-analytics-opt-out') === '1') return false; } catch {}
-    return true;
+    return typeof window.CR_WIKI_ANALYTICS_ALLOWED === 'function' && window.CR_WIKI_ANALYTICS_ALLOWED();
   }
 
   function normalize(value = '') {
     return String(value).replace(/\s+/g, ' ').trim().slice(0, 120);
   }
 
-  function activeCategory() {
+  function activeCategory(query) {
     const selected = results.querySelector('[data-search-category].is-active');
-    return selected?.dataset.searchCategory || 'all';
+    const category = selected?.dataset.searchCategory || 'all';
+    if (['gameplay', 'mods', 'legendary', 'server', 'commands'].includes(category)) return category;
+    const classify = window.CR_WIKI_CLASSIFY_SEARCH_TOPIC;
+    return typeof classify === 'function' ? classify(query) : 'other';
   }
 
   function hasResults() {
@@ -53,21 +52,19 @@
     if (!privacyAllowsAnalytics() || results.hidden) return;
     const query = normalize(input.value);
     if (query.length < 2) return;
-    const category = activeCategory();
+    const category = activeCategory(query);
     const normalizedQuery = query.toLowerCase();
     const key = `${language}:${category}:${normalizedQuery}`;
 
     if (!hasResults()) {
       if (!results.querySelector('.search-empty') || reportedZero.has(key)) return;
       reportedZero.add(key);
-      send('/api/search-zero-term', { query, category, language });
-      send('/api/search-query-event', { query, category, language, event: 'zero' });
       return;
     }
 
     if (reportedSearches.has(key)) return;
     reportedSearches.add(key);
-    send('/api/search-query-event', { query, category, language, event: 'search' });
+    send('/api/analytics', { event: 'search', path: location.pathname.slice(0, 180), detail: category, language });
   }
 
   function schedule(delay = 900) {
@@ -80,17 +77,17 @@
     if (!link || !results.contains(link) || !privacyAllowsAnalytics()) return;
     const query = normalize(input.value);
     if (query.length < 2) return;
-    const category = activeCategory();
+    const category = activeCategory(query);
     const queryKey = `${language}:${category}:${query.toLowerCase()}`;
     const clickKey = `${queryKey}:${link.getAttribute('href') || ''}`;
 
     if (!reportedSearches.has(queryKey)) {
       reportedSearches.add(queryKey);
-      send('/api/search-query-event', { query, category, language, event: 'search' });
+      send('/api/analytics', { event: 'search', path: location.pathname.slice(0, 180), detail: category, language });
     }
     if (reportedClicks.has(clickKey)) return;
     reportedClicks.add(clickKey);
-    send('/api/search-query-event', { query, category, language, event: 'click' });
+    send('/api/analytics', { event: 'search_click', path: location.pathname.slice(0, 180), detail: category, language });
   }, true);
 
   new MutationObserver(() => schedule()).observe(results, {

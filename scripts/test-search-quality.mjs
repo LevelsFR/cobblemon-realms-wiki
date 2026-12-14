@@ -3,22 +3,24 @@ import fs from 'node:fs';
 import { searchQuality } from './worker-entry-v5.mjs';
 
 const quality = searchQuality([
-  { query:'foreroar',event:'zero',category:'all',language:'en',count:6 },
-  { query:'myu',event:'zero',category:'all',language:'en',count:4 },
-  { query:'mew',event:'search',category:'all',language:'en',count:8 },
-  { query:'mew',event:'click',category:'all',language:'en',count:5 },
-  { query:'demeteros',event:'search',category:'all',language:'fr',count:1 },
-  { query:'demeteros',event:'zero',category:'all',language:'fr',count:1 }
+  { event:'search_zero',category:'legendary',language:'en',count:6 },
+  { event:'search_zero',category:'legendary',language:'en',count:4 },
+  { event:'search',category:'legendary',language:'en',count:8 },
+  { event:'search_click',category:'legendary',language:'en',count:5 },
+  { event:'search',category:'gameplay',language:'fr',count:1 },
+  { event:'search_zero',category:'gameplay',language:'fr',count:1 },
+  { event:'search_zero',category:'other',language:'en',query:'must never be exposed',count:1 }
 ]);
-assert.equal(quality.searches,20,'Attempts include successful searches and no-result attempts');
+assert.equal(quality.searches,21,'Attempts include successful searches and no-result attempts');
 assert.equal(quality.successful,9);
-assert.equal(quality.zeros,11);
+assert.equal(quality.zeros,12);
 assert.equal(quality.clicks,5);
-assert.equal(quality.successRate,45);
-assert.equal(quality.zeroRate,55);
-assert.equal(quality.clickRate,25);
-assert.equal(quality.failures[0].query,'foreroar');
-assert.equal(searchQuality([]).successRate,100);
+assert.equal(quality.successRate,43);
+assert.equal(quality.zeroRate,57);
+assert.equal(quality.clickRate,24);
+assert.equal(quality.categories.find(row=>row.language==='fr').searches,1);
+assert.equal(searchQuality([]).available,false);
+assert.equal(JSON.stringify(quality).includes('must never be exposed'),false);
 
 const index=JSON.parse(fs.readFileSync('dist/search-index.json','utf8'));
 for(const language of ['en','fr']){
@@ -38,4 +40,5 @@ assert.doesNotMatch(en,/to be completed/i);
 assert.doesNotMatch(fr,/à compléter/i);
 const telemetry=fs.readFileSync('assets/wiki-search-telemetry.js','utf8');
 assert.match(telemetry,/selected\?\.dataset\.searchCategory \|\| 'all'/);
-console.log('Search quality and complete Baby Legends EN/FR index regression checks passed.');
+assert.doesNotMatch(telemetry,/send\([^;]*query\s*:/s);
+console.log('Category-only search quality and Baby Legends EN/FR index checks passed.');

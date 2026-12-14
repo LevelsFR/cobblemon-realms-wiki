@@ -9,8 +9,8 @@ Prepared: 20 November 2026. This file is an internal publication checklist, not 
 - [x] Add the contact email supplied by the publisher for website and personal-data requests. It is intentionally displayed only after expanding a contact disclosure. Verify the mailbox is monitored and test its mailto action. Discord alone is not a contact method accepted under the [Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines).
 - [ ] Confirm the host identity, legally published address and phone, and whether another infrastructure provider must be listed.
 - [ ] Verify the live site's cookies, Cloudflare security products, third-party embeds and scripts using a clean browser session.
-- [ ] Verify the legal basis for the analytics/search/feedback processing. Free-text search queries may include personal information, even when the visitor has no account.
-- [ ] Define and document retention, deletion and backup rules for D1: analytics_events, analytics_hourly, search_zero_terms, search_query_events, article_feedback, article_feedback_comments, admin_logs.
+- [ ] Verify the legal basis for event-only application analytics and optional feedback. New search events use predefined categories; historical free-text search data remains in D1 pending a separately approved retention decision.
+- [ ] Define and document retention, deletion and backup rules for D1: analytics_events, analytics_hourly, legacy search_zero_terms, legacy search_query_events, article_feedback, article_feedback_comments, admin_logs. No retention job is currently configured.
 - [ ] Define who can respond to access, deletion, opposition and correction requests and the appropriate administrative procedure.
 - [ ] Confirm the applicable international transfer arrangements, including Cloudflare and any additional processors.
 - [ ] Check publisher advertising and sponsorship disclosures on any pages mentioning BisectHosting and Patreon, as applicable.
