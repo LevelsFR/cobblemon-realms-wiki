@@ -2,7 +2,112 @@
 
 > **Repository-only maintenance history.** This document tracks changes to the **wiki**, not Cobblemon Realms modpack releases. It is public to anyone viewing this GitHub repository but is intentionally **excluded from the generated website, wiki search, navigation and sitemap**. For the modpack release history, use the [official wiki](https://wiki.cobblemon-realms.com/version-history).
 
+## 14 December 2026
+
+### SEO Analytics, privacy and Admin V8 reporting
+
+- Added 7-, 28- and 90-day reporting alongside the existing periods, language filters, period comparisons and page/destination breakdowns.
+- Added separate Modrinth and Patreon outbound categories with strict hostname matching. Historical external events remain unclassified.
+- Replaced free-text search telemetry with predefined topic categories; legacy search endpoints no longer store submitted text. Historical records remain intact pending a separate retention decision.
+- Consolidated analytics privacy checks, bounded event payloads and made paired cumulative/hourly D1 writes atomic.
+- Updated the bilingual privacy and cookie notices, analytics documentation and regression tests.
+- Preserved the 326 canonical sitemap URLs and the existing SEO and access-control policies. Production-specific authenticated reporting and endpoint checks remain follow-up items.
+
+Source: [3ba56c80](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/3ba56c803bd275c38e861aebdb89c87d09d18b79) ([PR #61](https://github.com/LevelsFR/cobblemon-realms-wiki/pull/61)).
+
+## 13 December 2026
+
+### SEO Growth V4: Our Story project discovery
+
+- Added a bilingual Our Story Collection section to the existing Mod Guides index, with official links for seven LevelsFR projects.
+- Distinguished independently published releases from versions verified in the Realms 6.3 server packs; added official PokéBadges links to the trainer progression guides.
+- Preserved existing navigation, page URLs and metadata. No unverified official server onboarding instructions were introduced.
+
+Source: [cb300897](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/cb3008976f00321ba467ea0a1358923c885db0fc) ([PR #60](https://github.com/LevelsFR/cobblemon-realms-wiki/pull/60)).
+
+## 12 December 2026
+
+### SEO Growth V3: verified gameplay documentation
+
+- Refreshed nine English/French guide pairs using the shipped Realms 6.3 archives and mod sources: CobbleSafari, Hyperspace Donuts, Dream Catcher, Dream String, Baby Legends, CobbleWorkers, Cobbreeding, Johto legendary Pokémon and trainer progression.
+- Corrected Delcalf evolution conditions, Cobbreeding egg settings, Safari and Dream item explanations, and distinctions between Ho-Oh summoning systems.
+- Clarified trainer troubleshooting and the difference between shipped configuration and live server settings, which were not independently verified.
+
+Source: [e762870e](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/e762870eebc477873285b91b09bba173ab0efe36) ([PR #57](https://github.com/LevelsFR/cobblemon-realms-wiki/pull/57)).
+
+### SEO Growth V2: canonical links and topic navigation
+
+- Normalized internal article links to canonical destinations while preserving fragments, language routes and historical redirects.
+- Improved contextual navigation between eight guide pairs, including beginner guidance, forms, spawns, Safari and legendary content.
+- Added canonical-link regression tests and an internal-link graph audit. Preserved sitemap membership and intentionally excluded routes.
+
+Source: [e71e0751](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/e71e0751d091c8b0bfa82aae43460b81dac78c5f) ([PR #55](https://github.com/LevelsFR/cobblemon-realms-wiki/pull/55)).
+
+### SEO Growth V1: search relevance
+
+- Improved titles and descriptions where appropriate and clarified content for CobbleSafari, CobbleWorkers, Dream String, Black Tyranitar and trainer progression.
+- Strengthened contextual links between Dream String and Dream Catcher and between Pokémon Forms and Baby Legends.
+- Updated seven bilingual guide pairs without adding competing landing pages.
+
+Source: [07c0627c](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/07c0627ceca052665882fa141cffde83a978d93e).
+
+### SEO Foundation: accessibility and indexing reliability
+
+- Corrected duplicate SEO metadata, image alternatives, multiple H1 headings and malformed internal links.
+- Applied targeted indexing policies to internal editorial documentation and incomplete Distortion World guides while preserving existing canonical URLs and historical redirects.
+- Updated the build, SEO regression checks and Wrangler dependency. These improvements do not guarantee search rankings.
+
+Source: [61f49ce3](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/61f49ce36d830b47e145ec2647e95ebc8d7c8ffc).
+
+## 6 December 2026
+
+### Riding guide: Ride+ 1.4.2
+
+- Updated both riding guides to document the visual rider-position calibrations of twelve existing mounts.
+- Preserved movement styles, riding statistics and seat counts; these are not twelve new mounts.
+- Updated the source-version references while retaining the distinction between standalone Ride+ and the version installed in a particular modpack release.
+
+Sources: [6a5eabf2](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/6a5eabf2c5803c520a9e445d722c5492882a9a4d), [083d5c10](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/083d5c10cebb08873ab88263ef2e7df6d92112d7), [586db75f](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/586db75ff8fadaf6dc3a32b2b78a1201253f9c15).
+
+## 4 December 2026
+
+### Riding guide: Ride+ 1.4.1
+
+- Expanded the bilingual catalogue to 281 Pokémon/form entries, including Celesteela as a one-seat flying mount and a separate entry for the already supported Galarian Rapidash.
+- Documented the Fabric startup fix in the standalone Ride+ release.
+
+Sources: [3258db56](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/3258db560acc568e806da233ff3e27203fc50028), [9b7eb2f3](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/9b7eb2f3ccdf2fcf4280c280ace2730b917df04c).
+
+## 3 December 2026
+
+### Riding guide: Ride+ 1.4.0
+
+- Updated the bilingual riding catalogue from 264 to 279 Pokémon/form entries, including twelve species and three form extensions.
+- Documented Mega Gengar, Mega Rayquaza and Galarian Moltres, with source-version and installed-version caveats.
+
+Source: [04088080](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/04088080e73d6e63401e9f2c6180ee3ed059c72d).
+
+## 23 November 2026
+
+### Admin V8 editorial workspace and visual integration
+
+- Introduced a player-focused editorial workspace with contextual guidance, customizable navigation, local account-specific preferences and direct GitHub source-edit links.
+- Separated feedback into active, resolved and archived queues with status-appropriate actions.
+- Aligned the administration and login interface with the public wiki branding and light/dark theme.
+- Improved CSRF token synchronization and same-site submission handling while retaining signed-token checks and cross-site rejection.
+
+Sources: [8eb881e9](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/8eb881e982b8ee60ab26b42751dbd2fbe20d79e4), [1a4fad82](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/1a4fad8236e42e48b9fd07feb8e39f0183feaf13), [af0b6a33](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/af0b6a33bf992f2594eb662716e8cfad821f68bb), [e7493e67](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/e7493e67e536d3960e595b9e29e63f23a0864793).
+
 ## 22 November 2026
+
+### Admin V8 authentication, feedback and search
+
+- Introduced GitHub OAuth for the admin interface, signed sessions, explicit owner/editor role checks and compatibility with existing protected workflows.
+- Allowed authorized editors to authenticate independently of the legacy Basic Auth password and added safe authorization diagnostics.
+- Restored feedback moderation with strict CSRF checks and support for privacy-browser submissions.
+- Expanded search indexing to include full long articles, separated successful and zero-result search counts, and updated bilingual Baby Legends mechanics using the bundled v2.4 data.
+
+Sources: [4e340631](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/4e3406310b4f9de50f377d0b2252ebf1035fb5e3), [bfa6b8cc](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/bfa6b8cc2629c02e9bea2b3db989bb30d4ec186c), [cd9983a6](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/cd9983a68f819ac92b3fb44145a911f545543285), [b98c98f7](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/b98c98f73a902bc5fdf374af3572e76167200388), [c6462a09](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/c6462a09e596d7bcdcaeefb692341ceb6013ed9a).
 
 ### Google Search Console 404 remediation
 
