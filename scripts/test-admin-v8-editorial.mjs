@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import vm from 'node:vm';
 import { feedbackBuckets } from './worker.mjs';
 
 const cases = [
@@ -57,3 +58,67 @@ assert.ok(index.some(p => p.path && typeof p.source === 'string' && p.source.end
 const publicHtml = read('dist/index.html');
 assert.ok(!publicHtml.includes('wiki-admin-v8-workspace.js'), 'Editorial console must not alter player wiki HTML');
 console.log('Editorial V8: protected UI, useful feedback buckets, local preferences and source-map shortcuts verified.');
+
+// Exercise the actual personalization initializer with a minimal DOM model.
+// Select.add's second argument is an existing insertion reference, not a second option.
+class WorkspaceElement {
+  constructor(tag, className = '', text = '') {
+    Object.assign(this, { tag, className, textContent: text, children: [], listeners: new Map(), value: '', open: false });
+  }
+  appendChild(node) { this.children.push(node); return node; }
+  append(...nodes) { this.children.push(...nodes); }
+  prepend(node) { this.children.unshift(node); }
+  replaceChildren(...nodes) { this.children = nodes; }
+  setAttribute(name, value) { this[name] = value; }
+  querySelector() { return null; }
+  add(option, before) {
+    if (before == null) { this.appendChild(option); return; }
+    const index = this.children.indexOf(before);
+    if (index < 0) throw new DOMException('Insertion reference is not a child of the select', 'NotFoundError');
+    this.children.splice(index, 0, option);
+  }
+  addEventListener(type, handler) { this.listeners.set(type, handler); }
+  click() { this.listeners.get('click')?.({ target: this }); }
+  showModal() { this.open = true; }
+  close() { this.open = false; }
+}
+const header = new WorkspaceElement('div');
+const body = new WorkspaceElement('body');
+const definitions = [{ id: 'overview', title: 'Accueil' }, { id: 'feedback', title: 'Retours' }];
+const context = {
+  document: {
+    body,
+    querySelector: selector => selector === '.v8-header-actions' ? header : null,
+    createElement: tag => new WorkspaceElement(tag)
+  },
+  el: (tag, cls, text) => new WorkspaceElement(tag, cls, text),
+  Option: class { constructor(text, value) { this.text = text; this.value = value; } },
+  prefs: { mode: 'simple', home: 'overview', favorites: ['feedback'] },
+  available: new Map(definitions.map(item => [item.id, true])),
+  byId: new Map(definitions.map(item => [item.id, item])),
+  DEFINITIONS: definitions,
+  defaults: () => ({ mode: 'simple', home: 'overview', favorites: ['feedback'] }),
+  persist: () => { context.saved = JSON.parse(JSON.stringify(context.prefs)); },
+  saved: null
+};
+const initializer = work.slice(work.indexOf('  function setupPersonalization() {'), work.indexOf('  // Public page-updates.json'));
+assert.ok(initializer.startsWith('  function setupPersonalization() {'));
+vm.runInNewContext(initializer + '\nsetupPersonalization();', context);
+const personalize = header.children[0];
+const dialog = body.children[0];
+assert.equal(personalize.textContent, 'Personnaliser');
+assert.ok(dialog, 'Personalization dialog must be attached to the document');
+const find = (node, predicate) => predicate(node) ? node : (node.children || []).map(child => find(child, predicate)).find(Boolean);
+const mode = find(dialog, node => node.tag === 'select');
+assert.deepEqual(mode.children.map(option => option.value), ['simple', 'full']);
+personalize.click();
+assert.equal(dialog.open, true, 'Personalization button opens the dialog');
+mode.value = 'full';
+find(dialog, node => node.textContent === 'Enregistrer').click();
+assert.equal(dialog.open, false, 'Save closes the dialog');
+assert.equal(context.saved.mode, 'full');
+personalize.click();
+assert.equal(mode.value, 'full', 'Reopening reflects saved preferences');
+find(dialog, node => node.textContent === 'Fermer').click();
+assert.equal(dialog.open, false, 'Cancel closes the dialog');
+console.log('Editorial V8: personalization dialog initialization, mode selection, save and close verified with a DOM model.');

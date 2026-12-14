@@ -226,7 +226,9 @@
     const mode = el('select');
     const optSimple = new Option('Simple, pour les tâches courantes', 'simple');
     const optFull = new Option('Complet, avec les outils avancés visibles', 'full');
-    mode.add(optSimple, optFull); mode.value = prefs.mode;
+    mode.add(optSimple);
+    mode.add(optFull);
+    mode.value = prefs.mode;
     modeLabel.appendChild(mode); inner.appendChild(modeLabel);
     const homeLabel = el('label', 'v8-workspace-field', 'Page à ouvrir au démarrage');
     const home = el('select');
