@@ -4,6 +4,13 @@
 
 ## 14 décembre 2026
 
+### Correctif de personnalisation Admin V8
+
+- Correction de l'initialisation de la fenêtre Personnaliser afin d'insérer correctement les deux options de navigation.
+- Ajout d'un test de régression éditorial couvrant l'ouverture de la fenêtre, la sélection des préférences, l'enregistrement et la fermeture.
+
+Source : [PR #62](https://github.com/LevelsFR/cobblemon-realms-wiki/pull/62) ([7bc65653](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/7bc65653f53b9b44f514cf8303078011fced8457)). Fusionné ; le déploiement et la vérification dans le navigateur restent à confirmer.
+
 ### SEO Analytics, confidentialité et statistiques Admin V8
 
 - Ajout des périodes de 7, 28 et 90 jours aux périodes existantes, des filtres linguistiques, des comparaisons temporelles et des ventilations par page et destination.
