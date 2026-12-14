@@ -4,6 +4,13 @@
 
 ## 14 December 2026
 
+### Admin V8 personalization fix
+
+- Fixed the personalization dialog initialization so both navigation-mode options are inserted correctly.
+- Added an editorial regression test covering dialog opening, preference selection, saving and closing.
+
+Source: [PR #62](https://github.com/LevelsFR/cobblemon-realms-wiki/pull/62) ([7bc65653](https://github.com/LevelsFR/cobblemon-realms-wiki/commit/7bc65653f53b9b44f514cf8303078011fced8457)). Merged; live deployment and browser verification remain to be confirmed.
+
 ### SEO Analytics, privacy and Admin V8 reporting
 
 - Added 7-, 28- and 90-day reporting alongside the existing periods, language filters, period comparisons and page/destination breakdowns.
