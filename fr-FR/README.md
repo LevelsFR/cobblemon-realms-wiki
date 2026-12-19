@@ -56,6 +56,8 @@ Ce wiki a été conçu pour vous aider à :
 
 ***
 
+Consultez les guides des [Baby Legends](pokemons-exclusives/baby-legends.md), des [évolutions supplémentaires d’Évoli](pokemons-exclusives/extra-eevee.md), de [CobbleSafari](mods-guides/CobbleSafari/cobblesafari.md) et de [CobbleWorkers](pokemons-guides/cobbleworkers-guide.md) pour retrouver leurs mécaniques et leurs lieux.
+
 ### 🧑‍🤝‍🧑 Multijoueur & Serveurs
 
 * 🌐 Rejoindre un serveur multijoueur

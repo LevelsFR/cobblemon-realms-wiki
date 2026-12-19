@@ -303,7 +303,7 @@ function articleHtml(html) {
 function descriptionParagraphs(html) {
   return [...articleHtml(html).matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)]
     .map(([, inner]) => decodeEntities(stripHtml(inner)).replace(/\s+/g, ' ').trim())
-    .filter((value) => value.length >= 65 && !/^(if you have any questions|questions, suggestions|si vous avez des questions|une question, une suggestion)/i.test(value));
+    .filter((value) => value.length >= 65 && !/^(if you have any questions|questions, suggestions|si vous avez des questions|une question, une suggestion|source verified|source vérifiée|this page is kept up to date|cette page est maintenue à jour)/i.test(value));
 }
 
 function descriptionForPage(html, pagePath, language, paragraphFrequency) {

@@ -6,6 +6,8 @@
 </p>
 {% endhint %}
 
+Pour les pré-évolutions légendaires personnalisées, consultez le [guide des apparitions et évolutions Baby Legends](pokemons-exclusives/baby-legends.md). Le [guide des évolutions supplémentaires d’Évoli](pokemons-exclusives/extra-eevee.md) couvre les nouvelles formes d’Évoli.
+
 ---
 
 ## 🧩 Datapack v6.4.1 : nouveautés

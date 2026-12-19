@@ -1,18 +1,42 @@
 # 🗿 Baby Legends
 
-> **Source verified:** Baby Legends v2.4, checked against the datapack bundled with Cobblemon Realms. The bundle includes 28 custom species and the Royal Carbink form. Gameplay conditions below follow the included JSON where they can be verified.
+Baby Legends in **Cobblemon Realms** adds custom baby Pokémon that evolve into legendaries such as Xerneas, Rayquaza and Kyogre. Use the index below to find a legendary, then open its baby form for the spawn biome and evolution conditions. For example, Delcalf evolves into Kyogre at level 60 or above when it levels up during a thunderstorm.
 
-{% hint style="info" %}
-<p align="center">
-The Baby Legends addon introduces baby forms of Legendary Pokémon into Cobblemon’s progression. Instead of directly capturing the final legendaries, players must first find their pre-evolutions and evolve them through various conditions: biome, weather, friendship, level, items, or trading.
-</p>
-{% endhint %}
+> This guide covers [Baby Legends v2.4](https://modrinth.com/datapack/baby-legends-cobblemon/version/WLZ1bmgl), with 28 custom species and the Royal Carbink form. Server settings may vary.
 
-<p align="center">
-<em>This page is kept up to date according to the current modpack configuration. It focuses on useful in-game information: baby form locations, evolution conditions, and the stat profile of each evolutionary line.</em>
-</p>
+## Find a legendary by name
 
----
+| Legendary Pokémon | Baby form | Spawn area |
+| --- | --- | --- |
+| [Arceus](#beta) | Beta | Forests |
+| [Articuno](#articoo) | Articoo | Snowy Plains |
+| [Cresselia](#creslume) | Creslume | Floral biomes |
+| [Dialga](#temga) | Temga | End |
+| [Diancie](#royal-carbink) | Royal Carbink | Floral / Rare Aether biomes |
+| [Entei](#volcaroar) | Volcaroar | Sandy biomes |
+| [Giratina](#giragrub) | Giragrub | Nether |
+| [Groudon](#saladune) | Saladune | Deserts - Daytime |
+| [Ho-Oh](#oh-ho) | Oh-Ho | Rare bell-related areas |
+| [Keldeo](#karfoal) | Karfoal | Forests |
+| [Koraidon](#haidon) | Haidon | Deserts |
+| [Kyogre](#delcalf) | Delcalf | Deep Ocean / Fishing |
+| [Latias (♀) / Latios (♂)](#latot) | Latot | Forests |
+| [Mew](#myu) | Myu | Jungles |
+| [Mewtwo](#myutu) | Myutu | Jungles (ultra-rare) |
+| [Miraidon](#kaidon) | Kaidon | Plains / Hills |
+| [Moltres](#rotisikree) | Rotisikree | Savannas |
+| [Necrozma](#neonite) | Neonite | End |
+| [Raikou](#fulguroar) | Fulguroar | Savannas |
+| [Rayquaza](#raygul) | Raygul | Mountain biomes - Daytime |
+| [Registeel / Regirock / Regice / Regigigas](#regiclay) | Regiclay | Dripstone Caves |
+| [Suicune](#foreroar) | Foreroar | Plains and Hills biomes |
+| [Virizion](#vertrice) | Vertrice | Forests |
+| [Xerneas](#xerfawn) | Xerfawn | Floral biomes - Daytime |
+| [Yveltal](#yivpip) | Yivpip | Dark Forest |
+| [Zacian (♀) / Zamazenta (♂)](#courpup) | Courpup | Forests |
+| [Zapdos](#statchic) | Statchic | Mountains |
+| [Zekrom / Reshiram / Kyurem](#yangram) | Yangram | Snowy biomes (daytime) |
+| [Zygarde (50%)](#zerpint) | Zerpint | Lush Caves |
 
 ## 🌍 Overworld Baby Legends
 
@@ -275,7 +299,7 @@ The Registeel and Regirock held-item requirements additionally contain weather f
 | 🧬 Ability | Prism Armor |
 | 📊 Stats | Rare Special Attacker |
 
-💡 Neonite evolves at **level 70** with the **Dragon Egg** item
+💡 Neonite evolves into Necrozma at **level 70** using a **Dragon Scale**
 
 ![Neonite](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/Neonite.png)
 

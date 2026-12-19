@@ -3,6 +3,8 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { marked } from 'marked';
 import { isNonIndexableMarkdown } from './seo-policy.mjs';
+import { localizeRepositoryImages, prepareArticleImages } from './article-images.mjs';
+import { addSectionAnchors } from './article-headings.mjs';
 import { canonicalHtmlPath, normalizeMarkdownHref } from './canonical-article-links.mjs';
 
 const root = process.cwd();
@@ -85,9 +87,9 @@ marked.use({
 
 function renderGitBookMarkdown(source, sourceDir) {
   const blocks = [];
-  // The wiki repository was transferred from LevelsCraft7 to LevelsFR.
-  // Keep legacy Markdown image URLs working in generated pages without changing the original content/layout.
-  let text = source.replace(
+  // Prefer bundled images over a separate GitHub request for every illustration.
+  let text = localizeRepositoryImages(source, root);
+  text = text.replace(
     /https:\/\/raw\.githubusercontent\.com\/LevelsCraft7\/cobblemon-realms-wiki\/(?:refs\/heads\/main|main)\//g,
     'https://raw.githubusercontent.com/LevelsFR/cobblemon-realms-wiki/refs/heads/main/'
   );
@@ -368,7 +370,7 @@ function pageTemplate({ title, body, nav, language, alternate, updatedIso, updat
     </nav>
     <main>
       <article>
-        ${body}
+        ${prepareArticleImages(body)}
         <footer class="article-meta">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 8v4l2.5 1.5"></path><circle cx="12" cy="12" r="8.5"></circle></svg>
           <span>${french ? 'Dernière mise à jour' : 'Last updated'} <time datetime="${escapeHtml(updatedIso)}">${escapeHtml(updatedLabel)}</time></span>
@@ -401,7 +403,8 @@ for (const file of walk(root)) {
 
   const sourceDir = path.posix.dirname(relative) === '.' ? '' : path.posix.dirname(relative);
   const raw = fs.readFileSync(file, 'utf8');
-  const body = renderGitBookMarkdown(raw, sourceDir);
+  let body = renderGitBookMarkdown(raw, sourceDir);
+  if (relative.replace(/^fr-FR\//, '') === 'pokemons-exclusives/baby-legends.md') body = addSectionAnchors(body);
   const firstHeading = raw.match(/^#\s+(.+)$/m)?.[1]?.replace(/\*\*/g, '') || 'Cobblemon Realms Wiki';
   const isFrench = relative.startsWith('fr-FR/');
   const language = isFrench ? 'fr' : 'en';
