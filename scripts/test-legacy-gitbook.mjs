@@ -28,7 +28,8 @@ for (const file of walk(dist)) {
   for (const match of html.matchAll(/<a class="language" href="([^"]+)">/g)) {
     const href = match[1];
     assert.ok(href.startsWith('/'), 'Language link should be a local absolute path: ' + href);
-    assert.ok(fs.existsSync(path.join(dist, href.slice(1))), 'Language link has no translated page: ' + href);
+    const target = href.endsWith('/') ? href + 'index.html' : href + '.html';
+    assert.ok(fs.existsSync(path.join(dist, target.slice(1))), 'Language link has no translated page: ' + href);
     langLinks++;
   }
 }
