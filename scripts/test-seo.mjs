@@ -141,6 +141,28 @@ function normalizeText(value) {
 }
 
 const allHtmlFiles = walkHtml(dist).map((file) => path.relative(dist, file).split(path.sep).join('/'));
+// Cloudflare redirects .html and /index.html URLs. Navigation and search should
+// link directly to the same canonical URLs used in the sitemap.
+const generatedRoutes = new Set(allHtmlFiles.filter((file) => file !== '404.html').map(canonicalForFile));
+const generatedSearchEntries = JSON.parse(fs.readFileSync(path.join(dist, 'search-index.json'), 'utf8'));
+for (const entry of generatedSearchEntries) {
+  assert.ok(generatedRoutes.has(entry.href), `Search result is not a canonical page: ${entry.href}`);
+}
+for (const file of allHtmlFiles.filter((entry) => entry !== '404.html')) {
+  const html = read(file);
+  const sidebar = html.match(/<nav id="sidebar"[\s\S]*?<\/nav>/i)?.[0] || '';
+  assert.ok(sidebar, `Missing sidebar: ${file}`);
+  const links = [...sidebar.matchAll(/<a href="([^"]+)"/g)].map((match) => match[1]);
+  for (const href of links) {
+    assert.ok(generatedRoutes.has(href), `Sidebar links to a noncanonical page in ${file}: ${href}`);
+  }
+  const current = canonicalForFile(file);
+  if (links.includes(current)) {
+    assert.ok(sidebar.includes(`<a href="${current}" class="active" aria-current="page">`), `Missing active navigation: ${file}`);
+  }
+  const languageLink = html.match(/<a class="language" href="([^"]+)"/i)?.[1];
+  if (languageLink) assert.ok(generatedRoutes.has(languageLink), `Language switch links to a noncanonical page in ${file}: ${languageLink}`);
+}
 const expectedNoindexFiles = new Set(['404.html', ...nonIndexableFiles]);
 for (const file of allHtmlFiles) {
   const hasNoindex = /<meta name="robots" content="noindex,follow">/.test(read(file));

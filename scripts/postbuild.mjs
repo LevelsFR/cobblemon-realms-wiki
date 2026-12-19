@@ -1,4 +1,4 @@
-import { articlePathMap, rewriteArticleLinks } from './canonical-article-links.mjs';
+import { articlePathMap, canonicalHtmlPath as canonicalPath, rewriteArticleLinks } from './canonical-article-links.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -138,13 +138,6 @@ function walk(dir) {
     const full = path.join(dir, entry.name);
     return entry.isDirectory() ? walk(full) : [full];
   });
-}
-
-function canonicalPath(relativePath) {
-  let urlPath = `/${relativePath.split(path.sep).join('/')}`;
-  if (urlPath === '/index.html') return '/';
-  if (urlPath.endsWith('/index.html')) return urlPath.slice(0, -'index.html'.length);
-  return urlPath.replace(/\.html$/i, '');
 }
 
 function markdownSourceForHtml(relativePath) {
