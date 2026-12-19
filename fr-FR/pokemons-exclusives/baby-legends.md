@@ -1,14 +1,42 @@
 # 👶 Baby Legends
 
-> **Source vérifiée :** Baby Legends v2.4, d'après le datapack utilisé dans Cobblemon Realms. Celui-ci contient 28 espèces personnalisées et la forme Royal Carbink. Les conditions de jeu ci-dessous suivent les fichiers JSON fournis lorsqu'elles sont vérifiables.
+Les **Baby Legends de Cobblemon Realms** ajoutent des Pokémon bébés personnalisés qui évoluent en légendaires comme Xerneas, Rayquaza et Kyogre. Retrouvez le légendaire recherché dans le tableau, puis ouvrez sa forme bébé pour connaître son biome et ses conditions d’évolution. Par exemple, Delcalf évolue en Kyogre au niveau 60 ou plus lorsqu’il gagne un niveau pendant un orage.
 
-{% hint style="info" %}
-<p align="center">L’addon Baby Legends ajoute des formes bébé de Pokémon légendaires à la progression de Cobblemon. Au lieu de capturer directement les légendaires finaux, les joueurs doivent d’abord trouver leur pré-évolution, puis les faire évoluer via différentes conditions : biome, météo, amitié, niveau, objet ou échange.</p>
-{% endhint %}
+> Ce guide couvre [Baby Legends v2.4](https://modrinth.com/datapack/baby-legends-cobblemon/version/WLZ1bmgl), avec 28 espèces personnalisées et la forme Royal Carbink. Les réglages du serveur peuvent varier.
 
-<p align="center"><em>Cette page est maintenue à jour selon la configuration actuelle du modpack. Elle se concentre sur les informations utiles en jeu : localisation des formes bébé, conditions d’évolution et profil de stats de chaque ligne évolutive.</em></p>
+## Trouver un légendaire par son nom
 
-***
+| Pokémon légendaire | Forme bébé | Zone d’apparition |
+| --- | --- | --- |
+| [Arceus](#beta) | Beta | Forêts |
+| [Artikodin](#articoo) | Articoo | Plaines enneigées |
+| [Cresselia](#creslume) | Creslume | Biomes floraux |
+| [Dialga](#temga) | Temga | End |
+| [Diancie](#royal-carbink) | Royal Carbink | Floraux / Aether rares |
+| [Entei](#volcaroar) | Volcaroar | Biomes sableux |
+| [Giratina](#giragrub) | Giragrub | Nether |
+| [Groudon](#saladune) | Saladune | Déserts - En journée |
+| [Ho-Oh](#oh-ho) | Oh-Ho | Zones de cloches rares |
+| [Keldeo](#karfoal) | Karfoal | Forêts |
+| [Koraidon](#haidon) | Haidon | Déserts |
+| [Kyogre](#delcalf) | Delcalf | Océan profond / pêche |
+| [Latias (♀) / Latios (♂)](#latot) | Latot | Forêts |
+| [Mew](#myu) | Myu | Jungles |
+| [Mewtwo](#myutu) | Myutu | Jungles (Ultra Rare) |
+| [Miraidon](#kaidon) | Kaidon | Plaines / Collines |
+| [Necrozma](#neonite) | Neonite | End |
+| [Raikou](#fulguroar) | Fulguroar | Savanes |
+| [Rayquaza](#raygul) | Raygul | Biomes montagneux - En journée |
+| [Registeel / Regirock / Regice / Regigigas](#regiclay) | Regiclay | Grottes de spéléothèmes |
+| [Suicune](#foreroar) | Foreroar | Plaines et Collines |
+| [Sulfura](#rotisikree) | Rotisikree | Savanes |
+| [Viridium](#vertrice) | Vertrice | Forêts |
+| [Xerneas](#xerfawn) | Xerfawn | Biomes floraux - En journée |
+| [Yveltal](#yivpip) | Yivpip | Forêt sombre |
+| [Zacian (♀) / Zamazenta (♂)](#courpup) | Courpup | Forêts |
+| [Zekrom / Reshiram / Kyurem](#yangram) | Yangram | Biomes enneigés (jour) |
+| [Zygarde (50%)](#zerpint) | Zerpint | Grottes luxuriantes |
+| [Électhor](#statchic) | Statchic | Montagnes |
 
 ## 🌍 Baby Legends de l’Overworld
 
@@ -102,7 +130,7 @@
 
 | 📌 Informations | 📋 Détails                                                                                                           |
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
-| 🌍 Spawn        | Déserts - En jorunée                                                                                                 |
+| 🌍 Spawn        | Déserts - En journée                                                                                                 |
 | 🔁 Évolution    | Groudon                                                                                                              |
 | ⚔️ Type         | ![Type Sol](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
 | 🧬 Talent       | Dry Skin                                                                                                             |
@@ -154,7 +182,7 @@
 
 | 📌 Informations | 📋 Détails                                                                                                           |
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
-| 🌍 Spawn        | Deep Ocean / pêche                                                                                                   |
+| 🌍 Spawn        | Océan profond / pêche                                                                                                   |
 | 🔁 Évolution    | Kyogre                                                                                                               |
 | ⚔️ Type         | ![Type Eau](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_eau.png) |
 | 🧬 Talent       | Torrent                                                                                                              |
@@ -174,7 +202,7 @@
 
 | 📌 Informations | 📋 Détails                                                                                                                                                                                                                                   |
 | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🌍 Spawn        | Lush Caves                                                                                                                                                                                                                                   |
+| 🌍 Spawn        | Grottes luxuriantes                                                                                                                                                                                                                                   |
 | 🔁 Évolution    | Zygarde (50%)                                                                                                                                                                                                                                |
 | ⚔️ Type         | ![Type Dragon](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_dragon.png) ![Type Sol](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_sol.png) |
 | 🧬 Talent       | Mue                                                                                                                                                                                                                                          |
@@ -190,7 +218,7 @@
 
 | 📌 Informations | 📋 Détails                                                                                                              |
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| 🌍 Spawn        | Dripstone Caves                                                                                                         |
+| 🌍 Spawn        | Grottes de spéléothèmes                                                                                                         |
 | 🔁 Évolutions   | Registeel / Regirock / Regice via objets + échange                                                                      |
 | ⚔️ Type         | ![Type Normal](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_normal.png) |
 | 🧬 Talent       | Corps Sain / Fermeté (Caché)                                                                                            |
@@ -272,7 +300,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | 🧬 Talent       | Prisme-Armure                                                                                                        |
 | 📊 Stats        | Attaquant spécial rare                                                                                               |
 
-💡 Neonite évolue au **niveau 70** avec l'objet **Œuf de Dragon**
+💡 Neonite évolue en Necrozma au **niveau 70** avec une **Écaille de Dragon**
 
 ![Neonite](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/Neonite.png)
 
@@ -374,7 +402,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | 🧬 Talent       | Torche                                                                                                                  |
 | 📊 Stats        | Sweeper physique rapide                                                                                                 |
 
-💡 Haidon évolue par **échange** avec l'objet **Croc Dragon**
+💡 Haidon évolue par **échange** en tenant un **Croc Dragon**
 
 ![Haidon](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/Haidon.png) ![Haidon Shiny](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/Haidon_shiny.png)
 
@@ -390,7 +418,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 | 🧬 Talent       | Absorbe-Volt                                                                                                                |
 | 📊 Stats        | Sweeper spécial rapide                                                                                                      |
 
-💡 Kaidon évolue par **échange** avec l'objet **Électriseur**
+💡 Kaidon évolue par **échange** en tenant un **Électriseur**
 
 ![Kaidon](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/Kaidon.png) ![Kaidon Shiny](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/Kaidon_shiny.png)
 
@@ -432,13 +460,13 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 
 | 📌 Informations | 📋 Détails                                                                                                              |
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| 🌍 Spawn        | Biomes Sableux                                                                                                          |
+| 🌍 Spawn        | Biomes sableux                                                                                                          |
 | 🔁 Évolution    | Entei                                                                                                                |
 | ⚔️ Type         | ![Type Feu](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_feu.png) |
 | 🧬 Talent       | Torche                                                                                                            |
 | 📊 Stats        | Statistiques équilibrées                                                                                                |
 
-💡 Volcaroar évolue **au niveau 40 pendnat** un orage 
+💡 Volcaroar évolue **au niveau 40 pendant** un orage 
 
 <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/volcaroar.png" alt="Volcaroar" width="100"> <img src="https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Baby-Legends/volcaroar_shiny.png" alt="Volcaroar chromatique" width="100">
 
@@ -448,7 +476,7 @@ Les exigences d'objet pour Registeel et Regirock comportent aussi des champs mé
 
 | 📌 Informations | 📋 Détails                                                                                                              |
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| 🌍 Spawn        | Savannes                                                                                                                  |
+| 🌍 Spawn        | Savanes                                                                                                                  |
 | 🔁 Évolution    | Raikou                                                                                                                |
 | ⚔️ Type         | ![Type Électrik](https://raw.githubusercontent.com/LevelsCraft7/cobblemon-realms-wiki/refs/heads/main/imgwiki/Types/type_electrique.png) |
 | 🧬 Talent       | Statik                                                                                                            |

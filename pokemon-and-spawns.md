@@ -6,6 +6,8 @@
 </p>
 {% endhint %}
 
+For custom legendary evolutions, see the [Baby Legends spawn and evolution guide](pokemons-exclusives/baby-legends.md). The [Extra Eeveelutions guide](pokemons-exclusives/extra-eevee.md) covers the additional Eevee forms.
+
 ---
 
 ## 🧩 Datapack v6.4.1: what's new?

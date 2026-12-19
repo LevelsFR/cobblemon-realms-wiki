@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { verifyCanonicalArticleLinks } from './test-canonical-article-links.mjs';
+import './test-indexing-recovery.mjs';
 
 const root = process.cwd();
 const dist = path.join(root, 'dist');

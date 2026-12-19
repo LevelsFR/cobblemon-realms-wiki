@@ -1,21 +1,6 @@
 # ✨ Extra Eeveelutions
 
-{% hint style="info" %}
-<p align="center">
-The <strong>Extra Eeveelutions</strong> datapack adds many new Eevee evolutions to discover throughout your adventure. This page lists all of these Eeveelutions along with their evolution methods.
-</p>
-{% endhint %}
-
-<p align="center">
-Each Eeveelution has its own characteristics:
-
-- 📊 Custom stats
-- ✨ Unique abilities
-- 🔮 New evolution methods
-- 🌍 Specific spawning conditions
-</p>
-
----
+The Extra Eeveelutions datapack in **Cobblemon Realms** adds custom evolutions for Eevee. This guide lists each form’s spawn area, abilities, stats and evolution method. For example, Spectreon requires at least 160 friendship and a level-up in a Soul Sand Valley. Acideon requires a level-up at level 24 or above with a Muk in the party.
 
 ## 👻 Spectreon
 

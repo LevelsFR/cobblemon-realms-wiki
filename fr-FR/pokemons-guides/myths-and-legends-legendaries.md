@@ -1,5 +1,7 @@
 # 🌟 Légendaire - Toutes les générations
 
+Pour les pré-évolutions personnalisées et leurs conditions d’évolution, consultez le [guide Baby Legends](../pokemons-exclusives/baby-legends.md). Les listes ci-dessous présentent les lieux d’apparition des légendaires par génération.
+
 ## 🧭 Navigation rapide
 
 ### ✨ Toutes les générations disponible :

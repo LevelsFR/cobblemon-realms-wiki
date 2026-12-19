@@ -17,6 +17,30 @@ export function seoMetadataOverride(sourcePath, heading, language) {
   const isFrench = language === 'fr';
   const relative = sourcePath.replace(/^fr-FR\//, '');
   const cleanHeading = String(heading || '').replace(/^[^\p{L}\p{N}]+/u, '').trim();
+  if (relative === 'pokemons-exclusives/baby-legends.md') {
+    return isFrench
+      ? {
+          title: 'Baby Legends Cobblemon, apparitions et évolutions',
+          description: 'Retrouvez les Baby Legends de Cobblemon Realms, leurs biomes d’apparition et les conditions pour les faire évoluer en Pokémon légendaires.'
+        }
+      : {
+          title: 'Baby Legends in Cobblemon, spawns and evolutions',
+          description: 'Find Baby Legends in Cobblemon Realms by biome and learn how each custom baby Pokémon evolves into its legendary form.'
+        };
+  }
+
+  if (relative === 'pokemons-exclusives/extra-eevee.md') {
+    return isFrench
+      ? {
+          title: 'Extra Eeveelutions, les évolutions d’Évoli dans Cobblemon',
+          description: 'Découvrez les évolutions supplémentaires d’Évoli dans Cobblemon Realms, avec leurs biomes, talents et méthodes d’évolution.'
+        }
+      : {
+          title: 'Extra Eeveelutions in Cobblemon, evolution guide',
+          description: 'Explore the extra Eevee evolutions in Cobblemon Realms, including their spawn locations, abilities and evolution methods.'
+        };
+  }
+
   const generation = relative.match(/^pokemons-guides\/gen-list(2?)\/gen_(\d+)\.md$/);
   if (generation) {
     const type = generation[1] === '2' ? 'obtain' : 'spawn';

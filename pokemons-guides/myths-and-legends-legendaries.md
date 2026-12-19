@@ -1,5 +1,7 @@
 # 🗿 Myths & Legends - Legendary Items and Biomes
 
+For the custom baby forms and their evolution requirements, open the [Baby Legends guide](../pokemons-exclusives/baby-legends.md). The generation lists below cover legendary spawn locations.
+
 ## 🧭 Quick Navigation
 
 ## ✨ All available generations:

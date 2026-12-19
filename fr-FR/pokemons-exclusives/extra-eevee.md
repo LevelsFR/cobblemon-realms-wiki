@@ -1,19 +1,6 @@
-# 🦊 Évolutions supplémentaires d'Évoli
+# 🦊 Évolutions supplémentaires d’Évoli
 
-## ✨ Extra Eeveelutions
-
-{% hint style="info" %}
-<p align="center">Le datapack <strong>Extra Eeveelutions</strong> ajoute de nombreuses nouvelles évolutions d'Évoli à découvrir au cours de votre aventure. Cette page recense l'ensemble de ces Eeveelutions ainsi que leurs méthodes d'obtention.</p>
-{% endhint %}
-
-<p align="center">Chaque Eeveelution possède ses propres caractéristiques :</p>
-
-* 📊 Statistiques personnalisées
-* ✨ Talents uniques
-* 🔮 Méthodes d'évolution inédites
-* 🌍 Conditions d'apparition spécifiques
-
-***
+Le datapack Extra Eeveelutions de **Cobblemon Realms** ajoute des évolutions personnalisées à Évoli. Ce guide indique les zones d’apparition, les talents, les statistiques et les conditions d’évolution de chaque forme. Par exemple, Spectroli demande au moins 160 d’amitié et un gain de niveau dans une Soul Sand Valley. Pour Aciduli, Évoli doit gagner un niveau à partir du niveau 24 avec un Grotadmorv dans l’équipe.
 
 ## 👻 Spectroli
 

@@ -60,6 +60,8 @@ This wiki has been designed to help you:
 
 ---
 
+Explore the detailed guides for [Baby Legends](pokemons-exclusives/baby-legends.md), [Extra Eeveelutions](pokemons-exclusives/extra-eevee.md), [CobbleSafari](mods-guides/CobbleSafari/cobblesafari.md) and [CobbleWorkers](pokemons-guides/cobbleworkers-guide.md). Each guide covers its own mechanics and locations.
+
 ### 🧑‍🤝‍🧑 Multiplayer & Servers
 
 - 🌐 Joining a multiplayer server
