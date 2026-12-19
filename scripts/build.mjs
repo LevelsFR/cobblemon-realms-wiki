@@ -3,7 +3,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { marked } from 'marked';
 import { isNonIndexableMarkdown } from './seo-policy.mjs';
-import { normalizeMarkdownHref } from './canonical-article-links.mjs';
+import { canonicalHtmlPath, normalizeMarkdownHref } from './canonical-article-links.mjs';
 
 const root = process.cwd();
 const out = path.join(root, 'dist');
@@ -166,7 +166,7 @@ function renderGitBookMarkdown(source, sourceDir) {
 }
 
 function pageHref(relative) {
-  return `/${relative.replace(/README\.md$/i, 'index.html').replace(/\.md$/i, '.html')}`;
+  return canonicalHtmlPath(relative.replace(/README\.md$/i, 'index.html').replace(/\.md$/i, '.html'));
 }
 
 function parseSummary(summaryPath, prefix = '') {
@@ -406,10 +406,10 @@ for (const file of walk(root)) {
   const isFrench = relative.startsWith('fr-FR/');
   const language = isFrench ? 'fr' : 'en';
   const outputRelative = relative.replace(/README\.md$/i, 'index.html').replace(/\.md$/i, '.html');
-  const currentPath = `/${outputRelative}`;
+  const currentPath = pageHref(relative);
   const alternateRelative = isFrench ? outputRelative.replace(/^fr-FR\//, '') : `fr-FR/${outputRelative}`;
   const alternate = markdownOutputPaths.has(alternateRelative)
-    ? { href: `/${alternateRelative}`, label: isFrench ? 'EN' : 'FR' }
+    ? { href: canonicalHtmlPath(alternateRelative), label: isFrench ? 'EN' : 'FR' }
     : null;
   const updatedDate = getLastUpdated(file);
   const html = pageTemplate({

@@ -1,5 +1,13 @@
 import path from 'node:path';
 
+// Match the canonical routes served by Cloudflare's auto-trailing-slash mode.
+export function canonicalHtmlPath(relativePath) {
+  const urlPath = '/' + relativePath.split(path.sep).join('/');
+  if (urlPath === '/index.html') return '/';
+  if (urlPath.endsWith('/index.html')) return urlPath.slice(0, -'index.html'.length);
+  return urlPath.replace(/\.html$/i, '');
+}
+
 export function normalizeMarkdownHref(href, sourceDir) {
   if (/^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(href)) return href;
   const split = href.search(/[?#]/);
