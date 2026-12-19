@@ -5,6 +5,13 @@
   const DISCORD_URL = 'https://discord.gg/kb8NSTF45n';
   let index = [];
   let activeIndex = -1;
+  const communityNextFetchAt = new Map();
+
+  function mayFetchCommunityStats(provider, ttl) {
+    if (document.hidden || Date.now() < (communityNextFetchAt.get(provider) || 0)) return false;
+    communityNextFetchAt.set(provider, Date.now() + ttl);
+    return true;
+  }
 
   menu?.addEventListener('click', () => {
     document.body.classList.toggle('menu-open');
@@ -179,13 +186,14 @@
     if (!badge) return;
     loadDiscordStats(badge, language);
     window.setInterval(() => loadDiscordStats(badge, language), 300000);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) loadDiscordStats(badge, language);
+    });
   }
 
   async function loadDiscordStats(badge, language) {
-    const endpoints = [
-      '/api/discord',
-      'https://discord.com/api/v10/invites/kb8NSTF45n?with_counts=true&with_expiration=true'
-    ];
+    if (!mayFetchCommunityStats('discord', 300000)) return;
+    const endpoints = ['/api/discord'];
 
     for (const endpoint of endpoints) {
       try {
@@ -212,9 +220,14 @@
       }
     }
 
-    const stats = document.getElementById('discord-stats');
-    if (stats) stats.textContent = language === 'fr' ? 'Rejoindre le serveur' : 'Join the server';
+    const online = document.getElementById('discord-online');
+    const members = document.getElementById('discord-members');
+    communityNextFetchAt.set('discord', Date.now() + 120000);
+    if (online) online.textContent = language === 'fr' ? 'N/D' : 'N/A';
+    if (members) members.textContent = language === 'fr' ? 'N/D' : 'N/A';
+    badge.classList.remove('is-loaded');
     badge.classList.add('is-fallback');
+    badge.title = language === 'fr' ? 'Statistiques Discord indisponibles' : 'Discord statistics unavailable';
   }
 
   function installCurseForgeBadge() {
@@ -237,10 +250,14 @@
     if (!badge) return;
     loadCurseForgeStats(badge, language);
     window.setInterval(() => loadCurseForgeStats(badge, language), 600000);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) loadCurseForgeStats(badge, language);
+    });
   }
 
   async function loadCurseForgeStats(badge, language) {
-    const endpoints = ['/api/curseforge', 'https://img.shields.io/curseforge/dt/1175360.json'];
+    if (!mayFetchCommunityStats('curseforge', 600000)) return;
+    const endpoints = ['/api/curseforge'];
 
     for (const endpoint of endpoints) {
       try {
@@ -262,9 +279,12 @@
       }
     }
 
-    const stats = document.getElementById('curseforge-stats');
-    if (stats) stats.textContent = language === 'fr' ? 'Voir le modpack' : 'View modpack';
+    const downloads = document.getElementById('curseforge-downloads');
+    communityNextFetchAt.set('curseforge', Date.now() + 120000);
+    if (downloads) downloads.textContent = language === 'fr' ? 'N/D' : 'N/A';
+    badge.classList.remove('is-loaded');
     badge.classList.add('is-fallback');
+    badge.title = language === 'fr' ? 'Statistiques CurseForge indisponibles' : 'CurseForge statistics unavailable';
   }
 
   function installServerBadge() {
