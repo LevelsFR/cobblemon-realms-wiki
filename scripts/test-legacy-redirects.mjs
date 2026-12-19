@@ -35,7 +35,7 @@ const rows = fs.readFileSync(publishedFile, 'utf8')
     return { from, to };
   });
 
-assert.equal(rows.length, 24, 'The provided Search Console sample supports 24 explicit redirects');
+assert.equal(rows.length, 27, 'Keep the confirmed Search Console aliases explicit');
 const bySource = new Map(rows.map(row => [row.from, row.to]));
 assert.equal(bySource.size, rows.length, 'Duplicate redirect source rules');
 
@@ -47,8 +47,11 @@ for (const { from, to } of rows) {
   const canonical = 'https://wiki.cobblemon-realms.com' + to;
   assert.ok(page.includes('<link rel="canonical" href="' + canonical + '">'),
     'Target must publish its matching canonical URL: ' + to);
-  assert.ok(!fs.existsSync(path.join(dist, from.slice(1))),
-    'Historic 404 should not turn into a duplicate 200 page: ' + from);
+  const sourceExists = fs.existsSync(path.join(dist, from.slice(1)));
+  if (sourceExists) {
+    assert.ok(from.endsWith('.html') && from.slice(0, -5) === to,
+      'An existing HTML file may only redirect to its own canonical route: ' + from);
+  }
 }
 
 for (const locale of ['', '/fr-FR']) {
@@ -64,7 +67,10 @@ for (const [from, to] of [
   ['/.gitbook/assets/secret_base_pc.html', '/fr-FR/mods-guides/CobbleSafari/secret_base_pc'],
   ['/contributing.md', '/contributing'],
   ['/whats-new-v6.html', '/version-history'],
-  ['/fr-FR/whats-new-v6.html', '/fr-FR/version-history']
+  ['/fr-FR/whats-new-v6.html', '/fr-FR/version-history'],
+  ['/mods-guides/CobbleSafari/ultra_dimensions.html', '/mods-guides/CobbleSafari/ultra_dimensions'],
+  ['/pokemons-guides/gen-list/gen_6.html', '/pokemons-guides/gen-list/gen_6'],
+  ['/pokemon-forms/hoopa.html', '/pokemon-forms/hoopa']
 ]) {
   assert.equal(bySource.get(from), to, 'Missing confirmed renamed-page redirect: ' + from);
 }
@@ -79,4 +85,4 @@ for (const { from } of rows) {
     'Legacy URL must not pollute internal wiki search: ' + from);
 }
 
-console.log('SEO redirect QA passed: 24 permanent aliases, canonical targets, no chains, unchanged static-first routing.');
+console.log('SEO redirect QA passed: 27 permanent aliases, canonical targets, no chains, unchanged static-first routing.');

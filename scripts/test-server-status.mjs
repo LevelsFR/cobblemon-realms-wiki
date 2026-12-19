@@ -56,7 +56,8 @@ try {
   data = await result.json();
   assert.equal(data.unavailable, true);
   assert.equal('online' in data, false, 'Provider HTTP 403 must never be shown as server offline');
-  assert.equal(result.headers.get('cache-control'), 'public, max-age=120');
+  assert.equal(result.headers.get('cache-control'), 'no-store');
+  assert.equal(result.headers.get('retry-after'), '120');
   await handleServerStatus(request(), 'forbidden-test:25565', 'testInvite');
   assert.equal(count, 1, 'Provider failures must back off');
 

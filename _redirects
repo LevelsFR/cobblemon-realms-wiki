@@ -31,3 +31,8 @@
 /contributing.md /contributing 301
 /whats-new-v6.html /version-history 301
 /fr-FR/whats-new-v6.html /fr-FR/version-history 301
+
+# Search Console reported these HTML variants. Keep their redirects permanent.
+/mods-guides/CobbleSafari/ultra_dimensions.html /mods-guides/CobbleSafari/ultra_dimensions 301
+/pokemons-guides/gen-list/gen_6.html /pokemons-guides/gen-list/gen_6 301
+/pokemon-forms/hoopa.html /pokemon-forms/hoopa 301
