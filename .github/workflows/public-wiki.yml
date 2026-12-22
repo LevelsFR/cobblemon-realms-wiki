@@ -1,0 +1,23 @@
+name: Verify public wiki
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-package-lock --ignore-scripts
+      - run: node scripts/check-public-security.mjs
+      - run: npm run build
+      - run: npm run test:seo && npm run test:legal && npm run test:experience && npm run test:repository-only && npm run test:legacy-gitbook && npm run test:server-status

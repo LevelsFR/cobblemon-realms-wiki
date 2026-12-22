@@ -9,7 +9,8 @@ const secretPatterns = [
   ['JWT', /\beyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{12,}\b/],
   ['URL credentials', /https?:\/\/[^\s/:@]+:[^\s/@]+@/]
 ];
-const adminDetails = /\[removed]\b|\[removed]\b|CR_V8_GITHUB_(?:OWNERS|EDITORS|CLIENT_SECRET)|[removed]|CR_ADMIN_(?:USER|PASSWORD)/i;
+const adminDetails = /\/[a-z0-9_-]*admin[a-z0-9_/-]*\b/i;
+const privateVariable = /\b[A-Z][A-Z0-9_]*(?:ADMIN|OAUTH|SESSION_SECRET)[A-Z0-9_]*\b/;
 const problems = [];
 
 for (const path of paths) {
@@ -17,6 +18,9 @@ for (const path of paths) {
     problems.push(`${path}: local credential file`);
   }
   if (/^docs\/(?:.*\/)?admin[^/]*\.md$/i.test(path)) problems.push(`${path}: private administration documentation`);
+  if (/^(?:assets\/wiki-admin[^/]*|scripts\/(?:worker[^/]*|admin-internal-session[^/]*))$|^wrangler\.(?:jsonc?|toml)$/i.test(path)) {
+    problems.push(`${path}: private deployment file`);
+  }
   if (/\.(?:png|jpe?g|gif|webp|ico|woff2?|ttf|zip|gz|pdf|avif|mp[34])$/i.test(path)) continue;
   const stat = statSync(path);
   if (!stat.isFile() || stat.size > 8 * 1024 * 1024) continue;
@@ -26,7 +30,7 @@ for (const path of paths) {
   for (const [label, pattern] of secretPatterns) {
     if (pattern.test(content)) problems.push(`${path}: possible ${label}`);
   }
-  if (/\.md$/i.test(path) && adminDetails.test(content)) problems.push(`${path}: administrative access details in public documentation`);
+  if (/\.md$/i.test(path) && (adminDetails.test(content) || privateVariable.test(content))) problems.push(`${path}: administrative access details in public documentation`);
 }
 
 if (problems.length) {
