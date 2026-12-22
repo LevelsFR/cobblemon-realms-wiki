@@ -37,4 +37,7 @@ const ignores = read('.gitignore');
 for (const pattern of ['.env', '.dev.vars', '*.pem', '*.key', '*.sqlite']) {
   assert.ok(ignores.includes(pattern), `Missing safety ignore rule: ${pattern}`);
 }
+for (const name of ['wrangler.json', 'wrangler.jsonc', 'wrangler.toml', 'package.json', 'package-lock.json', '.npmrc', '.dev.vars', '.env']) {
+  assert.ok(!fs.existsSync(path.join(dist, name)), `Local configuration leaked into dist: ${name}`);
+}
 console.log('Repository-only bilingual changelogs validated: GitHub sources exist; no HTML, search, navigation or sitemap exposure.');
