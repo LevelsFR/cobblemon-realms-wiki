@@ -7,7 +7,8 @@ import { normalizeMarkdownHref } from './canonical-article-links.mjs';
 
 const root = process.cwd();
 const out = path.join(root, 'dist');
-const ignored = new Set(['.git', '.gitignore', 'node_modules', 'dist', '.github', '.wrangler', '.wrangler-dry-run', '.xdg-config', 'scripts']);
+const ignored = new Set(['.git', '.gitignore', 'node_modules', 'dist', '.github', '.wrangler', '.wrangler-dry-run', '.xdg-config', 'scripts',
+  'wrangler.json', 'wrangler.jsonc', 'wrangler.toml', 'package.json', 'package-lock.json', '.npmrc', '.dev.vars', '.env']);
 // Public GitHub documentation that must never become a website route or search entry.
 const repositoryOnlyMarkdown = new Set(['CHANGELOG.md', 'CHANGELOG_FR.md']);
 // Old GitBook source assets are not part of the published wiki pages.
@@ -46,7 +47,7 @@ fs.mkdirSync(out, { recursive: true });
 
 function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
-    if (ignored.has(entry.name)) return [];
+    if (ignored.has(entry.name) || /^\.(?:env|dev\.vars)\./i.test(entry.name) || /\.(?:pem|key|p12|pfx)$/i.test(entry.name)) return [];
     const full = path.join(dir, entry.name);
     return entry.isDirectory() ? walk(full) : [full];
   });
