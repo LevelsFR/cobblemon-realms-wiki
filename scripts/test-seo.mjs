@@ -291,6 +291,17 @@ assert.deepEqual(
 );
 
 const pagesByUrl = new Map(indexablePages.map(({ file, html }) => [`${origin}${canonicalForFile(file)}`, { file, html }]));
+for (const file of [
+  'pokemons-exclusives/ash-greninja.html', 'pokemons-exclusives/illusionary_rayquaza.html',
+  'mods-guides/rustling_spots.html', 'mods-guides/CobbleSafari/safari_dimension.html',
+  'pokemons-exclusives/crystal-onix.html', 'pokemons-exclusives/primal_dialga.html',
+  'installation.html', 'pokemons-exclusives/mt_mt2.html', 'pokemons-exclusives/virus-groudon.html'
+]) {
+  const english = read(file).match(/<title>([^<]+)<\/title>/i)?.[1];
+  const french = read('fr-FR/' + file).match(/<title>([^<]+)<\/title>/i)?.[1];
+  assert.ok(english && french && english !== french, `Translated pages need distinct localized titles: ${file}`);
+}
+assert.match(read('fr-FR/pokemons-exclusives/ash-greninja.html'), /<title>Amphinobi de Sacha : formes et talent/);
 for (const { file, html } of indexablePages) {
   const alternates = [...html.matchAll(/<link rel="alternate" hreflang="(en|fr|x-default)" href="([^"]+)">/g)]
     .map(([, language, href]) => [language, href]);

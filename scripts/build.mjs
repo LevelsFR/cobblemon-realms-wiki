@@ -371,7 +371,7 @@ function pageTemplate({ title, body, nav, language, alternate, updatedIso, updat
     </nav>
     <main>
       <article>
-        ${prepareArticleImages(body)}
+        ${prepareArticleImages(body, root, pagePath)}
         <footer class="article-meta">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 8v4l2.5 1.5"></path><circle cx="12" cy="12" r="8.5"></circle></svg>
           <span>${french ? 'Dernière mise à jour' : 'Last updated'} <time datetime="${escapeHtml(updatedIso)}">${escapeHtml(updatedLabel)}</time></span>
