@@ -11,7 +11,7 @@ for (const name of names) {
   const original = read(name);
   assert.ok(original.length > 500, `Expected a substantial root changelog: ${name}`);
   assert.match(original, /2026/, `Changelog must include dated entries: ${name}`);
-  assert.match(original, /github\.com\/LevelsFR\/cobblemon-realms-wiki\/pull\//, `Must cite verified PRs: ${name}`);
+  assert.doesNotMatch(original, /github\.com\/LevelsFR\/cobblemon-realms-wiki\/(?:commit|pull)\//, `Private history links must stay out of public notes: ${name}`);
   for (const emitted of [name, name.replace(/\.md$/, '.html')]) {
     assert.ok(!fs.existsSync(path.join(dist, emitted)), `Repository-only changelog leaked into dist: ${emitted}`);
   }
@@ -37,4 +37,7 @@ const ignores = read('.gitignore');
 for (const pattern of ['.env', '.dev.vars', '*.pem', '*.key', '*.sqlite']) {
   assert.ok(ignores.includes(pattern), `Missing safety ignore rule: ${pattern}`);
 }
-console.log('Repository-only bilingual changelogs validated: GitHub sources exist; no HTML, search, navigation or sitemap exposure.');
+for (const name of ['wrangler.json', 'wrangler.jsonc', 'wrangler.toml', 'package.json', 'package-lock.json', '.npmrc', '.dev.vars', '.env']) {
+  assert.ok(!fs.existsSync(path.join(dist, name)), `Local configuration leaked into dist: ${name}`);
+}
+console.log('Repository-only bilingual changelogs validated: no history links, HTML, search, navigation or sitemap exposure.');
