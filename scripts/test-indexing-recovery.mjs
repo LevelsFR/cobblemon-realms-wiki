@@ -19,6 +19,25 @@ try {
   assert.match(images, /<img decoding="async" loading="lazy" src="d">/);
   assert.match(images, /<img decoding="async" src="e" loading="eager">/);
   assert.equal((images.match(/loading="lazy"/g) || []).length, 1);
+  const png = Buffer.alloc(24);
+  Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]).copy(png);
+  png.write('IHDR', 12);
+  png.writeUInt32BE(32, 16);
+  png.writeUInt32BE(64, 20);
+  fs.writeFileSync(path.join(fixture, 'imgwiki', 'sample.png'), png);
+  const gif = Buffer.alloc(10);
+  gif.write('GIF89a');
+  gif.writeUInt16LE(48, 6);
+  gif.writeUInt16LE(24, 8);
+  fs.writeFileSync(path.join(fixture, 'imgwiki', 'sample.gif'), gif);
+  const sized = prepareArticleImages('<img src="../imgwiki/sample.png"><img src="/imgwiki/sample.gif">' +
+    '<img src="/imgwiki/sample.png" width="10"><img src="https://example.com/sample.png">' +
+    '<img src="/imgwiki/sample.gif" height="12">', fixture, 'guide/page.html');
+  assert.match(sized, /width="32" height="64"[^>]*src="\.\.\/imgwiki\/sample.png"/);
+  assert.match(sized, /width="48" height="24"[^>]*src="\/imgwiki\/sample.gif"/);
+  assert.match(sized, /<img height="20" decoding="async" src="\/imgwiki\/sample.png" width="10">/);
+  assert.match(sized, /<img decoding="async" loading="lazy" src="https:\/\/example.com\/sample.png">/);
+  assert.match(sized, /<img width="24"[^>]*src="\/imgwiki\/sample.gif" height="12">/);
 } finally {
   fs.rmSync(fixture, { recursive: true, force: true });
 }

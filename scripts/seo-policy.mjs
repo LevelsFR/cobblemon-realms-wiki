@@ -9,11 +9,25 @@ export function isNonIndexableMarkdown(sourcePath) {
   return nonIndexableMarkdown.has(sourcePath);
 }
 
+const localizedTitles = {
+  'pokemons-exclusives/ash-greninja.md': ['Ash Greninja: Forms, Ability and Crafting', 'Amphinobi de Sacha : formes et talent'],
+  'pokemons-exclusives/illusionary_rayquaza.md': ['Illusionary Rayquaza: Ability and Crafting', 'Rayquaza Illusion : talent et fabrication'],
+  'mods-guides/rustling_spots.md': ['Rustling Spots: Encounters and Rewards in Cobblemon', 'Rustling Spots : rencontres et récompenses dans Cobblemon'],
+  'mods-guides/CobbleSafari/safari_dimension.md': ['Safari Dimension: Access and Rules in Cobblemon', 'Dimension Safari : accès et règles dans Cobblemon'],
+  'pokemons-exclusives/crystal-onix.md': ['Crystal Onix and Crystal Steelix: Evolution and Locations', 'Onix et Steelix de cristal : évolution et localisation'],
+  'pokemons-exclusives/primal_dialga.md': ['Primal Dialga: Form, Ability and Crafting', 'Dialga Primal : forme, talent et fabrication'],
+  'installation.md': ['Install Cobblemon Realms: Client and Server Guide', 'Installer Cobblemon Realms : jeu et serveur'],
+  'pokemons-exclusives/mt_mt2.md': ['MT and MT2: Stats and Spawn Locations', 'MT et MT2 : statistiques et lieux d’apparition'],
+  'pokemons-exclusives/virus-groudon.md': ['Meta Groudon: Ability and Crafting', 'Meta Groudon (Groudon Virus) : talent et fabrication']
+};
+
 export function seoMetadataOverride(sourcePath, heading, language) {
   if (!sourcePath) return null;
 
   const isFrench = language === 'fr';
   const relative = sourcePath.replace(/^fr-FR\//, '');
+  const localizedTitle = localizedTitles[relative];
+  if (localizedTitle) return { title: localizedTitle[isFrench ? 1 : 0] };
   const cleanHeading = String(heading || '').replace(/^[^\p{L}\p{N}]+/u, '').trim();
   if (relative === 'pokemons-exclusives/baby-legends.md') {
     return isFrench
