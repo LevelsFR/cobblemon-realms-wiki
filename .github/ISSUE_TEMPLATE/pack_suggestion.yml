@@ -1,0 +1,22 @@
+name: "Modpack suggestion"
+description: "Suggest an improvement to Cobblemon Realms."
+title: "[Pack suggestion] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Remove passwords, tokens, private addresses and personal information before posting. Report security vulnerabilities privately if the project provides a security contact."
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What would this improve?"
+      description: "Describe the player use case."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Your suggestion"
+      description: "Describe the proposed change."
+    validations:
+      required: true

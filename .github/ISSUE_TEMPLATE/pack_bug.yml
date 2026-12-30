@@ -1,0 +1,50 @@
+name: "Modpack bug report"
+description: "Report a reproducible Cobblemon Realms modpack issue."
+title: "[Pack bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Remove passwords, tokens, private addresses and personal information before posting. Report security vulnerabilities privately if the project provides a security contact."
+  - type: input
+    id: version
+    attributes:
+      label: "Modpack version"
+      description: "Enter the exact pack version."
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: "Where does it happen?"
+      options: ["Single-player","Multiplayer client","Dedicated server","Other / unknown"]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "List the steps needed to reproduce the issue."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior"
+      description: "What did you expect?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual behavior"
+      description: "What happened instead?"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Relevant logs"
+      description: "Attach a redacted log or crash report."
+    validations:
+      required: false
