@@ -161,7 +161,7 @@ The current progression contains **66 Gym Leaders** across **8 regions**.
 | 4 | **Flannery** | 54 | **56** |
 | 5 | **Norman** | 56 | **58** |
 | 6 | **Winona** | 58 | **60** |
-| 7 | **Tate & Liza** | 60 | **62** |
+| 7 | **Liza** | 60 | **62** |
 | 8 | **Juan** | 62 | **65** |
 
 {% endtab %}
@@ -257,27 +257,27 @@ The current progression contains **66 Gym Leaders** across **8 regions**.
 
 ## ⚔️ Difficulty Increases With Every Region
 
-The v6.2.1 trainer data makes the challenge about more than levels: builds get stronger and teams get deeper. The Level Cap remains 100, while Gym Pokémon reach 31 IVs by Unova and keep that maximum through Paldea.
+The **CRCore 6.4.1** Gym World Tour teams all have 31 IVs in each of the six stats and 508 total EVs per Pokémon. Levels rise across the early regions and reach 100 in Galar. From there, team composition, moves, abilities and held items remain important when preparing for each fight.
 
-| 🌍 Region | 🧬 IV range | ⚡ Total EVs per Pokémon | 👥 Team size | 🎒 Pokémon holding an item |
-| --- | --- | --- | :---: | :---: |
-| **Kanto** | 25–27 | 128–256 | 2–5 | 9 / 27 |
-| **Johto** | 27 | 256 | 4–5 | 21 / 35 |
-| **Hoenn** | 27–29 | 256–384 | 4–5 | 19 / 36 |
-| **Sinnoh** | 29 | 384 | 4–5 | 27 / 38 |
-| **Unova** | 31 | 508 | 4–5 | 31 / 38 |
-| **Kalos** | 31 | 508 | 4–5 | 36 / 38 |
+| 🌍 Region | 🧬 IVs per stat | ⚡ Total EVs per Pokémon | 👥 Team size | 🎒 Pokémon holding an item |
+| --- | :---: | :---: | :---: | :---: |
+| **Kanto** | 31 | 508 | 2–5 | 27 / 27 |
+| **Johto** | 31 | 508 | 4–5 | 35 / 35 |
+| **Hoenn** | 31 | 508 | 4–5 | 36 / 36 |
+| **Sinnoh** | 31 | 508 | 4–5 | 38 / 38 |
+| **Unova** | 31 | 508 | 4–5 | 38 / 38 |
+| **Kalos** | 31 | 508 | 4–5 | 38 / 38 |
 | **Galar** | 31 | 508 | 4–5 | 42 / 42 |
 | **Paldea** | 31 | 508 | 4–5 | 36 / 36 |
 
-IV ranges show the stat values found across each region's teams; EV figures are totals per Pokémon. Held-item figures count how many Pokémon carry an item across all Gym teams in that region.
+IVs are listed per stat. EV figures are the sum of all six stats for each Pokémon, with different spreads depending on the build. Held-item figures count Pokémon across all Gym teams in the region.
 
 {% hint style="info" %}
-🧬 Every Pokémon in the current trainer data has a configured **nature** and **ability**. Kanto keeps its original team sizes; every later region now fields **4–5 Pokémon per Gym Leader**.
+🧬 All 290 Gym Pokémon have a configured **nature**, **ability**, **four moves** and a **held item**. Kanto teams range from 2 to 5 Pokémon; every later region fields 4–5 per leader.
 {% endhint %}
 
 {% hint style="warning" %}
-⚠️ By Unova, every Gym Pokémon has reached **31 IVs** and **508 total EVs**. Those stats stay at their maximum through Galar and Paldea. Late-tour battles rely on fully built Pokémon and held-item support: every team Pokémon carries an item in both Galar and Paldea.
+⚠️ Perfect IVs and full EV spreads apply from **Kanto onward**. The trainers also have battle items available in their bags. Some teams include configured battle mechanics such as Gigantamax in Galar and Terastallization in Paldea.
 {% endhint %}
 
 ---
@@ -349,7 +349,7 @@ Your Gym World Tour can be followed through several in-game systems:
 
 There is no need to choose between multiple trainer series anymore. The World Tour itself defines your next official Gym challenge.
 
-**If you get stuck in Realms 6.3**
+**If you get stuck**
 
 - **Still capped at 15 or unsure which Badge is next?** Check the Badge Box and your Advancements, then use a League Door to reach the next eligible Gym. If the entrance refuses your party, bring Pokémon within the cap shown for that challenge.
 - **The Gym Leader is missing or the battle won’t start?** If you are in an arena, leave with `/arena_leave` and try entering again through the League Hall. This returns you from the arena. It does not repair progression.
@@ -374,8 +374,8 @@ The **Elite Four** and **League Champion** stages are **not currently implemente
 
 - 🧠 Build several Pokémon instead of relying on a single overleveled carry.
 - 🎯 Prepare around the next Gym Leader's typing and team composition.
-- 🎒 Held items become especially common from Sinnoh onward and are equipped on every team Pokémon in Galar and Paldea.
-- 🧬 Gym Pokémon reach 31 IVs by Unova and keep that maximum through Paldea; EV spreads, natures, and abilities matter just as much.
+- 🎒 Every Gym Pokémon carries a held item, starting in Kanto. Prepare for the item as well as the Pokémon’s type.
+- 🧬 Gym Pokémon have 31 IVs in every stat and 508 total EVs from Kanto onward. Consider their moves, natures and abilities when building your team.
 - 🏅 Check your Badge Box and Advancements if you are unsure how far you have progressed.
 - 🏆 Return to the League Hall whenever you want a simple route to your next Gym battle.
 
